@@ -1,0 +1,1839 @@
+{
+	"ui": {
+		"canvas_aria": "הלב וכלי הדם בתלת־ממד. גררו כדי לסובב, גללו או צבטו כדי להגדיל, לחצו על כלי דם כדי לבחור בו.",
+		"loading_name": "לב וכלי דם",
+		"sub": "למדו את הלב ואת כלי הדם",
+		"review_hint": "לחצו על כלי דם כלשהו כדי לראות את שמו.",
+		"voice_title": "פקודות קוליות (V), באנגלית בלבד. אמרו אזור, כמו „heart”,‏ „left arm”,‏ „head” או „whole body”.",
+		"layer_2": "עורקים",
+		"layer_3": "מסתמים",
+		"layer_1_title": "עורקים, ורידים והלב",
+		"layer_2_title": "הסתרת הוורידים: העורקים ודופן הלב",
+		"layer_3_title": "הסתרת כלי הדם ודופן הלב: המסתמים והשרירים הפטמיים שבפנים",
+		"xray_title": "לראות דרך הכול וללחוץ על כלי הדם שמתחת (X)",
+		"peel_title": "לחצו על כלי דם כדי להסתיר אותו ולראות מה עובר מתחתיו. Shift עם לחיצה עושה אותו דבר.",
+		"bones_title": "הצגה או הסתרה של השלד והמוח שכלי הדם עוברים דרכם (B)",
+		"view_hint_narrow": "הזום מזיז רק את המצלמה; החידון ממשיך. רנטגן מאפשר לגעת בכלי דם דרך כל מה שלפניו. מצב קילוף מסתיר את כלי הדם שנוגעים בו.",
+		"bones": "כלי דם",
+		"set_names": "עיקריים 81",
+		"set_all": "הכול 250",
+		"set_hint_names": "81 החלקים שקורסי אנטומיה מלמדים בשמם: חללי הלב והמסתמים, כלי הדם הגדולים, והעורקים והוורידים הראשיים של הראש, הגו והגפיים. כל ענף של כלי דם נחשב לכלי עצמו.",
+		"set_hint_all": "כל כלי דם, ענף ועלה מסתם במודל, 250 בסך הכול, נשאלים אחד אחד.",
+		"find_bone": "חיפוש כלי דם",
+		"search_ph": "למשל aorta, jugular, femoral",
+		"what_all": "מעבר לכל 250",
+		"what_names": "מעבר ל־81 העיקריים",
+		"ctx_cns": "זה ה־{name}. ב־Brain Atlas יש את חלקיו.",
+		"ctx_organ": "זה ה־{name}. הוא לא אחד מכלי הדם.",
+		"ctx_other": "זה לא אחד מכלי הדם.",
+		"thats_the_reveal": "זה ה־{name}. לחצו על החלק המואר.",
+		"zoom_heart": "לב",
+		"zoom_brain": "מוח",
+		"zoom_thigh": "ירך",
+		"zoom_face": "פנים",
+		"one_hand": [
+			"אמה וכף יד שמאל",
+			"אמה וכף יד ימין"
+		],
+		"voice_listening": "מקשיב… אמרו „heart”,‏ „left arm”,‏ „head”,‏ „whole body” (באנגלית)",
+		"study_meta": "{i} מתוך {n} · ← → למעבר, לחצו על כלי דם כלשהו, Esc לביטול",
+		"peek_meta": "לא בסט העיקריים: העבירו את „כלי דם” להכול 250 כדי להישאל עליו · ← → חזרה לרשימה",
+		"no_bones": "אין כלי דם בבחירה הזו",
+		"reveal_eyebrow": "הנה הוא. לחצו על החלק המואר",
+		"rail_title": "למדו אזור אחד בכל פעם",
+		"hint_study": "עברו על כל כלי דם עם החיצים, או לחצו על אחד כדי לראות את שמו, מאין הוא יוצא ומה הוא מספק או מנקז. Esc מבטל את הבחירה. בלי נקודות.",
+		"hint_practice": "מצאו כל כלי דם. טעויות חוזרות אחרי כמה שאלות עד שתצליחו. כלי דם קטנים הם דקים: אפשר ללחוץ מעט לצדם ועדיין לפגוע. המסתמים נמצאים בתוך הלב: השתמשו ברנטגן או בשכבת המסתמים.",
+		"hint_test": "כל כלי דם פעם אחת, מול השעון, בלי עזרה. השיא שלכם נשמר בדפדפן הזה.",
+		"hints_hint_on": "השמות אומרים מה כלי הדם עושה, כמו „Radial artery (הדופק בשורש כף היד)” ו„Median cubital vein (הווריד של בדיקות הדם במרפק)”.",
+		"hints_hint_off": "שמות אנטומיים בלבד, כמו „Radial artery” ו„Median cubital vein”.",
+		"keys_common": "<kbd>1</kbd>–<kbd>0</kbd> זום (שוב לשמאל, ואז לימין) · <kbd>Esc</kbd> ביטול הבחירה, ואז התרחקות · <kbd>V</kbd> פקודות קוליות · <kbd>L</kbd> שכבות · <kbd>H</kbd> רמזים · <kbd>X</kbd> רנטגן · <kbd>B</kbd> עצמות · <kbd>C</kbd> תצוגה נקייה · <kbd>R</kbd> איפוס התצוגה",
+		"peel_on": "מצב קילוף פועל: לחיצה על כלי דם מסתירה אותו.",
+		"layer_toast": [
+			"הכול: עורקים, ורידים והלב",
+			"עורקים והלב: הוורידים מוסתרים",
+			"מסתמים: רק פנים הלב"
+		],
+		"drains": "מנקז:",
+		"receives": "מקבל:",
+		"sends": "שואב אל:",
+		"between": "בין:"
+	},
+	"units": {
+		"ra": [
+			"Right atrium (מקבל דם כחול מהגוף)",
+			"Right atrium"
+		],
+		"rv": [
+			"Right ventricle (שואב אל הריאות)",
+			"Right ventricle"
+		],
+		"la": [
+			"Left atrium (מקבל דם אדום מהריאות)",
+			"Left atrium"
+		],
+		"lv": [
+			"Left ventricle (שואב לכל הגוף; הדופן העבה ביותר)",
+			"Left ventricle"
+		],
+		"pap_ant_rv": [
+			"Anterior papillary muscle of the right ventricle",
+			"Anterior papillary muscle of right ventricle"
+		],
+		"pap_inf_rv": [
+			"Inferior papillary muscle of the right ventricle",
+			"Inferior papillary muscle of right ventricle"
+		],
+		"pap_sept_rv": [
+			"Septal papillary muscle of the right ventricle",
+			"Septal papillary muscle of right ventricle"
+		],
+		"pap_inf_lv": [
+			"Inferior papillary muscle of the left ventricle",
+			"Inferior papillary muscle of left ventricle"
+		],
+		"leaflet_lc": [
+			"Left coronary leaflet of the aortic valve",
+			"Left coronary leaflet"
+		],
+		"leaflet_rc": [
+			"Right coronary leaflet of the aortic valve",
+			"Right coronary leaflet"
+		],
+		"leaflet_nc": [
+			"Non-coronary leaflet of the aortic valve (האחורי)",
+			"Non-coronary leaflet"
+		],
+		"pv_ant": [
+			"Anterior leaflet of the pulmonary valve",
+			"Anterior semilunar leaflet of pulmonary valve"
+		],
+		"pv_left": [
+			"Left leaflet of the pulmonary valve",
+			"Left semilunar leaflet of pulmonary valve"
+		],
+		"pv_right": [
+			"Right leaflet of the pulmonary valve",
+			"Right semilunar leaflet of pulmonary valve"
+		],
+		"tri_septal": [
+			"Septal leaflet of the tricuspid valve",
+			"Septal leaflet of tricuspid valve"
+		],
+		"tri_inf": [
+			"Inferior (posterior) leaflet of the tricuspid valve",
+			"Inferior leaflet of tricuspid valve"
+		],
+		"mitral_post": [
+			"Posterior leaflet of the mitral valve",
+			"Posterior leaflet of mitral valve"
+		],
+		"lca_main": [
+			"Left coronary artery (הגזע הראשי השמאלי)",
+			"Left coronary artery"
+		],
+		"lad": [
+			"Anterior interventricular artery (LAD, „יוצר האלמנות”)",
+			"Anterior interventricular artery (LAD)"
+		],
+		"cx": [
+			"Circumflex artery (מקיף את הצד השמאלי של הלב)",
+			"Circumflex artery"
+		],
+		"rca": [
+			"Right coronary artery (הצד הימני והצד התחתון; קוצב הלב הטבעי)",
+			"Right coronary artery"
+		],
+		"coronary_sinus": [
+			"Coronary sinus (אוסף את הדם הוורידי של הלב עצמו אל העלייה הימנית)",
+			"Coronary sinus"
+		],
+		"great_cardiac_v": [
+			"Great cardiac vein (עובר לצד ה־LAD, ואז מסתובב לגב הלב)",
+			"Great cardiac vein"
+		],
+		"middle_cardiac_v": [
+			"Middle cardiac vein (החריץ האחורי שבין החדרים)",
+			"Middle cardiac vein"
+		],
+		"inf_lv_v": [
+			"Inferior vein of the left ventricle (הווריד האחורי)",
+			"Inferior vein of left ventricle"
+		],
+		"asc_aorta": [
+			"Ascending aorta (החלק הראשון; ממנו יוצאים העורקים הכליליים)",
+			"Ascending aorta"
+		],
+		"aortic_arch": [
+			"Aortic arch (ממנה יוצאים שלושת הענפים לראש ולזרועות)",
+			"Aortic arch"
+		],
+		"pulmonary_trunk": [
+			"Pulmonary trunk (דם כחול מהחדר הימני; מתפצל לשמאל ולימין)",
+			"Pulmonary trunk"
+		],
+		"pulm_artery": [
+			"Pulmonary artery (אחד לכל ריאה)",
+			"Pulmonary artery"
+		],
+		"lobar_pa": [
+			"Lobar arteries of the right lung (עליון, אמצעי, תחתון)",
+			"Lobar arteries of right lung"
+		],
+		"segmental_pa": [
+			"Segmental pulmonary arteries (אחד לכל מקטע ריאה)",
+			"Segmental pulmonary arteries"
+		],
+		"sup_pv": [
+			"Superior pulmonary vein"
+		],
+		"inf_pv": [
+			"Inferior pulmonary vein"
+		],
+		"segmental_pv": [
+			"Branches of the pulmonary veins (אחד לכל מקטע ריאה)",
+			"Segmental pulmonary veins"
+		],
+		"svc": [
+			"Superior vena cava (מחזיר דם מהראש ומהזרועות)",
+			"Superior vena cava"
+		],
+		"ivc": [
+			"Inferior vena cava (מחזיר דם ממתחת לסרעפת)",
+			"Inferior vena cava"
+		],
+		"common_carotid": [
+			"Common carotid artery (הדופק בצוואר)",
+			"Common carotid artery"
+		],
+		"ext_carotid": [
+			"External carotid artery (הפנים, הקרקפת, הלסת)",
+			"External carotid artery"
+		],
+		"int_carotid": [
+			"Internal carotid artery (אל המוח והעין; בלי ענפים בצוואר)",
+			"Internal carotid artery"
+		],
+		"vertebral_a": [
+			"Vertebral artery (עולה דרך חורים בחוליות הצוואר אל המוח)",
+			"Vertebral artery"
+		],
+		"asc_pharyngeal": [
+			"Ascending pharyngeal artery (הגרון; הענף הדק ביותר של עורק התרדמה)",
+			"Ascending pharyngeal artery"
+		],
+		"thyrocervical_trunk": [
+			"Thyrocervical trunk (גזע קצר מהעורק התת־בריחי)",
+			"Thyrocervical trunk"
+		],
+		"inferior_thyroid": [
+			"Inferior thyroid artery (בלוטת התריס ובלוטות יותרת התריס)",
+			"Inferior thyroid artery"
+		],
+		"transverse_cervical": [
+			"Transverse cervical artery (לרוחב הצוואר אל שריר הטרפז)",
+			"Transverse cervical artery"
+		],
+		"costocervical": [
+			"Costocervical trunk (שרירי הצוואר העמוקים ושני המרווחים העליונים בין הצלעות)",
+			"Costocervical trunk"
+		],
+		"int_jugular": [
+			"Internal jugular vein (הניקוז הראשי של המוח, לצד עורק התרדמה)",
+			"Internal jugular vein"
+		],
+		"ext_jugular": [
+			"External jugular vein (זה שרואים בצד הצוואר)",
+			"External jugular vein"
+		],
+		"ant_jugular": [
+			"Anterior jugular vein (קדמת הצוואר)",
+			"Anterior jugular vein"
+		],
+		"vertebral_v": [
+			"Vertebral vein (עם העורק החולייתי)",
+			"Vertebral vein"
+		],
+		"sup_thyroid_v": [
+			"Superior thyroid vein"
+		],
+		"lingual_v": [
+			"Lingual vein (הלשון)",
+			"Lingual vein"
+		],
+		"facial_a_trunk": [
+			"Facial artery (ממששים אותו על הלסת, לפני שריר הלעיסה)",
+			"Facial artery"
+		],
+		"labial_a": [
+			"Labial arteries (השפתיים)",
+			"Labial arteries"
+		],
+		"angular_a": [
+			"Angular artery (סוף עורק הפנים, ליד האף והעין)",
+			"Angular artery"
+		],
+		"submental_a": [
+			"Submental artery (מתחת לסנטר)",
+			"Submental artery"
+		],
+		"stemporal_trunk": [
+			"Superficial temporal artery (מעל הרקה; ממששים אותו לפני האוזן)",
+			"Superficial temporal artery"
+		],
+		"frontal_branch": [
+			"Frontal branch of the superficial temporal artery (המצח)",
+			"Frontal branch of superficial temporal artery"
+		],
+		"transverse_facial": [
+			"Transverse facial artery (לרוחב הלחי, מתחת לעצם הלחי)",
+			"Transverse facial artery"
+		],
+		"occipital_a": [
+			"Occipital artery (החלק האחורי של הקרקפת)",
+			"Occipital artery"
+		],
+		"maxillary_trunk": [
+			"Maxillary artery (מאחורי מפרק הלסת, אל עומק הפנים)",
+			"Maxillary artery"
+		],
+		"inferior_alveolar": [
+			"Inferior alveolar artery (דרך הלסת אל השיניים התחתונות והסנטר)",
+			"Inferior alveolar artery"
+		],
+		"deep_temporal": [
+			"Deep temporal arteries (שריר הרקה)",
+			"Deep temporal arteries"
+		],
+		"buccal_a": [
+			"Buccal artery (הלחי)",
+			"Buccal artery"
+		],
+		"post_sup_alveolar": [
+			"Posterior superior alveolar artery (השיניים האחוריות העליונות)",
+			"Posterior superior alveolar artery"
+		],
+		"infraorbital": [
+			"Infra-orbital artery (הלחי והשיניים הקדמיות העליונות)",
+			"Infra-orbital artery"
+		],
+		"palatine_a": [
+			"Palatine arteries (החך)",
+			"Palatine arteries"
+		],
+		"sphenopalatine": [
+			"Sphenopalatine artery (האף; העורק של דימומי האף)",
+			"Sphenopalatine artery"
+		],
+		"pterygoid_canal_a": [
+			"Artery of the pterygoid canal",
+			"Artery of pterygoid canal"
+		],
+		"middle_meningeal": [
+			"Middle meningeal artery (הקרום הקשה; נקרע בשברי גולגולת ברקה)",
+			"Middle meningeal artery"
+		],
+		"ophthalmic_trunk": [
+			"Ophthalmic artery (הענף הראשון של עורק התרדמה הפנימי, אל ארובת העין)",
+			"Ophthalmic artery"
+		],
+		"central_retinal": [
+			"Central retinal artery (אספקת הדם היחידה של הרשתית)",
+			"Central retinal artery"
+		],
+		"ciliary_a": [
+			"Ciliary arteries (דופן גלגל העין)",
+			"Ciliary arteries"
+		],
+		"lacrimal_a": [
+			"Lacrimal artery (בלוטת הדמעות)",
+			"Lacrimal artery"
+		],
+		"ethmoidal_a": [
+			"Ethmoidal arteries (תקרת האף)",
+			"Ethmoidal arteries"
+		],
+		"supraorbital_a": [
+			"Supra-orbital artery (המצח, יוצא מעל ארובת העין)",
+			"Supra-orbital artery"
+		],
+		"supratrochlear_a": [
+			"Supratrochlear artery (המצח, ליד קו האמצע)",
+			"Supratrochlear artery"
+		],
+		"facial_v_trunk": [
+			"Facial vein (מלווה את עורק הפנים, בלי מסתמים)",
+			"Facial vein"
+		],
+		"angular_v": [
+			"Angular vein (הזווית הפנימית של העין; מתחבר לסינוס המערתי)",
+			"Angular vein"
+		],
+		"labial_v": [
+			"Labial veins (השפתיים)",
+			"Labial veins"
+		],
+		"submental_v": [
+			"Submental vein (מתחת לסנטר)",
+			"Submental vein"
+		],
+		"retromandibular_v": [
+			"Retromandibular vein (מאחורי הלסת, בתוך בלוטת הרוק שליד האוזן)",
+			"Retromandibular vein"
+		],
+		"stemporal_v": [
+			"Superficial temporal veins (הרקה)",
+			"Superficial temporal veins"
+		],
+		"maxillary_v": [
+			"Maxillary veins (עומק הפנים)",
+			"Maxillary veins"
+		],
+		"occipital_v": [
+			"Occipital vein (החלק האחורי של הקרקפת)",
+			"Occipital vein"
+		],
+		"post_auricular_v": [
+			"Posterior auricular vein (מאחורי האוזן)",
+			"Posterior auricular vein"
+		],
+		"ophthalmic_v": [
+			"Ophthalmic veins (מארובת העין אל הסינוס המערתי)",
+			"Ophthalmic veins"
+		],
+		"basilar": [
+			"Basilar artery (שני העורקים החולייתיים מאוחדים, עוברים מתחת לגשר המוח)",
+			"Basilar artery"
+		],
+		"pontine_branches": [
+			"Pontine branches of the basilar artery (זרדים זעירים אל גשר המוח)",
+			"Pontine branches of basilar artery"
+		],
+		"aca_trunk": [
+			"Anterior cerebral artery (קדימה ולמעלה בין ההמיספרות)",
+			"Anterior cerebral artery"
+		],
+		"pericallosal": [
+			"Pericallosal artery (לאורך החלק העליון של הגוף המיולן)",
+			"Pericallosal artery"
+		],
+		"callosomarginal": [
+			"Callosomarginal artery (פני השטח הפנימיים של האונה המצחית)",
+			"Callosomarginal artery"
+		],
+		"orbitofrontal_a": [
+			"Orbitofrontal branches (הצד התחתון של האונה המצחית)",
+			"Orbitofrontal branches of anterior cerebral artery"
+		],
+		"acom": [
+			"Anterior communicating artery (חיבור קצר בין שני העורקים המוחיים הקדמיים; המקום הנפוץ ביותר למפרצת)",
+			"Anterior communicating artery"
+		],
+		"mca_m1": [
+			"Middle cerebral artery, M1 segment (הגזע, עד הסדק הסילביאני)",
+			"Middle cerebral artery (M1)"
+		],
+		"mca_m2": [
+			"Middle cerebral artery, M2 segment (ענפי האינסולה, בעומק הסדק הסילביאני)",
+			"Middle cerebral artery (M2)"
+		],
+		"mca_m3": [
+			"Middle cerebral artery, M3 segment (יוצא מהסדק אל פני השטח)",
+			"Middle cerebral artery (M3)"
+		],
+		"mca_cortical": [
+			"Cortical branches of the middle cerebral artery (המצחיים, הקודקודיים והרקתיים)",
+			"Cortical branches of middle cerebral artery"
+		],
+		"striate": [
+			"Lenticulostriate arteries (ענפים עמוקים זעירים; אלה שמדממים ביתר לחץ דם)",
+			"Lateral striate branches"
+		],
+		"pca_trunk": [
+			"Posterior cerebral artery (סביב המוח התיכון אל אחורי המוח)",
+			"Posterior cerebral artery"
+		],
+		"pca_branches": [
+			"Occipital branches of the posterior cerebral artery (קליפת הראייה)",
+			"Occipital branches of posterior cerebral artery"
+		],
+		"pcom": [
+			"Posterior communicating artery (מחבר בין מערכת עורקי התרדמה למערכת העורק הבזילרי)",
+			"Posterior communicating artery"
+		],
+		"sca": [
+			"Superior cerebellar artery (החלק העליון של המוח הקטן)",
+			"Superior cerebellar artery"
+		],
+		"aica": [
+			"Anterior inferior cerebellar artery (AICA; הצד התחתון הקדמי של המוח הקטן, האוזן הפנימית)",
+			"Anterior inferior cerebellar artery"
+		],
+		"pica": [
+			"Posterior inferior cerebellar artery (PICA; אחורי המוח הקטן וצד המוח המוארך)",
+			"Posterior inferior cerebellar artery"
+		],
+		"ant_spinal": [
+			"Anterior spinal artery (לאורך קדמת חוט השדרה)",
+			"Anterior spinal artery"
+		],
+		"sss": [
+			"Superior sagittal sinus (לאורך ראש הגולגולת, מלפנים לאחור)",
+			"Superior sagittal sinus"
+		],
+		"iss": [
+			"Inferior sagittal sinus (השפה התחתונה של מגל המוח)",
+			"Inferior sagittal sinus"
+		],
+		"straight_sinus": [
+			"Straight sinus (מחבר את הסינוס הסגיטלי התחתון לאחורי הגולגולת)",
+			"Straight sinus"
+		],
+		"transverse_sinus": [
+			"Transverse sinus (לרוחב אחורי הגולגולת)",
+			"Transverse sinus"
+		],
+		"sigmoid_sinus": [
+			"Sigmoid sinus (עיקול בצורת S אל וריד הצוואר הפנימי)",
+			"Sigmoid sinus"
+		],
+		"cavernous_sinus": [
+			"Cavernous sinus (ליד יותרת המוח; עורק התרדמה ועצבי העין עוברים דרכו)",
+			"Cavernous sinus"
+		],
+		"intercavernous": [
+			"Intercavernous sinuses (מחברים את שני הסינוסים המערתיים סביב יותרת המוח)",
+			"Intercavernous sinuses"
+		],
+		"petrosal_sinuses": [
+			"Petrosal sinuses (לאורך החלק הסלעי של עצם הרקה)",
+			"Petrosal sinuses"
+		],
+		"occipital_sinus": [
+			"Occipital sinus (קטן, בחלק האחורי של רצפת הגולגולת)",
+			"Occipital sinus"
+		],
+		"basilar_plexus": [
+			"Basilar venous plexus (רשת על ה־clivus)",
+			"Basilar venous plexus"
+		],
+		"brachiocephalic_trunk": [
+			"Brachiocephalic trunk (הענף הראשון של הקשת; אל הזרוע הימנית ואל צד ימין של הראש)",
+			"Brachiocephalic trunk"
+		],
+		"subclavian_a": [
+			"Subclavian artery (מתחת לעצם הבריח, בדרכו אל הזרוע)",
+			"Subclavian artery"
+		],
+		"thoracic_aorta": [
+			"Thoracic aorta (אבי העורקים היורד בבית החזה, משמאל לעמוד השדרה)",
+			"Thoracic aorta"
+		],
+		"post_intercostal_a": [
+			"Posterior intercostal arteries (מאבי העורקים, אחד מתחת לכל צלע)",
+			"Posterior intercostal arteries"
+		],
+		"sup_phrenic_a": [
+			"Superior phrenic arteries (הצד העליון של הסרעפת)",
+			"Superior phrenic arteries"
+		],
+		"int_thoracic_trunk": [
+			"Internal thoracic artery (יורד לאורך הצד הפנימי של דופן החזה, לצד עצם החזה)",
+			"Internal thoracic artery"
+		],
+		"sup_epigastric_a": [
+			"Superior epigastric artery (אל נדן שריר הבטן הישר)",
+			"Superior epigastric artery"
+		],
+		"musculophrenic_a": [
+			"Musculophrenic artery (לאורך שפת הצלעות אל הסרעפת)",
+			"Musculophrenic artery"
+		],
+		"brachiocephalic_v": [
+			"Brachiocephalic vein (וריד הצוואר ועוד הווריד התת־בריחי; שניהם מתאחדים לווריד הנבוב העליון)",
+			"Brachiocephalic vein"
+		],
+		"subclavian_v": [
+			"Subclavian vein (הדם של הזרוע, מתחת לעצם הבריח)",
+			"Subclavian vein"
+		],
+		"azygos_v": [
+			"Azygos vein (עולה בצד ימין של עמוד השדרה אל הווריד הנבוב העליון)",
+			"Azygos vein"
+		],
+		"hemiazygos_v": [
+			"Hemi-azygos vein (צד שמאל, החזה התחתון)",
+			"Hemi-azygos vein"
+		],
+		"acc_hemiazygos_v": [
+			"Accessory hemi-azygos vein (צד שמאל, החזה העליון)",
+			"Accessory hemi-azygos vein"
+		],
+		"sup_intercostal_v": [
+			"Superior intercostal vein (המרווחים העליונים בין הצלעות)",
+			"Superior intercostal vein"
+		],
+		"subcostal_v": [
+			"Subcostal vein (מתחת לצלע האחרונה)",
+			"Subcostal vein"
+		],
+		"asc_lumbar_v": [
+			"Ascending lumbar vein (מחבר את הוורידים המותניים למערכת ה־azygos)",
+			"Ascending lumbar vein"
+		],
+		"int_thoracic_v": [
+			"Internal thoracic veins (עם העורק, אל הווריד הזרועי־ראשי)",
+			"Internal thoracic veins"
+		],
+		"sup_phrenic_v": [
+			"Right superior phrenic vein"
+		],
+		"abdominal_aorta": [
+			"Abdominal aorta (מהסרעפת ועד ההתפצלות שלו בגובה L4)",
+			"Abdominal aorta"
+		],
+		"celiac_trunk": [
+			"Coeliac trunk (קצר ורחב; הענף הראשון שאינו בזוג, בגובה T12)",
+			"Coeliac trunk"
+		],
+		"left_gastric": [
+			"Left gastric artery (העקמומיות הקטנה של הקיבה)",
+			"Left gastric artery"
+		],
+		"splenic_a": [
+			"Splenic artery (מתפתל לאורך הלבלב אל הטחול)",
+			"Splenic artery"
+		],
+		"hepatic_a": [
+			"Common and proper hepatic arteries (הכבד)",
+			"Hepatic arteries"
+		],
+		"gastroduodenal": [
+			"Gastroduodenal artery (מאחורי התריסריון; נשחק בכיבים)",
+			"Gastroduodenal artery"
+		],
+		"sma_trunk": [
+			"Superior mesenteric artery (בגובה L1, נפרש כמניפה אל המזנטריום)",
+			"Superior mesenteric artery"
+		],
+		"ileocolic": [
+			"Ileocolic artery (המעי העיוור, התוספתן, סוף המעי הכרוכי)",
+			"Ileocolic artery"
+		],
+		"right_colic": [
+			"Right colic artery (המעי הגס העולה)",
+			"Right colic artery"
+		],
+		"middle_colic": [
+			"Middle colic artery (המעי הגס הרוחבי)",
+			"Middle colic artery"
+		],
+		"inf_pancreaticoduodenal": [
+			"Inferior pancreaticoduodenal arteries (ראש הלבלב והתריסריון)",
+			"Inferior pancreaticoduodenal arteries"
+		],
+		"ima_trunk": [
+			"Inferior mesenteric artery (בגובה L3, אל המעי הגס השמאלי)",
+			"Inferior mesenteric artery"
+		],
+		"left_colic": [
+			"Left colic artery (המעי הגס היורד)",
+			"Left colic artery"
+		],
+		"sigmoid_a": [
+			"Sigmoid arteries (הסיגמה)",
+			"Sigmoid arteries"
+		],
+		"sup_rectal": [
+			"Superior rectal artery (סוף ה־IMA; החלחולת)",
+			"Superior rectal artery"
+		],
+		"marginal_a": [
+			"Marginal artery (של דראמונד; מחבר את כל עורקי המעי הגס לאורכו)",
+			"Marginal artery"
+		],
+		"renal_a_trunk": [
+			"Renal artery (הימני עובר מאחורי הווריד הנבוב התחתון)",
+			"Renal artery"
+		],
+		"renal_divisions": [
+			"Anterior and posterior branches of the renal artery",
+			"Branches of renal artery"
+		],
+		"intrarenal_a": [
+			"Intrarenal arteries (המקטעיים והבין־אונתיים, בתוך הכליה)",
+			"Intrarenal arteries"
+		],
+		"gonadal_a": [
+			"Testicular artery (עורק בלוטות המין; ארוך, יוצא מאבי העורקים עצמו)",
+			"Testicular artery"
+		],
+		"inf_suprarenal": [
+			"Inferior suprarenal artery (בלוטת יותרת הכליה, מעורק הכליה)",
+			"Inferior suprarenal artery"
+		],
+		"inf_phrenic_a": [
+			"Inferior phrenic artery (הצד התחתון של הסרעפת)",
+			"Inferior phrenic artery"
+		],
+		"lumbar_a": [
+			"Lumbar arteries (ארבעה זוגות מגב אבי העורקים)",
+			"Lumbar arteries"
+		],
+		"renal_v": [
+			"Renal vein (השמאלי ארוך ועובר מתחת ל־SMA)",
+			"Renal vein"
+		],
+		"intrarenal_v": [
+			"Intrarenal veins (בתוך הכליה)",
+			"Intrarenal veins"
+		],
+		"hepatic_v": [
+			"Hepatic veins (מהכבד אל הווריד הנבוב התחתון, ממש מתחת לסרעפת)",
+			"Hepatic veins"
+		],
+		"gonadal_v": [
+			"Testicular vein (וריד בלוטות המין; השמאלי מתנקז אל וריד הכליה)",
+			"Testicular vein"
+		],
+		"lumbar_v": [
+			"Lumbar veins (אל הווריד הנבוב התחתון)",
+			"Lumbar veins"
+		],
+		"portal_v": [
+			"Hepatic portal vein (כל הדם של המעיים, אל הכבד)",
+			"Hepatic portal vein"
+		],
+		"smv": [
+			"Superior mesenteric vein (המעי הדק והמעי הגס הימני)",
+			"Superior mesenteric vein"
+		],
+		"splenic_v": [
+			"Splenic vein (מאחורי הלבלב, מתאחד עם ה־SMV לווריד השער)",
+			"Splenic vein"
+		],
+		"imv": [
+			"Inferior mesenteric vein (המעי הגס השמאלי, אל וריד הטחול)",
+			"Inferior mesenteric vein"
+		],
+		"portal_tribs": [
+			"Tributaries of the portal system (ורידי המעי הגס, הסיגמה והקיבה־חוֹפֶה)",
+			"Portal tributaries"
+		],
+		"common_iliac_a": [
+			"Common iliac artery (שני ענפי הקצה של אבי העורקים)",
+			"Common iliac artery"
+		],
+		"external_iliac_a": [
+			"External iliac artery (לאורך שפת האגן; ממשיך כעורק הירך)",
+			"External iliac artery"
+		],
+		"int_iliac_trunk": [
+			"Internal iliac artery (אל האגן; חלוקה קדמית ואחורית)",
+			"Internal iliac artery"
+		],
+		"sup_gluteal_a": [
+			"Superior gluteal artery (יוצא דרך החריץ השתי הגדול אל הישבן)",
+			"Superior gluteal artery"
+		],
+		"inf_gluteal_a": [
+			"Inferior gluteal artery (החלק התחתון של הישבן)",
+			"Inferior gluteal artery"
+		],
+		"obturator_a": [
+			"Obturator artery (דרך התעלה החוסמת אל הירך הפנימית)",
+			"Obturator artery"
+		],
+		"int_pudendal_a": [
+			"Internal pudendal artery (החיץ ואיברי המין)",
+			"Internal pudendal artery"
+		],
+		"iliolumbar_a": [
+			"Iliolumbar artery (חוזר למעלה אל שקע הכסל והגב התחתון)",
+			"Iliolumbar artery"
+		],
+		"penile_a": [
+			"Arteries of the penis (הגבי והעמוק)",
+			"Penile arteries"
+		],
+		"inf_epigastric_a": [
+			"Inferior epigastric artery (עולה מאחורי שריר הבטן הישר; סימן הדרך בבקע)",
+			"Inferior epigastric artery"
+		],
+		"median_sacral": [
+			"Median sacral artery („הזנב” של אבי העורקים, לאורך עצם העצה)",
+			"Median sacral artery"
+		],
+		"common_iliac_v": [
+			"Common iliac vein (השניים מתאחדים בגובה L5 לווריד הנבוב התחתון)",
+			"Common iliac vein"
+		],
+		"external_iliac_v": [
+			"External iliac vein (וריד הירך, בהמשכו אל האגן)",
+			"External iliac vein"
+		],
+		"int_iliac_v_trunk": [
+			"Internal iliac vein (מנקז את האגן)",
+			"Internal iliac vein"
+		],
+		"gluteal_v": [
+			"Gluteal veins (הישבן)",
+			"Gluteal veins"
+		],
+		"int_pudendal_v": [
+			"Internal pudendal vein (החיץ)",
+			"Internal pudendal vein"
+		],
+		"lateral_sacral_v": [
+			"Lateral sacral veins (קדמת עצם העצה)",
+			"Lateral sacral veins"
+		],
+		"iliolumbar_v": [
+			"Iliolumbar vein"
+		],
+		"penile_v": [
+			"Dorsal veins of the penis (העמוק והשטחי)",
+			"Dorsal veins of penis"
+		],
+		"inf_epigastric_v": [
+			"Inferior epigastric vein"
+		],
+		"axillary_trunk": [
+			"Axillary artery (העורק התת־בריחי בשמו החדש מהצלע הראשונה, דרך בית השחי)",
+			"Axillary artery"
+		],
+		"thoracoacromial": [
+			"Thoraco-acromial artery (גזע קצר אל שרירי החזה והכתף)",
+			"Thoraco-acromial artery"
+		],
+		"lateral_thoracic_a": [
+			"Lateral thoracic artery (לאורך צד החזה; השד)",
+			"Lateral thoracic artery"
+		],
+		"subscapular_a": [
+			"Subscapular artery (עם הענף הסובב של השכמה והענף החזי־גבי)",
+			"Subscapular artery"
+		],
+		"circumflex_humeral": [
+			"Circumflex humeral arteries (סביב צוואר עצם הזרוע)",
+			"Circumflex humeral arteries"
+		],
+		"suprascapular_a": [
+			"Suprascapular artery (מעל חריץ השכמה אל שרירי השכמה)",
+			"Suprascapular artery"
+		],
+		"brachial_trunk": [
+			"Brachial artery (הצד הפנימי של הזרוע, ממששים אותו בקפל המרפק)",
+			"Brachial artery"
+		],
+		"deep_brachial": [
+			"Deep brachial artery (profunda brachii; מתפתל סביב גב הזרוע עם העצב הרדיאלי)",
+			"Deep brachial artery"
+		],
+		"collateral_a": [
+			"Collateral arteries of the elbow (הרשת שסביב המפרק)",
+			"Collateral arteries of arm"
+		],
+		"cephalic_v": [
+			"Cephalic vein (הצד החיצוני של הזרוע, עולה בחריץ אל הכתף)",
+			"Cephalic vein"
+		],
+		"basilic_v": [
+			"Basilic vein (הצד הפנימי של הזרוע; ממשיך כווריד בית השחי)",
+			"Basilic vein"
+		],
+		"median_cubital": [
+			"Median cubital vein (הווריד של בדיקות הדם במרפק)",
+			"Median cubital vein"
+		],
+		"axillary_v": [
+			"Axillary vein (בית השחי; ממשיך כווריד התת־בריחי)",
+			"Axillary vein"
+		],
+		"brachial_v": [
+			"Brachial veins (בזוגות, משני צדי העורק)",
+			"Brachial veins"
+		],
+		"circumflex_humeral_v": [
+			"Circumflex humeral veins"
+		],
+		"subscapular_v": [
+			"Subscapular vein (עם הענף הסובב של השכמה והענף החזי־גבי)",
+			"Subscapular vein"
+		],
+		"lateral_thoracic_v": [
+			"Lateral thoracic vein"
+		],
+		"suprascapular_v": [
+			"Suprascapular vein (מעל השכמה)",
+			"Suprascapular vein"
+		],
+		"radial_trunk": [
+			"Radial artery (צד האגודל של האמה; ממששים אותו בשורש כף היד)",
+			"Radial artery"
+		],
+		"palmar_carpal_r": [
+			"Palmar carpal branch of the radial artery",
+			"Palmar carpal branch of radial artery"
+		],
+		"dorsal_carpal_arch": [
+			"Dorsal carpal arch (רשת על גב שורש כף היד)",
+			"Dorsal carpal anastomosis"
+		],
+		"deep_palmar_arch": [
+			"Deep palmar arch (בעיקר מהעורק הרדיאלי, מתחת לגידים)",
+			"Deep palmar arch"
+		],
+		"ulnar_trunk": [
+			"Ulnar artery (צד הזרת של האמה)",
+			"Ulnar artery"
+		],
+		"ulnar_recurrent": [
+			"Ulnar recurrent arteries (חוזרים למעלה אל המרפק)",
+			"Ulnar recurrent artery"
+		],
+		"common_interosseous": [
+			"Common interosseous artery (קצר, יוצא מהעורק האולנרי)",
+			"Common interosseous artery"
+		],
+		"post_interosseous": [
+			"Posterior interosseous artery (גב האמה)",
+			"Posterior interosseous artery"
+		],
+		"dorsal_carpal_u": [
+			"Dorsal carpal branch of the ulnar artery",
+			"Dorsal carpal branch of ulnar artery"
+		],
+		"superficial_palmar_arch": [
+			"Superficial palmar arch (בעיקר מהעורק האולנרי, ממש מתחת לכף היד)",
+			"Superficial palmar arch"
+		],
+		"digital_a_hand": [
+			"Digital arteries of the hand (לאורך שני הצדדים של כל אצבע)",
+			"Digital arteries of hand"
+		],
+		"forearm_deep_v": [
+			"Radial and ulnar veins (עמוקים, בזוגות, עם העורקים)",
+			"Radial and ulnar veins"
+		],
+		"median_antebrachial_v": [
+			"Median antebrachial vein (אמצע קדמת האמה)",
+			"Median antebrachial vein"
+		],
+		"dorsal_venous_network": [
+			"Dorsal venous network of the hand (כאן מתחילים הווריד הצפלי והווריד הבזילי)",
+			"Dorsal venous network of hand"
+		],
+		"palmar_venous": [
+			"Palmar venous arches (עם הקשתות העורקיות)",
+			"Palmar venous arches"
+		],
+		"femoral_trunk": [
+			"Femoral artery (עורק הכסל החיצוני בשמו החדש מתחת לרצועה המפשעתית)",
+			"Femoral artery"
+		],
+		"deep_femoral": [
+			"Deep femoral artery (profunda femoris; רוב שרירי הירך)",
+			"Deep femoral artery"
+		],
+		"circumflex_femoral": [
+			"Circumflex femoral arteries (סביב צוואר עצם הירך; הפנימי מזין את ראש עצם הירך)",
+			"Circumflex femoral arteries"
+		],
+		"perforating_a": [
+			"Perforating arteries (דרך ה־adductor magnus אל שרירי הירך האחורית)",
+			"Perforating arteries"
+		],
+		"superficial_femoral_br": [
+			"Superficial branches of the femoral artery (האפיגסטרי והפודנדלי החיצוני)",
+			"Superficial branches of femoral artery"
+		],
+		"femoral_v": [
+			"Femoral vein (בצד הפנימי של עורק הירך במפשעה)",
+			"Femoral vein"
+		],
+		"deep_femoral_v": [
+			"Deep femoral vein (וריד הירך העמוק)",
+			"Deep femoral vein"
+		],
+		"great_saphenous": [
+			"Great saphenous vein (הצד הפנימי של הרגל, מהקרסול עד המפשעה; הווריד הארוך ביותר, משמש להשתלות)",
+			"Great saphenous vein"
+		],
+		"circumflex_femoral_v": [
+			"Circumflex femoral veins"
+		],
+		"external_pudendal_v": [
+			"External pudendal veins (אל הווריד הספנוסי הגדול)",
+			"External pudendal veins"
+		],
+		"superficial_epigastric_v": [
+			"Superficial epigastric vein (עור הבטן התחתונה, אל הווריד הספנוסי הגדול)",
+			"Superficial epigastric vein"
+		],
+		"perforating_v": [
+			"Perforating veins (מחברים את הוורידים השטחיים לעמוקים)",
+			"Perforating veins"
+		],
+		"popliteal_a": [
+			"Popliteal artery (מאחורי הברך; העמוק ביותר בשקע)",
+			"Popliteal artery"
+		],
+		"genicular_a": [
+			"Genicular arteries (הרשת שסביב הברך)",
+			"Genicular arteries"
+		],
+		"anterior_tibial": [
+			"Anterior tibial artery (דרך הקרום הבין־גרמי, יורד לאורך קדמת השוק)",
+			"Anterior tibial artery"
+		],
+		"post_tibial_trunk": [
+			"Posterior tibial artery (יורד בגב השוק, מאחורי הקרסול הפנימי)",
+			"Posterior tibial artery"
+		],
+		"calcaneal_pt": [
+			"Calcaneal branches of the posterior tibial artery (העקב)",
+			"Calcaneal branches of posterior tibial artery"
+		],
+		"fibular_a": [
+			"Fibular artery (הפרונאלי; יורד בצד החיצוני של השוק לצד השוקית)",
+			"Fibular artery"
+		],
+		"dp_trunk": [
+			"Dorsalis pedis artery (העורק הטיביאלי הקדמי בהמשכו מעל גב כף הרגל)",
+			"Dorsalis pedis artery"
+		],
+		"lateral_tarsal": [
+			"Lateral tarsal artery (לרוחב גב כף הרגל)",
+			"Lateral tarsal artery"
+		],
+		"arcuate_a": [
+			"Arcuate artery and dorsal metatarsal arteries (מגב כף הרגל אל האצבעות)",
+			"Arcuate and dorsal metatarsal arteries"
+		],
+		"deep_plantar_a": [
+			"Deep plantar artery (צולל בין שתי עצמות המסרק הראשונות ומשלים את קשת כף הרגל)",
+			"Deep plantar artery"
+		],
+		"medial_plantar_a": [
+			"Medial plantar artery (הצד הפנימי של כף הרגל)",
+			"Medial plantar artery"
+		],
+		"lateral_plantar_a": [
+			"Lateral plantar artery (הצד החיצוני של כף הרגל, ואז מתקשת לרוחבה כקשת כף הרגל)",
+			"Lateral plantar artery"
+		],
+		"plantar_arch": [
+			"Plantar arch and digital arteries (בעומק כף הרגל, עד האצבעות)",
+			"Plantar arch and plantar digital arteries"
+		],
+		"popliteal_v": [
+			"Popliteal vein (מאחורי הברך, בין העורק לעצב)",
+			"Popliteal vein"
+		],
+		"small_saphenous": [
+			"Small saphenous vein (עולה בגב השוק אל וריד שקע הברך)",
+			"Small saphenous vein"
+		],
+		"deep_leg_v": [
+			"Deep veins of the leg (הטיביאליים והפרונאליים, בזוגות עם העורקים; כאן מתחילים קרישי דם עמוקים)",
+			"Deep veins of leg"
+		],
+		"genicular_v": [
+			"Genicular veins (סביב הברך)",
+			"Genicular veins"
+		],
+		"dorsal_venous_arch": [
+			"Dorsal venous arch of the foot (כאן מתחילים הווריד הספנוסי הגדול והקטן)",
+			"Dorsal venous arch of foot"
+		],
+		"plantar_v": [
+			"Plantar veins (המשאבה של כף הרגל, נלחצת בכל צעד)",
+			"Plantar veins"
+		]
+	},
+	"groups": {
+		"ra": [
+			"Right atrium (מקבל דם כחול מהגוף)",
+			"Right atrium"
+		],
+		"rv": [
+			"Right ventricle (שואב אל הריאות)",
+			"Right ventricle"
+		],
+		"la": [
+			"Left atrium (מקבל דם אדום מהריאות)",
+			"Left atrium"
+		],
+		"lv": [
+			"Left ventricle (שואב לכל הגוף; הדופן העבה ביותר)",
+			"Left ventricle"
+		],
+		"papillary": [
+			"Papillary muscles (מחזיקים את דשי המסתם סגורים בעזרת מיתריהם)",
+			"Papillary muscles"
+		],
+		"aortic_valve": [
+			"Aortic valve (שלושה עלים, מהחדר השמאלי לאבי העורקים)",
+			"Aortic valve"
+		],
+		"pulmonary_valve": [
+			"Pulmonary valve (שלושה עלים, מהחדר הימני לגזע עורק הריאה)",
+			"Pulmonary valve"
+		],
+		"tricuspid": [
+			"Tricuspid valve (המסתם העלייתי־חדרי הימני)",
+			"Tricuspid valve"
+		],
+		"mitral": [
+			"Mitral valve (המסתם העלייתי־חדרי השמאלי, הדו־צניפי)",
+			"Mitral valve"
+		],
+		"lca": [
+			"Left coronary artery (רוב החדר השמאלי)",
+			"Left coronary artery"
+		],
+		"rca": [
+			"Right coronary artery (הצד הימני והצד התחתון; קוצב הלב הטבעי)",
+			"Right coronary artery"
+		],
+		"coronary_sinus": [
+			"Coronary sinus (אוסף את הדם הוורידי של הלב עצמו אל העלייה הימנית)",
+			"Coronary sinus"
+		],
+		"cardiac_veins": [
+			"Cardiac veins (הגדול, האמצעי והתחתון)",
+			"Cardiac veins"
+		],
+		"asc_aorta": [
+			"Ascending aorta (החלק הראשון; ממנו יוצאים העורקים הכליליים)",
+			"Ascending aorta"
+		],
+		"aortic_arch": [
+			"Aortic arch (ממנה יוצאים שלושת הענפים לראש ולזרועות)",
+			"Aortic arch"
+		],
+		"pulmonary_trunk": [
+			"Pulmonary trunk (דם כחול מהחדר הימני; מתפצל לשמאל ולימין)",
+			"Pulmonary trunk"
+		],
+		"pulmonary_arteries": [
+			"Pulmonary arteries (דם כחול אל הריאות)",
+			"Pulmonary arteries"
+		],
+		"pulmonary_veins": [
+			"Pulmonary veins (ארבעה, מחזירים דם אדום לעלייה השמאלית)",
+			"Pulmonary veins"
+		],
+		"svc": [
+			"Superior vena cava (מחזיר דם מהראש ומהזרועות)",
+			"Superior vena cava"
+		],
+		"ivc": [
+			"Inferior vena cava (מחזיר דם ממתחת לסרעפת)",
+			"Inferior vena cava"
+		],
+		"common_carotid": [
+			"Common carotid artery (הדופק בצוואר)",
+			"Common carotid artery"
+		],
+		"ext_carotid": [
+			"External carotid artery (הפנים, הקרקפת, הלסת)",
+			"External carotid artery"
+		],
+		"int_carotid": [
+			"Internal carotid artery (אל המוח והעין; בלי ענפים בצוואר)",
+			"Internal carotid artery"
+		],
+		"vertebral_a": [
+			"Vertebral artery (עולה דרך חורים בחוליות הצוואר אל המוח)",
+			"Vertebral artery"
+		],
+		"asc_pharyngeal": [
+			"Ascending pharyngeal artery (הגרון; הענף הדק ביותר של עורק התרדמה)",
+			"Ascending pharyngeal artery"
+		],
+		"thyrocervical": [
+			"Thyrocervical trunk and its branches",
+			"Thyrocervical trunk"
+		],
+		"costocervical": [
+			"Costocervical trunk (שרירי הצוואר העמוקים ושני המרווחים העליונים בין הצלעות)",
+			"Costocervical trunk"
+		],
+		"int_jugular": [
+			"Internal jugular vein (הניקוז הראשי של המוח, לצד עורק התרדמה)",
+			"Internal jugular vein"
+		],
+		"ext_jugular": [
+			"External jugular vein (זה שרואים בצד הצוואר)",
+			"External jugular vein"
+		],
+		"ant_jugular": [
+			"Anterior jugular vein (קדמת הצוואר)",
+			"Anterior jugular vein"
+		],
+		"vertebral_v": [
+			"Vertebral vein (עם העורק החולייתי)",
+			"Vertebral vein"
+		],
+		"sup_thyroid_v": [
+			"Superior thyroid vein"
+		],
+		"lingual_v": [
+			"Lingual vein (הלשון)",
+			"Lingual vein"
+		],
+		"facial_a": [
+			"Facial artery (מתפתל מעל הלסת עד זווית העין)",
+			"Facial artery"
+		],
+		"sup_temporal": [
+			"Superficial temporal artery (הדופק שלפני האוזן)",
+			"Superficial temporal artery"
+		],
+		"occipital_a": [
+			"Occipital artery (החלק האחורי של הקרקפת)",
+			"Occipital artery"
+		],
+		"maxillary": [
+			"Maxillary artery (עומק הפנים: הלסת, השיניים, האף, החך)",
+			"Maxillary artery"
+		],
+		"middle_meningeal": [
+			"Middle meningeal artery (הקרום הקשה; נקרע בשברי גולגולת ברקה)",
+			"Middle meningeal artery"
+		],
+		"ophthalmic": [
+			"Ophthalmic artery (העין והמצח)",
+			"Ophthalmic artery"
+		],
+		"facial_v": [
+			"Facial vein (מנקז את הפנים אל וריד הצוואר הפנימי)",
+			"Facial vein"
+		],
+		"retromandibular_v": [
+			"Retromandibular vein (מאחורי הלסת, בתוך בלוטת הרוק שליד האוזן)",
+			"Retromandibular vein"
+		],
+		"stemporal_v": [
+			"Superficial temporal veins (הרקה)",
+			"Superficial temporal veins"
+		],
+		"maxillary_v": [
+			"Maxillary veins (עומק הפנים)",
+			"Maxillary veins"
+		],
+		"occipital_v": [
+			"Occipital vein (החלק האחורי של הקרקפת)",
+			"Occipital vein"
+		],
+		"post_auricular_v": [
+			"Posterior auricular vein (מאחורי האוזן)",
+			"Posterior auricular vein"
+		],
+		"ophthalmic_v": [
+			"Ophthalmic veins (מארובת העין אל הסינוס המערתי)",
+			"Ophthalmic veins"
+		],
+		"basilar": [
+			"Basilar artery (שני העורקים החולייתיים מאוחדים, עוברים מתחת לגשר המוח)",
+			"Basilar artery"
+		],
+		"pontine_branches": [
+			"Pontine branches of the basilar artery (זרדים זעירים אל גשר המוח)",
+			"Pontine branches of basilar artery"
+		],
+		"aca": [
+			"Anterior cerebral artery (הצד הפנימי של האונה המצחית; הרגליים)",
+			"Anterior cerebral artery"
+		],
+		"acom": [
+			"Anterior communicating artery (חיבור קצר בין שני העורקים המוחיים הקדמיים; המקום הנפוץ ביותר למפרצת)",
+			"Anterior communicating artery"
+		],
+		"mca": [
+			"Middle cerebral artery (פני השטח החיצוניים של המוח; העורק הנפוץ בשבץ)",
+			"Middle cerebral artery"
+		],
+		"pca": [
+			"Posterior cerebral artery (האונה העורפית; ראייה)",
+			"Posterior cerebral artery"
+		],
+		"pcom": [
+			"Posterior communicating artery (מחבר בין מערכת עורקי התרדמה למערכת העורק הבזילרי)",
+			"Posterior communicating artery"
+		],
+		"cerebellar": [
+			"Cerebellar arteries (עליון, תחתון קדמי, תחתון אחורי)",
+			"Cerebellar arteries"
+		],
+		"ant_spinal": [
+			"Anterior spinal artery (לאורך קדמת חוט השדרה)",
+			"Anterior spinal artery"
+		],
+		"dural_sinuses": [
+			"Dural venous sinuses (תעלות הניקוז של המוח)",
+			"Dural venous sinuses"
+		],
+		"brachiocephalic_trunk": [
+			"Brachiocephalic trunk (הענף הראשון של הקשת; אל הזרוע הימנית ואל צד ימין של הראש)",
+			"Brachiocephalic trunk"
+		],
+		"subclavian_a": [
+			"Subclavian artery (מתחת לעצם הבריח, בדרכו אל הזרוע)",
+			"Subclavian artery"
+		],
+		"thoracic_aorta": [
+			"Thoracic aorta (אבי העורקים היורד בבית החזה, משמאל לעמוד השדרה)",
+			"Thoracic aorta"
+		],
+		"post_intercostal_a": [
+			"Posterior intercostal arteries (מאבי העורקים, אחד מתחת לכל צלע)",
+			"Posterior intercostal arteries"
+		],
+		"sup_phrenic_a": [
+			"Superior phrenic arteries (הצד העליון של הסרעפת)",
+			"Superior phrenic arteries"
+		],
+		"internal_thoracic": [
+			"Internal thoracic artery (מאחורי עצם החזה; העורק של ניתוחי המעקפים)",
+			"Internal thoracic artery"
+		],
+		"brachiocephalic_v": [
+			"Brachiocephalic vein (וריד הצוואר ועוד הווריד התת־בריחי; שניהם מתאחדים לווריד הנבוב העליון)",
+			"Brachiocephalic vein"
+		],
+		"subclavian_v": [
+			"Subclavian vein (הדם של הזרוע, מתחת לעצם הבריח)",
+			"Subclavian vein"
+		],
+		"azygos": [
+			"Azygos system (מנקז את דופן החזה אל הווריד הנבוב העליון)",
+			"Azygos system"
+		],
+		"int_thoracic_v": [
+			"Internal thoracic veins (עם העורק, אל הווריד הזרועי־ראשי)",
+			"Internal thoracic veins"
+		],
+		"sup_phrenic_v": [
+			"Right superior phrenic vein"
+		],
+		"abdominal_aorta": [
+			"Abdominal aorta (מהסרעפת ועד ההתפצלות שלו בגובה L4)",
+			"Abdominal aorta"
+		],
+		"celiac": [
+			"Coeliac trunk (הקיבה, הכבד, הטחול, הלבלב)",
+			"Coeliac trunk"
+		],
+		"sma": [
+			"Superior mesenteric artery (המעי הדק והמעי הגס הימני)",
+			"Superior mesenteric artery"
+		],
+		"ima": [
+			"Inferior mesenteric artery (המעי הגס השמאלי והחלחולת)",
+			"Inferior mesenteric artery"
+		],
+		"renal_a": [
+			"Renal artery (אחד לכל כליה; כל אחד מקבל חמישית מתפוקת הלב)",
+			"Renal artery"
+		],
+		"gonadal_a": [
+			"Testicular artery (עורק בלוטות המין; ארוך, יוצא מאבי העורקים עצמו)",
+			"Testicular artery"
+		],
+		"inf_suprarenal": [
+			"Inferior suprarenal artery (בלוטת יותרת הכליה, מעורק הכליה)",
+			"Inferior suprarenal artery"
+		],
+		"inf_phrenic_a": [
+			"Inferior phrenic artery (הצד התחתון של הסרעפת)",
+			"Inferior phrenic artery"
+		],
+		"lumbar_a": [
+			"Lumbar arteries (ארבעה זוגות מגב אבי העורקים)",
+			"Lumbar arteries"
+		],
+		"renal_v": [
+			"Renal vein (השמאלי ארוך ועובר מתחת ל־SMA)",
+			"Renal vein"
+		],
+		"intrarenal_v": [
+			"Intrarenal veins (בתוך הכליה)",
+			"Intrarenal veins"
+		],
+		"hepatic_v": [
+			"Hepatic veins (מהכבד אל הווריד הנבוב התחתון, ממש מתחת לסרעפת)",
+			"Hepatic veins"
+		],
+		"gonadal_v": [
+			"Testicular vein (וריד בלוטות המין; השמאלי מתנקז אל וריד הכליה)",
+			"Testicular vein"
+		],
+		"lumbar_v": [
+			"Lumbar veins (אל הווריד הנבוב התחתון)",
+			"Lumbar veins"
+		],
+		"portal": [
+			"Hepatic portal system (דם המעיים אל הכבד)",
+			"Hepatic portal system"
+		],
+		"common_iliac_a": [
+			"Common iliac artery (שני ענפי הקצה של אבי העורקים)",
+			"Common iliac artery"
+		],
+		"external_iliac_a": [
+			"External iliac artery (לאורך שפת האגן; ממשיך כעורק הירך)",
+			"External iliac artery"
+		],
+		"internal_iliac": [
+			"Internal iliac artery (איברי האגן והישבן)",
+			"Internal iliac artery"
+		],
+		"inf_epigastric_a": [
+			"Inferior epigastric artery (עולה מאחורי שריר הבטן הישר; סימן הדרך בבקע)",
+			"Inferior epigastric artery"
+		],
+		"median_sacral": [
+			"Median sacral artery („הזנב” של אבי העורקים, לאורך עצם העצה)",
+			"Median sacral artery"
+		],
+		"common_iliac_v": [
+			"Common iliac vein (השניים מתאחדים בגובה L5 לווריד הנבוב התחתון)",
+			"Common iliac vein"
+		],
+		"external_iliac_v": [
+			"External iliac vein (וריד הירך, בהמשכו אל האגן)",
+			"External iliac vein"
+		],
+		"internal_iliac_v": [
+			"Internal iliac vein (והיובלים שלו)",
+			"Internal iliac vein"
+		],
+		"penile_v": [
+			"Dorsal veins of the penis (העמוק והשטחי)",
+			"Dorsal veins of penis"
+		],
+		"inf_epigastric_v": [
+			"Inferior epigastric vein"
+		],
+		"axillary": [
+			"Axillary artery (דרך בית השחי)",
+			"Axillary artery"
+		],
+		"brachial": [
+			"Brachial artery (העורק שמתחת לשרוול לחץ הדם)",
+			"Brachial artery"
+		],
+		"cephalic_v": [
+			"Cephalic vein (הצד החיצוני של הזרוע, עולה בחריץ אל הכתף)",
+			"Cephalic vein"
+		],
+		"basilic_v": [
+			"Basilic vein (הצד הפנימי של הזרוע; ממשיך כווריד בית השחי)",
+			"Basilic vein"
+		],
+		"median_cubital": [
+			"Median cubital vein (הווריד של בדיקות הדם במרפק)",
+			"Median cubital vein"
+		],
+		"axillary_v": [
+			"Axillary vein (בית השחי; ממשיך כווריד התת־בריחי)",
+			"Axillary vein"
+		],
+		"brachial_v": [
+			"Brachial veins (בזוגות, משני צדי העורק)",
+			"Brachial veins"
+		],
+		"circumflex_humeral_v": [
+			"Circumflex humeral veins"
+		],
+		"subscapular_v": [
+			"Subscapular vein (עם הענף הסובב של השכמה והענף החזי־גבי)",
+			"Subscapular vein"
+		],
+		"lateral_thoracic_v": [
+			"Lateral thoracic vein"
+		],
+		"suprascapular_v": [
+			"Suprascapular vein (מעל השכמה)",
+			"Suprascapular vein"
+		],
+		"radial": [
+			"Radial artery (הדופק בשורש כף היד)",
+			"Radial artery"
+		],
+		"ulnar": [
+			"Ulnar artery (הצד הפנימי של האמה; רוב כף היד)",
+			"Ulnar artery"
+		],
+		"digital_a_hand": [
+			"Digital arteries of the hand (לאורך שני הצדדים של כל אצבע)",
+			"Digital arteries of hand"
+		],
+		"forearm_deep_v": [
+			"Radial and ulnar veins (עמוקים, בזוגות, עם העורקים)",
+			"Radial and ulnar veins"
+		],
+		"median_antebrachial_v": [
+			"Median antebrachial vein (אמצע קדמת האמה)",
+			"Median antebrachial vein"
+		],
+		"dorsal_venous_network": [
+			"Dorsal venous network of the hand (כאן מתחילים הווריד הצפלי והווריד הבזילי)",
+			"Dorsal venous network of hand"
+		],
+		"palmar_venous": [
+			"Palmar venous arches (עם הקשתות העורקיות)",
+			"Palmar venous arches"
+		],
+		"femoral": [
+			"Femoral artery (הדופק במפשעה)",
+			"Femoral artery"
+		],
+		"femoral_v": [
+			"Femoral vein (בצד הפנימי של עורק הירך במפשעה)",
+			"Femoral vein"
+		],
+		"deep_femoral_v": [
+			"Deep femoral vein (וריד הירך העמוק)",
+			"Deep femoral vein"
+		],
+		"great_saphenous": [
+			"Great saphenous vein (הצד הפנימי של הרגל, מהקרסול עד המפשעה; הווריד הארוך ביותר, משמש להשתלות)",
+			"Great saphenous vein"
+		],
+		"circumflex_femoral_v": [
+			"Circumflex femoral veins"
+		],
+		"external_pudendal_v": [
+			"External pudendal veins (אל הווריד הספנוסי הגדול)",
+			"External pudendal veins"
+		],
+		"superficial_epigastric_v": [
+			"Superficial epigastric vein (עור הבטן התחתונה, אל הווריד הספנוסי הגדול)",
+			"Superficial epigastric vein"
+		],
+		"perforating_v": [
+			"Perforating veins (מחברים את הוורידים השטחיים לעמוקים)",
+			"Perforating veins"
+		],
+		"popliteal_a": [
+			"Popliteal artery (מאחורי הברך; העמוק ביותר בשקע)",
+			"Popliteal artery"
+		],
+		"genicular_a": [
+			"Genicular arteries (הרשת שסביב הברך)",
+			"Genicular arteries"
+		],
+		"anterior_tibial": [
+			"Anterior tibial artery (דרך הקרום הבין־גרמי, יורד לאורך קדמת השוק)",
+			"Anterior tibial artery"
+		],
+		"post_tibial": [
+			"Posterior tibial artery (מאחורי הקרסול הפנימי)",
+			"Posterior tibial artery"
+		],
+		"fibular_a": [
+			"Fibular artery (הפרונאלי; יורד בצד החיצוני של השוק לצד השוקית)",
+			"Fibular artery"
+		],
+		"dorsalis_pedis": [
+			"Dorsalis pedis artery (הדופק בגב כף הרגל)",
+			"Dorsalis pedis artery"
+		],
+		"plantar": [
+			"Plantar arteries (כף הרגל: הפנימי והחיצוני, וקשת כף הרגל)",
+			"Plantar arteries"
+		],
+		"popliteal_v": [
+			"Popliteal vein (מאחורי הברך, בין העורק לעצב)",
+			"Popliteal vein"
+		],
+		"small_saphenous": [
+			"Small saphenous vein (עולה בגב השוק אל וריד שקע הברך)",
+			"Small saphenous vein"
+		],
+		"deep_leg_v": [
+			"Deep veins of the leg (הטיביאליים והפרונאליים, בזוגות עם העורקים; כאן מתחילים קרישי דם עמוקים)",
+			"Deep veins of leg"
+		],
+		"genicular_v": [
+			"Genicular veins (סביב הברך)",
+			"Genicular veins"
+		],
+		"dorsal_venous_arch": [
+			"Dorsal venous arch of the foot (כאן מתחילים הווריד הספנוסי הגדול והקטן)",
+			"Dorsal venous arch of foot"
+		],
+		"plantar_v": [
+			"Plantar veins (המשאבה של כף הרגל, נלחצת בכל צעד)",
+			"Plantar veins"
+		]
+	},
+	"regions": {
+		"heart": "לב",
+		"head": "ראש וצוואר",
+		"torso": "גו",
+		"arm": "יד",
+		"leg": "רגל"
+	},
+	"subs": {
+		"chambers": "חללי הלב",
+		"valves": "מסתמים",
+		"coronary": "כלי הדם הכליליים",
+		"great": "כלי הדם הגדולים",
+		"neck": "צוואר",
+		"face": "פנים וקרקפת",
+		"brain": "מוח",
+		"chest": "חזה",
+		"abdomen": "בטן",
+		"pelvis": "אגן",
+		"shoulder": "כתף וזרוע",
+		"forearm": "אמה וכף יד",
+		"thigh": "ירך ומפרק הירך",
+		"lowerleg": "שוק וכף רגל"
+	},
+	"tips": {},
+	"context": {
+		"b_parietal_bone_r": "right parietal bone",
+		"b_parietal_bone_l": "left parietal bone",
+		"b_frontal_bone": "frontal bone",
+		"b_occipital_bone": "occipital bone",
+		"b_sphenoid_bone": "sphenoid bone",
+		"b_temporal_bone_r": "right temporal bone",
+		"b_ethmoid_bone": "ethmoid bone",
+		"b_inferior_nasal_concha_bone_r": "right inferior nasal concha bone",
+		"b_lacrimal_bone_r": "right lacrimal bone",
+		"b_nasal_bone_r": "right nasal bone",
+		"b_maxilla_r": "right maxilla",
+		"b_palatine_bone_r": "right palatine bone",
+		"b_zygomatic_bone_r": "right zygomatic bone",
+		"b_mandible": "mandible",
+		"b_hyoid_bone": "hyoid bone",
+		"b_malleus_r": "right malleus",
+		"b_incus_r": "right incus",
+		"b_stapes_r": "right stapes",
+		"b_atlas_c1": "atlas (C1)",
+		"b_vertebra_c6": "C6 vertebra",
+		"b_vertebra_c3": "C3 vertebra",
+		"b_vertebra_c5": "C5 vertebra",
+		"b_vertebra_c7": "C7 vertebra",
+		"b_vertebra_c4": "C4 vertebra",
+		"b_vertebra_t2": "T2 vertebra",
+		"b_vertebra_t3": "T3 vertebra",
+		"b_vertebra_t4": "T4 vertebra",
+		"b_vertebra_t5": "T5 vertebra",
+		"b_vertebra_t6": "T6 vertebra",
+		"b_vertebra_t7": "T7 vertebra",
+		"b_vertebra_t9": "T9 vertebra",
+		"b_vertebra_t10": "T10 vertebra",
+		"b_vertebra_t11": "T11 vertebra",
+		"b_vertebra_t12": "T12 vertebra",
+		"b_vertebra_t8": "T8 vertebra",
+		"b_vertebra_t1": "T1 vertebra",
+		"b_vertebra_l1": "L1 vertebra",
+		"b_vertebra_l2": "L2 vertebra",
+		"b_vertebra_l4": "L4 vertebra",
+		"b_vertebra_l5": "L5 vertebra",
+		"b_vertebra_l3": "L3 vertebra",
+		"b_coccyx": "coccyx",
+		"b_fifth_rib_r": "right fifth rib",
+		"b_first_rib_r": "right first rib",
+		"b_fourth_rib_r": "right fourth rib",
+		"b_second_rib_r": "right second rib",
+		"b_seventh_rib_r": "right seventh rib",
+		"b_sixth_rib_r": "right sixth rib",
+		"b_third_rib_r": "right third rib",
+		"b_eleventh_rib_r": "right eleventh rib",
+		"b_twelfth_rib_r": "right twelfth rib",
+		"b_eighth_rib_r": "right eighth rib",
+		"b_ninth_rib_r": "right ninth rib",
+		"b_tenth_rib_r": "right tenth rib",
+		"b_manubrium_of_sternum": "manubrium of sternum",
+		"b_xiphoid_process": "xiphoid process",
+		"b_body_of_sternum": "body of sternum",
+		"b_clavicle_r": "right clavicle",
+		"b_humerus_r": "right humerus",
+		"b_patella_r": "right patella",
+		"b_talus_r": "right talus",
+		"b_calcaneus_r": "right calcaneus",
+		"b_navicular_bone_r": "right navicular bone",
+		"b_cuboid_bone_r": "right cuboid bone",
+		"b_intermediate_cuneiform_bone_r": "right intermediate cuneiform bone",
+		"b_lateral_cuneiform_bone_r": "right lateral cuneiform bone",
+		"b_medial_cuneiform_bone_r": "right medial cuneiform bone",
+		"b_first_metatarsal_bone_r": "right first metatarsal bone",
+		"b_fifth_metatarsal_bone_r": "right fifth metatarsal bone",
+		"b_second_metatarsal_bone_r": "right second metatarsal bone",
+		"b_third_metatarsal_bone_r": "right third metatarsal bone",
+		"b_fourth_metatarsal_bone_r": "right fourth metatarsal bone",
+		"b_distal_phalanx_of_fifth_finger_of_foot_r": "right distal phalanx of fifth finger of foot",
+		"b_distal_phalanx_of_first_finger_of_foot_r": "right distal phalanx of first finger of foot",
+		"b_distal_phalanx_of_fourth_finger_of_foot_r": "right distal phalanx of fourth finger of foot",
+		"b_distal_phalanx_of_second_finger_of_foot_r": "right distal phalanx of second finger of foot",
+		"b_distal_phalanx_of_third_finger_of_foot_r": "right distal phalanx of third finger of foot",
+		"b_middle_phalanx_of_second_finger_of_foot_r": "right middle phalanx of second finger of foot",
+		"b_middle_phalanx_of_third_finger_of_foot_r": "right middle phalanx of third finger of foot",
+		"b_middle_phalanx_of_fourth_finger_of_foot_r": "right middle phalanx of fourth finger of foot",
+		"b_middle_phalanx_of_fifth_finger_of_foot_r": "right middle phalanx of fifth finger of foot",
+		"b_proximal_phalanx_of_first_finger_of_foot_r": "right proximal phalanx of first finger of foot",
+		"b_proximal_phalanx_of_second_finger_of_foot_r": "right proximal phalanx of second finger of foot",
+		"b_proximal_phalanx_of_third_finger_of_foot_r": "right proximal phalanx of third finger of foot",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_r": "right proximal phalanx of fourth finger of foot",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_r": "right proximal phalanx of fifth finger of foot",
+		"b_sesamoid_bones_of_foot_r": "right sesamoid bones of foot",
+		"b_distal_phalanx_of_first_finger_of_hand_r": "right distal phalanx of first finger of hand",
+		"b_distal_phalanx_of_second_finger_of_hand_r": "right distal phalanx of second finger of hand",
+		"b_distal_phalanx_of_third_finger_of_hand_r": "right distal phalanx of third finger of hand",
+		"b_distal_phalanx_of_fourth_finger_of_hand_r": "right distal phalanx of fourth finger of hand",
+		"b_distal_phalanx_of_fifth_finger_of_hand_r": "right distal phalanx of fifth finger of hand",
+		"b_middle_phalanx_of_second_finger_of_hand_r": "right middle phalanx of second finger of hand",
+		"b_middle_phalanx_of_third_finger_of_hand_r": "right middle phalanx of third finger of hand",
+		"b_middle_phalanx_of_fourth_finger_of_hand_r": "right middle phalanx of fourth finger of hand",
+		"b_middle_phalanx_of_fifth_finger_of_hand_r": "right middle phalanx of fifth finger of hand",
+		"b_proximal_phalanx_of_first_finger_of_hand_r": "right proximal phalanx of first finger of hand",
+		"b_proximal_phalanx_of_second_finger_of_hand_r": "right proximal phalanx of second finger of hand",
+		"b_proximal_phalanx_of_third_finger_of_hand_r": "right proximal phalanx of third finger of hand",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_r": "right proximal phalanx of fourth finger of hand",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_r": "right proximal phalanx of fifth finger of hand",
+		"b_first_metacarpal_bone_r": "right first metacarpal bone",
+		"b_second_metacarpal_bone_r": "right second metacarpal bone",
+		"b_third_metacarpal_bone_r": "right third metacarpal bone",
+		"b_fourth_metacarpal_bone_r": "right fourth metacarpal bone",
+		"b_fifth_metacarpal_bone_r": "right fifth metacarpal bone",
+		"b_capitate_bone_r": "right capitate bone",
+		"b_hamate_bone_r": "right hamate bone",
+		"b_lunate_bone_r": "right lunate bone",
+		"b_pisiform_bone_r": "right pisiform bone",
+		"b_scaphoid_bone_r": "right scaphoid bone",
+		"b_trapezium_bone_r": "right trapezium bone",
+		"b_trapezoid_bone_r": "right trapezoid bone",
+		"b_triquetrum_bone_r": "right triquetrum bone",
+		"b_axis_c2": "axis (C2)",
+		"b_scapula_r": "right scapula",
+		"b_radius_r": "right radius",
+		"b_ulna_r": "right ulna",
+		"b_femur_r": "right femur",
+		"b_hip_bone_r": "right hip bone",
+		"b_tibia_r": "right tibia",
+		"b_fibula_r": "right fibula",
+		"b_sacrum": "sacrum",
+		"b_temporal_bone_l": "left temporal bone",
+		"b_inferior_nasal_concha_bone_l": "left inferior nasal concha bone",
+		"b_lacrimal_bone_l": "left lacrimal bone",
+		"b_nasal_bone_l": "left nasal bone",
+		"b_vomer": "vomer",
+		"b_maxilla_l": "left maxilla",
+		"b_palatine_bone_l": "left palatine bone",
+		"b_zygomatic_bone_l": "left zygomatic bone",
+		"b_malleus_l": "left malleus",
+		"b_incus_l": "left incus",
+		"b_stapes_l": "left stapes",
+		"b_fifth_rib_l": "left fifth rib",
+		"b_first_rib_l": "left first rib",
+		"b_fourth_rib_l": "left fourth rib",
+		"b_second_rib_l": "left second rib",
+		"b_seventh_rib_l": "left seventh rib",
+		"b_sixth_rib_l": "left sixth rib",
+		"b_third_rib_l": "left third rib",
+		"b_eleventh_rib_l": "left eleventh rib",
+		"b_twelfth_rib_l": "left twelfth rib",
+		"b_ninth_rib_l": "left ninth rib",
+		"b_tenth_rib_l": "left tenth rib",
+		"b_clavicle_l": "left clavicle",
+		"b_humerus_l": "left humerus",
+		"b_patella_l": "left patella",
+		"b_talus_l": "left talus",
+		"b_calcaneus_l": "left calcaneus",
+		"b_navicular_bone_l": "left navicular bone",
+		"b_cuboid_bone_l": "left cuboid bone",
+		"b_intermediate_cuneiform_bone_l": "left intermediate cuneiform bone",
+		"b_lateral_cuneiform_bone_l": "left lateral cuneiform bone",
+		"b_medial_cuneiform_bone_l": "left medial cuneiform bone",
+		"b_first_metatarsal_bone_l": "left first metatarsal bone",
+		"b_fifth_metatarsal_bone_l": "left fifth metatarsal bone",
+		"b_second_metatarsal_bone_l": "left second metatarsal bone",
+		"b_third_metatarsal_bone_l": "left third metatarsal bone",
+		"b_fourth_metatarsal_bone_l": "left fourth metatarsal bone",
+		"b_distal_phalanx_of_fifth_finger_of_foot_l": "left distal phalanx of fifth finger of foot",
+		"b_distal_phalanx_of_first_finger_of_foot_l": "left distal phalanx of first finger of foot",
+		"b_distal_phalanx_of_fourth_finger_of_foot_l": "left distal phalanx of fourth finger of foot",
+		"b_distal_phalanx_of_second_finger_of_foot_l": "left distal phalanx of second finger of foot",
+		"b_distal_phalanx_of_third_finger_of_foot_l": "left distal phalanx of third finger of foot",
+		"b_middle_phalanx_of_second_finger_of_foot_l": "left middle phalanx of second finger of foot",
+		"b_middle_phalanx_of_third_finger_of_foot_l": "left middle phalanx of third finger of foot",
+		"b_middle_phalanx_of_fourth_finger_of_foot_l": "left middle phalanx of fourth finger of foot",
+		"b_middle_phalanx_of_fifth_finger_of_foot_l": "left middle phalanx of fifth finger of foot",
+		"b_proximal_phalanx_of_first_finger_of_foot_l": "left proximal phalanx of first finger of foot",
+		"b_proximal_phalanx_of_second_finger_of_foot_l": "left proximal phalanx of second finger of foot",
+		"b_proximal_phalanx_of_third_finger_of_foot_l": "left proximal phalanx of third finger of foot",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_l": "left proximal phalanx of fourth finger of foot",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_l": "left proximal phalanx of fifth finger of foot",
+		"b_sesamoid_bones_of_foot_l": "left sesamoid bones of foot",
+		"b_distal_phalanx_of_first_finger_of_hand_l": "left distal phalanx of first finger of hand",
+		"b_distal_phalanx_of_second_finger_of_hand_l": "left distal phalanx of second finger of hand",
+		"b_distal_phalanx_of_third_finger_of_hand_l": "left distal phalanx of third finger of hand",
+		"b_distal_phalanx_of_fourth_finger_of_hand_l": "left distal phalanx of fourth finger of hand",
+		"b_distal_phalanx_of_fifth_finger_of_hand_l": "left distal phalanx of fifth finger of hand",
+		"b_middle_phalanx_of_second_finger_of_hand_l": "left middle phalanx of second finger of hand",
+		"b_middle_phalanx_of_third_finger_of_hand_l": "left middle phalanx of third finger of hand",
+		"b_middle_phalanx_of_fourth_finger_of_hand_l": "left middle phalanx of fourth finger of hand",
+		"b_middle_phalanx_of_fifth_finger_of_hand_l": "left middle phalanx of fifth finger of hand",
+		"b_proximal_phalanx_of_first_finger_of_hand_l": "left proximal phalanx of first finger of hand",
+		"b_proximal_phalanx_of_second_finger_of_hand_l": "left proximal phalanx of second finger of hand",
+		"b_proximal_phalanx_of_third_finger_of_hand_l": "left proximal phalanx of third finger of hand",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_l": "left proximal phalanx of fourth finger of hand",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_l": "left proximal phalanx of fifth finger of hand",
+		"b_first_metacarpal_bone_l": "left first metacarpal bone",
+		"b_second_metacarpal_bone_l": "left second metacarpal bone",
+		"b_third_metacarpal_bone_l": "left third metacarpal bone",
+		"b_fourth_metacarpal_bone_l": "left fourth metacarpal bone",
+		"b_fifth_metacarpal_bone_l": "left fifth metacarpal bone",
+		"b_capitate_bone_l": "left capitate bone",
+		"b_hamate_bone_l": "left hamate bone",
+		"b_lunate_bone_l": "left lunate bone",
+		"b_pisiform_bone_l": "left pisiform bone",
+		"b_scaphoid_bone_l": "left scaphoid bone",
+		"b_trapezium_bone_l": "left trapezium bone",
+		"b_trapezoid_bone_l": "left trapezoid bone",
+		"b_triquetrum_bone_l": "left triquetrum bone",
+		"b_scapula_l": "left scapula",
+		"b_radius_l": "left radius",
+		"b_ulna_l": "left ulna",
+		"b_femur_l": "left femur",
+		"b_hip_bone_l": "left hip bone",
+		"b_tibia_l": "left tibia",
+		"b_fibula_l": "left fibula",
+		"b_eighth_rib_l": "left eighth rib",
+		"brain": "brain",
+		"t_lower_canine_l": "left lower canine",
+		"t_lower_canine_r": "right lower canine",
+		"t_lower_first_molar_tooth_l": "left lower first molar tooth",
+		"t_lower_first_molar_tooth_r": "right lower first molar tooth",
+		"t_lower_first_premolar_l": "left lower first premolar",
+		"t_lower_first_premolar_r": "right lower first premolar",
+		"t_lower_lateral_incisor_l": "left lower lateral incisor",
+		"t_lower_lateral_incisor_r": "right lower lateral incisor",
+		"t_lower_medial_incisor_l": "left lower medial incisor",
+		"t_lower_medial_incisor_r": "right lower medial incisor",
+		"t_lower_second_molar_tooth_l": "left lower second molar tooth",
+		"t_lower_second_molar_tooth_r": "right lower second molar tooth",
+		"t_lower_second_premolar_l": "left lower second premolar",
+		"t_lower_second_premolar_r": "right lower second premolar",
+		"t_upper_canine_l": "left upper canine",
+		"t_upper_canine_r": "right upper canine",
+		"t_upper_first_molar_tooth_l": "left upper first molar tooth",
+		"t_upper_first_molar_tooth_r": "right upper first molar tooth",
+		"t_upper_first_premolar_l": "left upper first premolar",
+		"t_upper_first_premolar_r": "right upper first premolar",
+		"t_upper_lateral_incisor_l": "left upper lateral incisor",
+		"t_upper_lateral_incisor_r": "right upper lateral incisor",
+		"t_upper_medial_incisor_l": "left upper medial incisor",
+		"t_upper_medial_incisor_r": "right upper medial incisor",
+		"t_upper_second_molar_tooth_l": "left upper second molar tooth",
+		"t_upper_second_molar_tooth_r": "right upper second molar tooth",
+		"t_upper_second_premolar_l": "left upper second premolar",
+		"t_upper_second_premolar_r": "right upper second premolar"
+	}
+}

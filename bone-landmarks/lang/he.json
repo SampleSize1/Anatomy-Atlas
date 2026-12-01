@@ -1,0 +1,2848 @@
+{
+	"ui": {
+		"canvas_aria": "שלד בתלת־ממד. גררו כדי לסובב, גללו או צבטו כדי להגדיל, לחצו על חלק של עצם כדי לבחור בו.",
+		"rail_aria": "עצמות",
+		"loading_name": "סימני דרך בעצמות",
+		"sub": "למדו את סימני הדרך של כל עצם",
+		"review_hint": "לחצו על סימן דרך כלשהו כדי לראות את שמו.",
+		"voice_title": "פקודות קוליות (V), באנגלית בלבד. אמרו עצם, כמו „left femur”,‏ „scapula”,‏ „sphenoid” או „whole skeleton”.",
+		"layer_2": "",
+		"layer_3": "",
+		"layer_1_title": "הכול",
+		"layer_2_title": "",
+		"xray_title": "לראות דרך העצם וללחוץ על סימן דרך בצדה השני (X)",
+		"peel_title": "לחצו על סימן דרך כדי להסתיר אותו ולראות מה מאחוריו. Shift עם לחיצה עושה אותו דבר.",
+		"bones_btn": "שלד",
+		"bones_title": "הצגה או הסתרה של העצמות שאתם לא עובדים עליהן (B)",
+		"view_hint_narrow": "הזום מזיז רק את המצלמה; החידון ממשיך. רנטגן מאפשר לגעת בסימן דרך בצדה השני של העצם. מצב קילוף מסתיר את סימן הדרך שנוגעים בו.",
+		"bones": "סימני דרך",
+		"set_names": "עיקריים 218",
+		"set_all": "הכול 350",
+		"set_hint_names": "218 הסימנים בעצמות שקורס אנטומיה ראשון שואל עליהם במבחן מעשי.",
+		"set_hint_all": "כל 350: מוסיף את הסימנים העדינים יותר של קורס אנטומיה אזורית, ושואל בנפרד על חלקי כל חוליה טיפוסית.",
+		"find_bone": "חיפוש סימן דרך",
+		"search_ph": "למשל trochanter, acromion",
+		"what_all": "מעבר לכל 350",
+		"what_names": "מעבר ל־218 העיקריים",
+		"ctx_organ": "זה ה־{name}.",
+		"ctx_bone": "זה ה־{name}. אין עליו סימני דרך מסומנים כאן.",
+		"ctx_other": "זה לא אחד מסימני הדרך.",
+		"thats_the_reveal": "זה ה־{name}. לחצו על סימן הדרך המואר.",
+		"voice_listening": "מקשיב… אמרו „left femur”,‏ „scapula”,‏ „sphenoid”,‏ „whole skeleton” (באנגלית)",
+		"study_meta": "{i} מתוך {n} · ← → למעבר, או לחצו על סימן דרך כלשהו",
+		"peek_meta": "לא בסט העיקריים: העבירו את „סימני דרך” להכול 350 כדי להישאל עליו · ← → חזרה לרשימה",
+		"no_bones": "אין סימני דרך בבחירה הזו",
+		"reveal_eyebrow": "הנה הוא. לחצו על סימן הדרך המואר",
+		"rail_title": "למדו עצם אחת בכל פעם",
+		"whole_body": "השלד כולו",
+		"hint_study": "עברו על כל סימן דרך עם החיצים, או לחצו על חלק כלשהו של עצם, כדי לראות את שמו, מה הוא ומה נאחז בו או עובר בו. בלי נקודות.",
+		"hint_practice": "מצאו כל סימן דרך. טעויות חוזרות אחרי כמה שאלות עד שתצליחו. סובבו את העצם: סימני דרך רבים נמצאים בגבה או בצדה התחתון.",
+		"hint_test": "כל סימן דרך פעם אחת, מול השעון, בלי עזרה. השיא שלכם נשמר בדפדפן הזה.",
+		"hints_hint_on": "השמות כוללים כינוי יומיומי כשיש כזה, כמו „Olecranon (חוד המרפק)”.",
+		"hints_hint_off": "שמות אנטומיים בלבד, כמו „Olecranon” ו„Medial epicondyle of the humerus”.",
+		"keys_common": "<kbd>1</kbd>–<kbd>5</kbd> זום · <kbd>Esc</kbd> ביטול הבחירה, ואז התרחקות · <kbd>V</kbd> פקודות קוליות · <kbd>H</kbd> רמזים · <kbd>X</kbd> רנטגן · <kbd>B</kbd> שלד · <kbd>C</kbd> תצוגה נקייה · <kbd>R</kbd> איפוס התצוגה",
+		"peel_on": "מצב קילוף פועל: לחיצה על סימן דרך מסתירה אותו.",
+		"layer_toast": [
+			"הכול",
+			"",
+			""
+		],
+		"ctx_tooth": "זו שן. ב־Tooth Atlas יש את כולן.",
+		"ctx_cartilage": "זה ה־{name}: סחוס, לא עצם.",
+		"ctx_rest": "זה ה־{name}, בין סימני הדרך שיש להם שם.",
+		"what": "מה זה:",
+		"clinic": "קליני:",
+		"zoom_all": "שלד",
+		"zoom_skull": "גולגולת",
+		"zoom_spine": "גו",
+		"zoom_leg": "רגל",
+		"zoom_frontal": "Frontal bone",
+		"zoom_parietal": "Parietal bone & sutures",
+		"one_parietal": [
+			"Parietal bone & sutures שמאל",
+			"Parietal bone & sutures ימין"
+		],
+		"zoom_occipital": "Occipital bone",
+		"zoom_temporal": "Temporal bone",
+		"one_temporal": [
+			"Temporal bone שמאל",
+			"Temporal bone ימין"
+		],
+		"zoom_sphenoid": "Sphenoid bone",
+		"zoom_ethmoid": "Ethmoid bone",
+		"zoom_face": "Maxilla, zygomatic & palatine",
+		"one_face": [
+			"Maxilla, zygomatic & palatine שמאל",
+			"Maxilla, zygomatic & palatine ימין"
+		],
+		"zoom_mandible": "Mandible & hyoid",
+		"zoom_atlas": "Atlas (C1)",
+		"zoom_axis": "Axis (C2)",
+		"zoom_vertebrae": "חוליות טיפוסיות",
+		"zoom_sacrum": "Sacrum",
+		"zoom_sternum": "Sternum",
+		"one_ribs": [
+			"צלעות שמאל",
+			"צלעות ימין"
+		],
+		"zoom_clavicle": "Clavicle",
+		"one_clavicle": [
+			"Clavicle שמאל",
+			"Clavicle ימין"
+		],
+		"zoom_scapula": "Scapula",
+		"one_scapula": [
+			"Scapula שמאל",
+			"Scapula ימין"
+		],
+		"zoom_humerus": "Humerus",
+		"one_humerus": [
+			"Humerus שמאל",
+			"Humerus ימין"
+		],
+		"zoom_radius": "Radius",
+		"one_radius": [
+			"Radius שמאל",
+			"Radius ימין"
+		],
+		"zoom_ulna": "Ulna",
+		"one_ulna": [
+			"Ulna שמאל",
+			"Ulna ימין"
+		],
+		"zoom_hip": "Hip bone",
+		"one_hip": [
+			"Hip bone שמאל",
+			"Hip bone ימין"
+		],
+		"zoom_femur": "Femur",
+		"one_femur": [
+			"Femur שמאל",
+			"Femur ימין"
+		],
+		"zoom_patella": "Patella",
+		"one_patella": [
+			"Patella שמאל",
+			"Patella ימין"
+		],
+		"zoom_tibia": "Tibia",
+		"one_tibia": [
+			"Tibia שמאל",
+			"Tibia ימין"
+		],
+		"zoom_fibula": "Fibula",
+		"one_fibula": [
+			"Fibula שמאל",
+			"Fibula ימין"
+		],
+		"zoom_talus": "Talus",
+		"one_talus": [
+			"Talus שמאל",
+			"Talus ימין"
+		],
+		"zoom_calcaneus": "Calcaneus",
+		"one_calcaneus": [
+			"Calcaneus שמאל",
+			"Calcaneus ימין"
+		],
+		"zoom_b_navicular_bone": "Navicular",
+		"one_b_navicular_bone": [
+			"Navicular שמאל",
+			"Navicular ימין"
+		],
+		"zoom_b_cuboid_bone": "Cuboid",
+		"one_b_cuboid_bone": [
+			"Cuboid שמאל",
+			"Cuboid ימין"
+		],
+		"zoom_b_fifth_metatarsal_bone": "Fifth metatarsal",
+		"one_b_fifth_metatarsal_bone": [
+			"Fifth metatarsal שמאל",
+			"Fifth metatarsal ימין"
+		],
+		"zoom_b_first_metatarsal_bone": "First metatarsal",
+		"one_b_first_metatarsal_bone": [
+			"First metatarsal שמאל",
+			"First metatarsal ימין"
+		],
+		"zoom_b_hamate_bone": "Hamate",
+		"one_b_hamate_bone": [
+			"Hamate שמאל",
+			"Hamate ימין"
+		],
+		"zoom_b_scaphoid_bone": "Scaphoid",
+		"one_b_scaphoid_bone": [
+			"Scaphoid שמאל",
+			"Scaphoid ימין"
+		],
+		"zoom_b_trapezium_bone": "Trapezium",
+		"one_b_trapezium_bone": [
+			"Trapezium שמאל",
+			"Trapezium ימין"
+		],
+		"zoom_b_third_metacarpal_bone": "Third metacarpal",
+		"one_b_third_metacarpal_bone": [
+			"Third metacarpal שמאל",
+			"Third metacarpal ימין"
+		],
+		"zoom_b_proximal_phalanx_of_third_finger_of_hand": "Proximal phalanx של האצבע האמצעית",
+		"one_b_proximal_phalanx_of_third_finger_of_hand": [
+			"Proximal phalanx של האצבע האמצעית, שמאל",
+			"Proximal phalanx של האצבע האמצעית, ימין"
+		],
+		"zoom_b_vertebra_c4": "חוליה צווארית (C4)",
+		"zoom_b_vertebra_t8": "חוליה חזית (T8)",
+		"zoom_b_vertebra_l3": "חוליה מותנית (L3)",
+		"zoom_b_manubrium_of_sternum": "Manubrium",
+		"zoom_b_body_of_sternum": "Body of the sternum",
+		"zoom_b_xiphoid_process": "Xiphoid process",
+		"zoom_b_sixth_rib": "צלע טיפוסית (השישית)",
+		"one_b_sixth_rib": [
+			"צלע טיפוסית (השישית), שמאל",
+			"צלע טיפוסית (השישית), ימין"
+		],
+		"zoom_b_first_rib": "הצלע הראשונה",
+		"one_b_first_rib": [
+			"הצלע הראשונה, שמאל",
+			"הצלע הראשונה, ימין"
+		],
+		"zoom_b_maxilla": "Maxilla",
+		"one_b_maxilla": [
+			"Maxilla שמאל",
+			"Maxilla ימין"
+		],
+		"zoom_b_zygomatic_bone": "Zygomatic bone",
+		"one_b_zygomatic_bone": [
+			"Zygomatic bone שמאל",
+			"Zygomatic bone ימין"
+		],
+		"zoom_b_palatine_bone": "Palatine bone",
+		"one_b_palatine_bone": [
+			"Palatine bone שמאל",
+			"Palatine bone ימין"
+		],
+		"zoom_b_mandible": "Mandible",
+		"zoom_b_hyoid_bone": "Hyoid bone"
+	},
+	"units": {
+		"hip_bone_asis": [
+			"Anterior superior iliac spine (הבליטה בקדמת האגן)",
+			"Anterior superior iliac spine"
+		],
+		"hip_bone_psis": [
+			"Posterior superior iliac spine (מתחת לגומה בגב האגן)",
+			"Posterior superior iliac spine"
+		],
+		"hip_bone_aiis": [
+			"Anterior inferior iliac spine"
+		],
+		"hip_bone_piis": [
+			"Posterior inferior iliac spine"
+		],
+		"hip_bone_tubercle_of_iliac_crest": [
+			"Tubercle of the iliac crest"
+		],
+		"hip_bone_pubic_tubercle": [
+			"Pubic tubercle"
+		],
+		"hip_bone_iliopubic_eminence": [
+			"Iliopubic eminence"
+		],
+		"hip_bone_ischial_spine": [
+			"Ischial spine"
+		],
+		"hip_bone_lunate_surface": [
+			"Lunate surface of the acetabulum"
+		],
+		"hip_bone_auricular_surface": [
+			"Auricular surface of the ilium"
+		],
+		"hip_bone_symphysial_surface": [
+			"Symphysial surface of the pubis"
+		],
+		"hip_bone_acetabular_notch": [
+			"Acetabular notch"
+		],
+		"hip_bone_acetabular_fossa": [
+			"Acetabular fossa"
+		],
+		"hip_bone_obturator_groove": [
+			"Obturator groove"
+		],
+		"hip_bone_anterior_gluteal_line": [
+			"Anterior gluteal line"
+		],
+		"hip_bone_posterior_gluteal_line": [
+			"Posterior gluteal line"
+		],
+		"hip_bone_inferior_gluteal_line": [
+			"Inferior gluteal line"
+		],
+		"hip_bone_arcuate_line": [
+			"Arcuate line"
+		],
+		"hip_bone_pecten_pubis": [
+			"Pecten pubis (pectineal line)"
+		],
+		"hip_bone_pubic_crest": [
+			"Pubic crest"
+		],
+		"hip_bone_greater_sciatic_notch": [
+			"Greater sciatic notch"
+		],
+		"hip_bone_lesser_sciatic_notch": [
+			"Lesser sciatic notch"
+		],
+		"hip_bone_obturator_foramen": [
+			"Obturator foramen"
+		],
+		"hip_bone_iliac_crest": [
+			"Iliac crest (שפת האגן שעליה מניחים את הידיים)",
+			"Iliac crest"
+		],
+		"hip_bone_iliac_tuberosity": [
+			"Iliac tuberosity"
+		],
+		"hip_bone_ischial_tuberosity": [
+			"Ischial tuberosity (עצם הישיבה)",
+			"Ischial tuberosity"
+		],
+		"hip_bone_iliac_fossa": [
+			"Iliac fossa"
+		],
+		"hip_bone_gluteal_surface": [
+			"Gluteal surface of the ilium"
+		],
+		"hip_bone_superior_pubic_ramus": [
+			"Superior pubic ramus"
+		],
+		"hip_bone_inferior_pubic_ramus": [
+			"Inferior pubic ramus"
+		],
+		"hip_bone_ischial_ramus": [
+			"Ramus of the ischium"
+		],
+		"hip_bone_body_of_pubis": [
+			"Body of the pubis"
+		],
+		"hip_bone_body_of_ischium": [
+			"Body of the ischium"
+		],
+		"hip_bone_body_of_ilium": [
+			"Body of the ilium"
+		],
+		"femur_fovea_capitis": [
+			"Fovea capitis"
+		],
+		"femur_head": [
+			"Head of the femur (הכדור של מפרק הירך)",
+			"Head of the femur"
+		],
+		"femur_quadrate_tubercle": [
+			"Quadrate tubercle"
+		],
+		"femur_lesser_trochanter": [
+			"Lesser trochanter"
+		],
+		"femur_intertrochanteric_crest": [
+			"Intertrochanteric crest"
+		],
+		"femur_intertrochanteric_line": [
+			"Intertrochanteric line"
+		],
+		"femur_trochanteric_fossa": [
+			"Trochanteric fossa"
+		],
+		"femur_neck": [
+			"Neck of the femur"
+		],
+		"femur_greater_trochanter": [
+			"Greater trochanter (הבליטה שממששים בצד הירך)",
+			"Greater trochanter"
+		],
+		"femur_adductor_tubercle": [
+			"Adductor tubercle"
+		],
+		"femur_medial_epicondyle": [
+			"Medial epicondyle of the femur (הבליטה הגרמית בצד הפנימי של הברך)",
+			"Medial epicondyle of the femur"
+		],
+		"femur_lateral_epicondyle": [
+			"Lateral epicondyle of the femur (הבליטה הגרמית בצד החיצוני של הברך)",
+			"Lateral epicondyle of the femur"
+		],
+		"femur_patellar_surface": [
+			"Patellar surface (התעלה שבה הפיקה מחליקה)",
+			"Patellar surface"
+		],
+		"femur_intercondylar_fossa": [
+			"Intercondylar fossa"
+		],
+		"femur_medial_condyle": [
+			"Medial condyle of the femur"
+		],
+		"femur_lateral_condyle": [
+			"Lateral condyle of the femur"
+		],
+		"femur_gluteal_tuberosity": [
+			"Gluteal tuberosity"
+		],
+		"femur_pectineal_line": [
+			"Pectineal line of the femur"
+		],
+		"femur_linea_aspera": [
+			"Linea aspera (בלטינית „קו מחוספס”)",
+			"Linea aspera"
+		],
+		"femur_medial_supracondylar_line": [
+			"Medial supracondylar line"
+		],
+		"femur_lateral_supracondylar_line": [
+			"Lateral supracondylar line"
+		],
+		"femur_popliteal_surface": [
+			"Popliteal surface"
+		],
+		"femur_shaft": [
+			"Body (shaft) of the femur"
+		],
+		"patella_apex": [
+			"Apex of the patella"
+		],
+		"patella_base": [
+			"Base of the patella"
+		],
+		"patella_articular_surface": [
+			"Articular surface of the patella"
+		],
+		"patella_anterior_surface": [
+			"Anterior surface of the patella (חזית הפיקה)",
+			"Anterior surface of the patella"
+		],
+		"tibia_intercondylar_eminence": [
+			"Intercondylar eminence"
+		],
+		"tibia_gerdys_tubercle": [
+			"Tubercle of the iliotibial tract (Gerdy's tubercle)"
+		],
+		"tibia_fibular_facet": [
+			"Fibular articular facet of the tibia"
+		],
+		"tibia_tibial_tuberosity": [
+			"Tibial tuberosity (הבליטה שמתחת לפיקה)",
+			"Tibial tuberosity"
+		],
+		"tibia_soleal_line": [
+			"Soleal line"
+		],
+		"tibia_anterior_border": [
+			"Anterior border of the tibia (קדמת השוק)",
+			"Anterior border of the tibia"
+		],
+		"tibia_interosseous_border": [
+			"Interosseous border of the tibia"
+		],
+		"tibia_fibular_notch": [
+			"Fibular notch"
+		],
+		"tibia_medial_malleolus": [
+			"Medial malleolus (הבליטה בצד הפנימי של הקרסול)",
+			"Medial malleolus"
+		],
+		"tibia_inferior_articular_surface": [
+			"Inferior articular surface of the tibia"
+		],
+		"tibia_medial_condyle": [
+			"Medial condyle of the tibia"
+		],
+		"tibia_lateral_condyle": [
+			"Lateral condyle of the tibia"
+		],
+		"tibia_medial_surface": [
+			"Medial surface of the tibia (המשטח השטוח של השוק)",
+			"Medial surface of the tibia"
+		],
+		"tibia_shaft": [
+			"Body (shaft) of the tibia"
+		],
+		"fibula_apex_of_head": [
+			"Apex (styloid process) of the head of the fibula"
+		],
+		"fibula_malleolar_fossa": [
+			"Malleolar fossa"
+		],
+		"fibula_interosseous_border": [
+			"Interosseous border of the fibula"
+		],
+		"fibula_head": [
+			"Head of the fibula (הגבשושית שממששים בצד החיצוני של הרגל, ממש מתחת לברך)",
+			"Head of the fibula"
+		],
+		"fibula_neck": [
+			"Neck of the fibula"
+		],
+		"fibula_lateral_malleolus": [
+			"Lateral malleolus (הבליטה בצד החיצוני של הקרסול)",
+			"Lateral malleolus"
+		],
+		"fibula_shaft": [
+			"Body (shaft) of the fibula"
+		],
+		"calcaneus_fibular_trochlea": [
+			"Fibular trochlea (peroneal tubercle)",
+			"Fibular trochlea"
+		],
+		"calcaneus_posterior_talar_facet": [
+			"Posterior talar articular surface"
+		],
+		"calcaneus_cuboid_facet": [
+			"Articular surface for the cuboid"
+		],
+		"calcaneus_sustentaculum_tali": [
+			"Sustentaculum tali (המדף שנושא את עצם הקרסול)",
+			"Sustentaculum tali"
+		],
+		"calcaneus_calcaneal_tuberosity": [
+			"Calcaneal tuberosity (העקב)",
+			"Calcaneal tuberosity"
+		],
+		"talus_lateral_process": [
+			"Lateral process of the talus"
+		],
+		"talus_trochlea": [
+			"Trochlea of the talus (כיפת מפרק הקרסול)",
+			"Trochlea of the talus"
+		],
+		"talus_head": [
+			"Head of the talus"
+		],
+		"talus_posterior_process": [
+			"Posterior process of the talus"
+		],
+		"talus_neck": [
+			"Neck of the talus"
+		],
+		"navicular_bone_tuberosity": [
+			"Tuberosity of the navicular (הבליטה בצד הפנימי של כף הרגל, לפני הקרסול)",
+			"Tuberosity of the navicular"
+		],
+		"cuboid_bone_groove": [
+			"Groove for the fibularis longus tendon (peroneal sulcus)",
+			"Groove for the fibularis longus tendon"
+		],
+		"fifth_metatarsal_bone_tuberosity": [
+			"Tuberosity of the fifth metatarsal (הבליטה באמצע השפה החיצונית של כף הרגל)",
+			"Tuberosity of the fifth metatarsal"
+		],
+		"first_metatarsal_bone_head": [
+			"Head of a metatarsal (כרית כף הרגל)",
+			"Head of a metatarsal"
+		],
+		"first_metatarsal_bone_base": [
+			"Base of a metatarsal"
+		],
+		"first_metatarsal_bone_shaft": [
+			"Body (shaft) of a metatarsal (גוף)",
+			"Body (shaft) of a metatarsal"
+		],
+		"clavicle_conoid_tubercle": [
+			"Conoid tubercle"
+		],
+		"clavicle_trapezoid_line": [
+			"Trapezoid line"
+		],
+		"clavicle_costoclavicular_impression": [
+			"Impression for the costoclavicular ligament (costal tuberosity)",
+			"Impression for the costoclavicular ligament"
+		],
+		"clavicle_subclavian_groove": [
+			"Subclavian groove"
+		],
+		"clavicle_sternal_end": [
+			"Sternal end of the clavicle"
+		],
+		"clavicle_acromial_end": [
+			"Acromial end of the clavicle"
+		],
+		"clavicle_shaft": [
+			"Body (shaft) of the clavicle"
+		],
+		"scapula_supraglenoid_tubercle": [
+			"Supraglenoid tubercle"
+		],
+		"scapula_infraglenoid_tubercle": [
+			"Infraglenoid tubercle"
+		],
+		"scapula_glenoid_cavity": [
+			"Glenoid cavity (שקע הכתף)",
+			"Glenoid cavity"
+		],
+		"scapula_suprascapular_notch": [
+			"Suprascapular notch (scapular notch)",
+			"Suprascapular notch"
+		],
+		"scapula_spinoglenoid_notch": [
+			"Spinoglenoid notch (great scapular notch)",
+			"Spinoglenoid notch"
+		],
+		"scapula_superior_angle": [
+			"Superior angle of the scapula"
+		],
+		"scapula_inferior_angle": [
+			"Inferior angle of the scapula (הקצה התחתון של השכמה)",
+			"Inferior angle of the scapula"
+		],
+		"scapula_superior_border": [
+			"Superior border of the scapula"
+		],
+		"scapula_medial_border": [
+			"Medial border of the scapula (vertebral border: השפה הקרובה לעמוד השדרה)",
+			"Medial border of the scapula"
+		],
+		"scapula_coracoid_process": [
+			"Coracoid process („מקור העורב” מתחת לחלק החיצוני של עצם הבריח)",
+			"Coracoid process"
+		],
+		"scapula_acromion": [
+			"Acromion (הקצה הגרמי של הכתף)",
+			"Acromion"
+		],
+		"scapula_neck": [
+			"Neck of the scapula"
+		],
+		"scapula_lateral_border": [
+			"Lateral border of the scapula (axillary border: השפה הקרובה לבית השחי)",
+			"Lateral border of the scapula"
+		],
+		"scapula_spine": [
+			"Spine of the scapula (הרכס שממששים לרוחב גב השכמה)",
+			"Spine of the scapula"
+		],
+		"scapula_supraspinous_fossa": [
+			"Supraspinous fossa"
+		],
+		"scapula_infraspinous_fossa": [
+			"Infraspinous fossa"
+		],
+		"scapula_subscapular_fossa": [
+			"Subscapular fossa"
+		],
+		"humerus_anatomical_neck": [
+			"Anatomical neck of the humerus"
+		],
+		"humerus_head": [
+			"Head of the humerus"
+		],
+		"humerus_crest_of_greater_tubercle": [
+			"Crest of the greater tubercle (lateral lip of the bicipital groove)",
+			"Crest of the greater tubercle"
+		],
+		"humerus_crest_of_lesser_tubercle": [
+			"Crest of the lesser tubercle (medial lip of the bicipital groove)",
+			"Crest of the lesser tubercle"
+		],
+		"humerus_intertubercular_sulcus": [
+			"Intertubercular sulcus (bicipital groove)",
+			"Intertubercular sulcus"
+		],
+		"humerus_lesser_tubercle": [
+			"Lesser tubercle"
+		],
+		"humerus_greater_tubercle": [
+			"Greater tubercle"
+		],
+		"humerus_surgical_neck": [
+			"Surgical neck of the humerus"
+		],
+		"humerus_capitulum": [
+			"Capitulum"
+		],
+		"humerus_trochlea": [
+			"Trochlea of the humerus"
+		],
+		"humerus_coronoid_fossa": [
+			"Coronoid fossa"
+		],
+		"humerus_radial_fossa": [
+			"Radial fossa"
+		],
+		"humerus_olecranon_fossa": [
+			"Olecranon fossa"
+		],
+		"humerus_groove_for_ulnar_nerve": [
+			"Groove for the ulnar nerve (המקום שבו מכה במרפק מעבירה זרם בזרוע)",
+			"Groove for the ulnar nerve"
+		],
+		"humerus_medial_epicondyle": [
+			"Medial epicondyle of the humerus (הבליטה הגרמית בצד הפנימי של המרפק)",
+			"Medial epicondyle of the humerus"
+		],
+		"humerus_lateral_epicondyle": [
+			"Lateral epicondyle of the humerus (הבליטה הגרמית בצד החיצוני של המרפק)",
+			"Lateral epicondyle of the humerus"
+		],
+		"humerus_medial_supracondylar_ridge": [
+			"Medial supracondylar ridge"
+		],
+		"humerus_lateral_supracondylar_ridge": [
+			"Lateral supracondylar ridge"
+		],
+		"humerus_deltoid_tuberosity": [
+			"Deltoid tuberosity"
+		],
+		"humerus_radial_groove": [
+			"Radial groove (spiral groove)",
+			"Radial groove"
+		],
+		"humerus_shaft": [
+			"Body (shaft) of the humerus"
+		],
+		"radius_dorsal_tubercle": [
+			"Dorsal tubercle of the radius (Lister's tubercle)"
+		],
+		"radius_ulnar_notch": [
+			"Ulnar notch of the radius"
+		],
+		"radius_carpal_articular_surface": [
+			"Carpal articular surface of the radius"
+		],
+		"radius_styloid_process": [
+			"Styloid process of the radius (הקצה הגרמי בצד האגודל של שורש כף היד)",
+			"Styloid process of the radius"
+		],
+		"radius_head": [
+			"Head of the radius"
+		],
+		"radius_neck": [
+			"Neck of the radius"
+		],
+		"radius_radial_tuberosity": [
+			"Radial tuberosity"
+		],
+		"radius_interosseous_border": [
+			"Interosseous border of the radius"
+		],
+		"radius_shaft": [
+			"Body (shaft) of the radius"
+		],
+		"ulna_radial_notch": [
+			"Radial notch of the ulna"
+		],
+		"ulna_trochlear_notch": [
+			"Trochlear notch"
+		],
+		"ulna_ulnar_tuberosity": [
+			"Tuberosity of the ulna"
+		],
+		"ulna_coronoid_process": [
+			"Coronoid process of the ulna"
+		],
+		"ulna_olecranon": [
+			"Olecranon (חוד המרפק)",
+			"Olecranon"
+		],
+		"ulna_styloid_process": [
+			"Styloid process of the ulna"
+		],
+		"ulna_head": [
+			"Head of the ulna"
+		],
+		"ulna_supinator_crest": [
+			"Supinator crest"
+		],
+		"ulna_interosseous_border": [
+			"Interosseous border of the ulna"
+		],
+		"ulna_shaft": [
+			"Body (shaft) of the ulna"
+		],
+		"hamate_bone_hook": [
+			"Hook of the hamate (hamulus)",
+			"Hook of the hamate"
+		],
+		"scaphoid_bone_tubercle": [
+			"Tubercle of the scaphoid"
+		],
+		"trapezium_bone_tubercle": [
+			"Tubercle of the trapezium (ridge of the trapezium)",
+			"Tubercle of the trapezium"
+		],
+		"third_metacarpal_bone_styloid_process": [
+			"Styloid process of the third metacarpal"
+		],
+		"third_metacarpal_bone_head": [
+			"Head of a metacarpal (פרק האצבע)",
+			"Head of a metacarpal"
+		],
+		"third_metacarpal_bone_base": [
+			"Base of a metacarpal"
+		],
+		"third_metacarpal_bone_shaft": [
+			"Body (shaft) of a metacarpal (גוף)",
+			"Body (shaft) of a metacarpal"
+		],
+		"proximal_phalanx_of_third_finger_of_hand_head": [
+			"Head of a phalanx"
+		],
+		"proximal_phalanx_of_third_finger_of_hand_base": [
+			"Base of a phalanx"
+		],
+		"proximal_phalanx_of_third_finger_of_hand_shaft": [
+			"Body (shaft) of a phalanx (גוף)",
+			"Body (shaft) of a phalanx"
+		],
+		"atlas_c1_facet_for_dens": [
+			"Facet for the dens"
+		],
+		"atlas_c1_anterior_tubercle": [
+			"Anterior tubercle of the atlas"
+		],
+		"atlas_c1_posterior_tubercle": [
+			"Posterior tubercle of the atlas"
+		],
+		"atlas_c1_groove_for_vertebral_artery": [
+			"Groove for the vertebral artery"
+		],
+		"atlas_c1_superior_articular_facet": [
+			"Superior articular surface of the atlas"
+		],
+		"atlas_c1_inferior_articular_facet": [
+			"Inferior articular surface of the atlas"
+		],
+		"atlas_c1_transverse_foramen": [
+			"Transverse foramen of the atlas"
+		],
+		"atlas_c1_transverse_process": [
+			"Transverse process of the atlas"
+		],
+		"atlas_c1_anterior_arch": [
+			"Anterior arch of the atlas"
+		],
+		"atlas_c1_posterior_arch": [
+			"Posterior arch of the atlas"
+		],
+		"atlas_c1_lateral_mass": [
+			"Lateral mass of the atlas"
+		],
+		"axis_c2_dens": [
+			"Dens (odontoid process) (the odontoid process, היתד שעליה מסתובבת החוליה הראשונה)",
+			"Dens (odontoid process)"
+		],
+		"axis_c2_superior_articular_facet": [
+			"Superior articular surface of the axis"
+		],
+		"axis_c2_transverse_foramen": [
+			"Transverse foramen of the axis"
+		],
+		"axis_c2_transverse_process": [
+			"Transverse process of the axis"
+		],
+		"axis_c2_spinous_process": [
+			"Spinous process of the axis (הבליטה הראשונה שממששים בקו האמצע מתחת לגולגולת)",
+			"Spinous process of the axis"
+		],
+		"axis_c2_lamina": [
+			"Lamina of the axis"
+		],
+		"axis_c2_body": [
+			"Body of the axis"
+		],
+		"vertebra_c4_transverse_foramen": [
+			"Transverse foramen"
+		],
+		"vertebra_c4_anterior_tubercle": [
+			"Anterior tubercle of a cervical transverse process"
+		],
+		"vertebra_c4_posterior_tubercle": [
+			"Posterior tubercle of a cervical transverse process"
+		],
+		"vertebra_c4_uncinate_process": [
+			"Uncinate process"
+		],
+		"vertebra_c4_pedicle": [
+			"Pedicle of a cervical vertebra"
+		],
+		"vertebra_c4_vertebral_foramen": [
+			"Vertebral foramen of a cervical vertebra"
+		],
+		"vertebra_c4_spinous_process": [
+			"Spinous process of a cervical vertebra"
+		],
+		"vertebra_c4_superior_articular_process": [
+			"Superior articular process of a cervical vertebra"
+		],
+		"vertebra_c4_inferior_articular_process": [
+			"Inferior articular process of a cervical vertebra"
+		],
+		"vertebra_c4_transverse_process": [
+			"Transverse process of a cervical vertebra"
+		],
+		"vertebra_c4_lamina": [
+			"Lamina of a cervical vertebra"
+		],
+		"vertebra_c4_body": [
+			"Body of a cervical vertebra"
+		],
+		"vertebra_t8_superior_costal_facet": [
+			"Superior costal facet"
+		],
+		"vertebra_t8_inferior_costal_facet": [
+			"Inferior costal facet"
+		],
+		"vertebra_t8_transverse_costal_facet": [
+			"Transverse costal facet"
+		],
+		"vertebra_t8_vertebral_foramen": [
+			"Vertebral foramen of a thoracic vertebra"
+		],
+		"vertebra_t8_transverse_process": [
+			"Transverse process of a thoracic vertebra"
+		],
+		"vertebra_t8_superior_articular_process": [
+			"Superior articular process of a thoracic vertebra"
+		],
+		"vertebra_t8_inferior_articular_process": [
+			"Inferior articular process of a thoracic vertebra"
+		],
+		"vertebra_t8_spinous_process": [
+			"Spinous process of a thoracic vertebra (אחת הבליטות שממששים לאורך אמצע הגב)",
+			"Spinous process of a thoracic vertebra"
+		],
+		"vertebra_t8_pedicle": [
+			"Pedicle of a thoracic vertebra"
+		],
+		"vertebra_t8_lamina": [
+			"Lamina of a thoracic vertebra"
+		],
+		"vertebra_t8_body": [
+			"Body of a thoracic vertebra"
+		],
+		"vertebra_l3_vertebral_foramen": [
+			"Vertebral foramen of a lumbar vertebra"
+		],
+		"vertebra_l3_mammillary_process": [
+			"Mammillary process"
+		],
+		"vertebra_l3_spinous_process": [
+			"Spinous process of a lumbar vertebra (הבליטה שממששים באמצע הגב התחתון)",
+			"Spinous process of a lumbar vertebra"
+		],
+		"vertebra_l3_transverse_process": [
+			"Transverse process of a lumbar vertebra"
+		],
+		"vertebra_l3_superior_articular_process": [
+			"Superior articular process of a lumbar vertebra"
+		],
+		"vertebra_l3_inferior_articular_process": [
+			"Inferior articular process of a lumbar vertebra"
+		],
+		"vertebra_l3_pedicle": [
+			"Pedicle of a lumbar vertebra"
+		],
+		"vertebra_l3_lamina": [
+			"Lamina of a lumbar vertebra"
+		],
+		"vertebra_l3_body": [
+			"Body of a lumbar vertebra"
+		],
+		"sacrum_anterior_sacral_foramina": [
+			"Anterior sacral foramina"
+		],
+		"sacrum_posterior_sacral_foramina": [
+			"Posterior sacral foramina"
+		],
+		"sacrum_sacral_hiatus": [
+			"Sacral hiatus"
+		],
+		"sacrum_sacral_canal": [
+			"Sacral canal"
+		],
+		"sacrum_sacral_cornu": [
+			"Sacral cornu (horn) (קרן)",
+			"Sacral cornu (horn)"
+		],
+		"sacrum_apex": [
+			"Apex of the sacrum"
+		],
+		"sacrum_auricular_surface": [
+			"Auricular surface of the sacrum (משטח דמוי אוזן)",
+			"Auricular surface of the sacrum"
+		],
+		"sacrum_promontory": [
+			"Sacral promontory"
+		],
+		"sacrum_base": [
+			"Base of the sacrum"
+		],
+		"sacrum_superior_articular_process": [
+			"Superior articular process of the sacrum"
+		],
+		"sacrum_sacral_tuberosity": [
+			"Sacral tuberosity"
+		],
+		"sacrum_lateral_sacral_crest": [
+			"Lateral sacral crest"
+		],
+		"sacrum_median_sacral_crest": [
+			"Median sacral crest"
+		],
+		"sacrum_transverse_ridges": [
+			"Transverse ridges of the sacrum"
+		],
+		"sacrum_ala": [
+			"Ala of the sacrum (כנף)",
+			"Ala of the sacrum"
+		],
+		"manubrium_of_sternum_clavicular_notch": [
+			"Clavicular notch"
+		],
+		"manubrium_of_sternum_jugular_notch": [
+			"Jugular (suprasternal) notch (suprasternal notch: השקע בבסיס הצוואר)",
+			"Jugular (suprasternal) notch"
+		],
+		"manubrium_of_sternum_costal_notches": [
+			"Costal notches"
+		],
+		"manubrium_of_sternum_manubrium": [
+			"Manubrium of the sternum (הידית)",
+			"Manubrium of the sternum"
+		],
+		"body_of_sternum_costal_notches": [
+			"Costal notches"
+		],
+		"body_of_sternum_sternal_angle": [
+			"Sternal angle (angle of Louis)",
+			"Sternal angle"
+		],
+		"body_of_sternum_body": [
+			"Body of the sternum"
+		],
+		"xiphoid_process_xiphoid_process": [
+			"Xiphoid process (הקצה הקטן בתחתית עצם החזה)",
+			"Xiphoid process"
+		],
+		"sixth_rib_head": [
+			"Head of a rib"
+		],
+		"sixth_rib_tubercle": [
+			"Tubercle of a rib"
+		],
+		"sixth_rib_neck": [
+			"Neck of a rib"
+		],
+		"sixth_rib_costal_groove": [
+			"Costal groove"
+		],
+		"sixth_rib_angle": [
+			"Angle of a rib"
+		],
+		"sixth_rib_sternal_end": [
+			"Sternal (anterior) end of a rib"
+		],
+		"sixth_rib_shaft": [
+			"Body (shaft) of a rib (גוף)",
+			"Body (shaft) of a rib"
+		],
+		"first_rib_scalene_tubercle": [
+			"Scalene tubercle (הבליטה הקטנה בשפה הפנימית של הצלע הראשונה, בין שני החריצים שלה)",
+			"Scalene tubercle"
+		],
+		"first_rib_groove_for_subclavian_artery": [
+			"Groove for the subclavian artery (החריץ שממש מאחורי ה־scalene tubercle)",
+			"Groove for the subclavian artery"
+		],
+		"first_rib_groove_for_subclavian_vein": [
+			"Groove for the subclavian vein (החריץ שלפני ה־scalene tubercle)",
+			"Groove for the subclavian vein"
+		],
+		"frontal_bone_supraorbital_foramen": [
+			"Supraorbital foramen (notch)"
+		],
+		"frontal_bone_supraorbital_margin": [
+			"Supraorbital margin (השפה הגרמית העליונה של ארובת העין)",
+			"Supraorbital margin"
+		],
+		"frontal_bone_zygomatic_process": [
+			"Zygomatic process of the frontal bone"
+		],
+		"frontal_bone_glabella": [
+			"Glabella (הנקודה החלקה שבין הגבות)",
+			"Glabella"
+		],
+		"frontal_bone_superciliary_arch": [
+			"Superciliary arch (קשת הגבה, מתחת לגבה)",
+			"Superciliary arch"
+		],
+		"frontal_bone_frontal_eminence": [
+			"Frontal eminence (הבליטה המעוגלת של המצח)",
+			"Frontal eminence"
+		],
+		"frontal_bone_frontal_crest": [
+			"Frontal crest"
+		],
+		"frontal_bone_orbital_part": [
+			"Orbital part of the frontal bone"
+		],
+		"frontal_bone_squamous_part": [
+			"Squamous part of the frontal bone (המצח)",
+			"Squamous part of the frontal bone"
+		],
+		"parietal_bone_parietal_foramen": [
+			"Parietal foramen"
+		],
+		"parietal_bone_squamous_suture": [
+			"Squamous suture"
+		],
+		"parietal_bone_coronal_suture": [
+			"Coronal suture"
+		],
+		"parietal_bone_sagittal_suture": [
+			"Sagittal suture"
+		],
+		"parietal_bone_lambdoid_suture": [
+			"Lambdoid suture"
+		],
+		"parietal_bone_superior_temporal_line": [
+			"Superior temporal line"
+		],
+		"parietal_bone_inferior_temporal_line": [
+			"Inferior temporal line"
+		],
+		"parietal_bone_parietal_eminence": [
+			"Parietal eminence (הנקודה הרחבה ביותר של הראש)",
+			"Parietal eminence"
+		],
+		"occipital_bone_hypoglossal_canal": [
+			"Hypoglossal canal"
+		],
+		"occipital_bone_occipital_condyle": [
+			"Occipital condyle"
+		],
+		"occipital_bone_jugular_notch": [
+			"Jugular notch of the occipital bone"
+		],
+		"occipital_bone_foramen_magnum": [
+			"Foramen magnum (החור הגדול בבסיס הגולגולת)",
+			"Foramen magnum"
+		],
+		"occipital_bone_external_occipital_protuberance": [
+			"External occipital protuberance (הבליטה שבעורף)",
+			"External occipital protuberance"
+		],
+		"occipital_bone_internal_occipital_protuberance": [
+			"Internal occipital protuberance"
+		],
+		"occipital_bone_external_occipital_crest": [
+			"External occipital crest"
+		],
+		"occipital_bone_superior_nuchal_line": [
+			"Superior nuchal line"
+		],
+		"occipital_bone_inferior_nuchal_line": [
+			"Inferior nuchal line"
+		],
+		"occipital_bone_groove_for_transverse_sinus": [
+			"Groove for the transverse sinus"
+		],
+		"occipital_bone_basilar_part": [
+			"Basilar part of the occipital bone"
+		],
+		"occipital_bone_squamous_part": [
+			"Squamous part of the occipital bone (אחורי הגולגולת)",
+			"Squamous part of the occipital bone"
+		],
+		"temporal_bone_stylomastoid_foramen": [
+			"Stylomastoid foramen"
+		],
+		"temporal_bone_carotid_canal": [
+			"Carotid canal"
+		],
+		"temporal_bone_jugular_fossa": [
+			"Jugular fossa"
+		],
+		"temporal_bone_internal_acoustic_meatus": [
+			"Internal acoustic meatus"
+		],
+		"temporal_bone_external_acoustic_meatus": [
+			"External acoustic meatus (תעלת האוזן)",
+			"External acoustic meatus"
+		],
+		"temporal_bone_styloid_process": [
+			"Styloid process of the temporal bone"
+		],
+		"temporal_bone_mastoid_notch": [
+			"Mastoid notch"
+		],
+		"temporal_bone_mastoid_process": [
+			"Mastoid process (הבליטה שממששים מאחורי תנוך האוזן)",
+			"Mastoid process"
+		],
+		"temporal_bone_articular_tubercle": [
+			"Articular tubercle"
+		],
+		"temporal_bone_mandibular_fossa": [
+			"Mandibular fossa (שקע מפרק הלסת)",
+			"Mandibular fossa"
+		],
+		"temporal_bone_zygomatic_process": [
+			"Zygomatic process of the temporal bone (החצי האחורי של קשת עצם הלחי)",
+			"Zygomatic process of the temporal bone"
+		],
+		"temporal_bone_tympanic_part": [
+			"Tympanic part of the temporal bone"
+		],
+		"temporal_bone_petrous_part": [
+			"Petrous part of the temporal bone"
+		],
+		"temporal_bone_squamous_part": [
+			"Squamous part of the temporal bone"
+		],
+		"sphenoid_bone_posterior_clinoid_process": [
+			"Posterior clinoid process"
+		],
+		"sphenoid_bone_anterior_clinoid_process": [
+			"Anterior clinoid process"
+		],
+		"sphenoid_bone_tuberculum_sellae": [
+			"Tuberculum sellae"
+		],
+		"sphenoid_bone_optic_canal": [
+			"Optic canal"
+		],
+		"sphenoid_bone_foramen_rotundum": [
+			"Foramen rotundum"
+		],
+		"sphenoid_bone_foramen_spinosum": [
+			"Foramen spinosum"
+		],
+		"sphenoid_bone_foramen_ovale": [
+			"Foramen ovale"
+		],
+		"sphenoid_bone_superior_orbital_fissure": [
+			"Superior orbital fissure"
+		],
+		"sphenoid_bone_dorsum_sellae": [
+			"Dorsum sellae"
+		],
+		"sphenoid_bone_sella_turcica": [
+			"Sella turcica („האוכף הטורקי”)",
+			"Sella turcica"
+		],
+		"sphenoid_bone_pterygoid_hamulus": [
+			"Pterygoid hamulus"
+		],
+		"sphenoid_bone_medial_pterygoid_plate": [
+			"Medial pterygoid plate"
+		],
+		"sphenoid_bone_lateral_pterygoid_plate": [
+			"Lateral pterygoid plate"
+		],
+		"sphenoid_bone_lesser_wing": [
+			"Lesser wing of the sphenoid"
+		],
+		"sphenoid_bone_greater_wing": [
+			"Greater wing of the sphenoid"
+		],
+		"sphenoid_bone_body": [
+			"Body of the sphenoid"
+		],
+		"ethmoid_bone_crista_galli": [
+			"Crista galli (בלטינית „כרבולת התרנגול”)",
+			"Crista galli"
+		],
+		"ethmoid_bone_cribriform_plate": [
+			"Cribriform plate (בלטינית „דמוי נפה”)",
+			"Cribriform plate"
+		],
+		"ethmoid_bone_perpendicular_plate": [
+			"Perpendicular plate of the ethmoid"
+		],
+		"ethmoid_bone_orbital_plate": [
+			"Orbital plate of the ethmoid (נקרא גם lamina papyracea, הלוח הדק כנייר)",
+			"Orbital plate of the ethmoid"
+		],
+		"ethmoid_bone_superior_nasal_concha": [
+			"Superior nasal concha"
+		],
+		"ethmoid_bone_middle_nasal_concha": [
+			"Middle nasal concha"
+		],
+		"maxilla_infraorbital_foramen": [
+			"Infraorbital foramen"
+		],
+		"maxilla_anterior_nasal_spine": [
+			"Anterior nasal spine"
+		],
+		"maxilla_incisive_fossa": [
+			"Incisive fossa"
+		],
+		"maxilla_palatine_process": [
+			"Palatine process of the maxilla (קדמת החך)",
+			"Palatine process of the maxilla"
+		],
+		"maxilla_alveolar_process": [
+			"Alveolar process of the maxilla"
+		],
+		"maxilla_frontal_process": [
+			"Frontal process of the maxilla"
+		],
+		"maxilla_zygomatic_process": [
+			"Zygomatic process of the maxilla"
+		],
+		"maxilla_orbital_surface": [
+			"Orbital surface of the maxilla"
+		],
+		"maxilla_body": [
+			"Body of the maxilla"
+		],
+		"zygomatic_bone_frontal_process": [
+			"Frontal process of the zygomatic bone"
+		],
+		"zygomatic_bone_temporal_process": [
+			"Temporal process of the zygomatic bone"
+		],
+		"zygomatic_bone_body": [
+			"Body of the zygomatic bone (עצם הלחי)",
+			"Body of the zygomatic bone"
+		],
+		"palatine_bone_perpendicular_plate": [
+			"Perpendicular plate of the palatine bone"
+		],
+		"palatine_bone_horizontal_plate": [
+			"Horizontal plate of the palatine bone (אחורי החך)",
+			"Horizontal plate of the palatine bone"
+		],
+		"mandible_lingula": [
+			"Lingula of the mandible"
+		],
+		"mandible_mandibular_foramen": [
+			"Mandibular foramen"
+		],
+		"mandible_mental_foramen": [
+			"Mental foramen"
+		],
+		"mandible_mandibular_notch": [
+			"Mandibular notch"
+		],
+		"mandible_mylohyoid_line": [
+			"Mylohyoid line"
+		],
+		"mandible_oblique_line": [
+			"Oblique line of the mandible"
+		],
+		"mandible_alveolar_process": [
+			"Alveolar process of the mandible"
+		],
+		"mandible_mental_protuberance": [
+			"Mental protuberance (קצה הסנטר)",
+			"Mental protuberance"
+		],
+		"mandible_condylar_process": [
+			"Condylar process of the mandible (הגבשושית שיוצרת את מפרק הלסת)",
+			"Condylar process of the mandible"
+		],
+		"mandible_coronoid_process": [
+			"Coronoid process of the mandible"
+		],
+		"mandible_angle": [
+			"Angle of the mandible (זווית הלסת מתחת לאוזן)",
+			"Angle of the mandible"
+		],
+		"mandible_ramus": [
+			"Ramus of the mandible"
+		],
+		"mandible_body": [
+			"Body of the mandible"
+		],
+		"hyoid_bone_lesser_horn": [
+			"Lesser horn of the hyoid"
+		],
+		"hyoid_bone_greater_horn": [
+			"Greater horn of the hyoid"
+		],
+		"hyoid_bone_body": [
+			"Body of the hyoid"
+		]
+	},
+	"groups": {
+		"hip_bone_asis": [
+			"Anterior superior iliac spine (הבליטה בקדמת האגן)",
+			"Anterior superior iliac spine"
+		],
+		"hip_bone_psis": [
+			"Posterior superior iliac spine (מתחת לגומה בגב האגן)",
+			"Posterior superior iliac spine"
+		],
+		"hip_bone_aiis": [
+			"Anterior inferior iliac spine"
+		],
+		"hip_bone_piis": [
+			"Posterior inferior iliac spine"
+		],
+		"hip_bone_tubercle_of_iliac_crest": [
+			"Tubercle of the iliac crest"
+		],
+		"hip_bone_pubic_tubercle": [
+			"Pubic tubercle"
+		],
+		"hip_bone_iliopubic_eminence": [
+			"Iliopubic eminence"
+		],
+		"hip_bone_ischial_spine": [
+			"Ischial spine"
+		],
+		"hip_bone_lunate_surface": [
+			"Lunate surface of the acetabulum"
+		],
+		"hip_bone_auricular_surface": [
+			"Auricular surface of the ilium"
+		],
+		"hip_bone_symphysial_surface": [
+			"Symphysial surface of the pubis"
+		],
+		"hip_bone_acetabular_notch": [
+			"Acetabular notch"
+		],
+		"hip_bone_acetabular_fossa": [
+			"Acetabular fossa"
+		],
+		"hip_bone_obturator_groove": [
+			"Obturator groove"
+		],
+		"hip_bone_anterior_gluteal_line": [
+			"Anterior gluteal line"
+		],
+		"hip_bone_posterior_gluteal_line": [
+			"Posterior gluteal line"
+		],
+		"hip_bone_inferior_gluteal_line": [
+			"Inferior gluteal line"
+		],
+		"hip_bone_arcuate_line": [
+			"Arcuate line"
+		],
+		"hip_bone_pecten_pubis": [
+			"Pecten pubis (pectineal line)"
+		],
+		"hip_bone_pubic_crest": [
+			"Pubic crest"
+		],
+		"hip_bone_greater_sciatic_notch": [
+			"Greater sciatic notch"
+		],
+		"hip_bone_lesser_sciatic_notch": [
+			"Lesser sciatic notch"
+		],
+		"hip_bone_obturator_foramen": [
+			"Obturator foramen"
+		],
+		"hip_bone_iliac_crest": [
+			"Iliac crest (שפת האגן שעליה מניחים את הידיים)",
+			"Iliac crest"
+		],
+		"hip_bone_iliac_tuberosity": [
+			"Iliac tuberosity"
+		],
+		"hip_bone_ischial_tuberosity": [
+			"Ischial tuberosity (עצם הישיבה)",
+			"Ischial tuberosity"
+		],
+		"hip_bone_iliac_fossa": [
+			"Iliac fossa"
+		],
+		"hip_bone_gluteal_surface": [
+			"Gluteal surface of the ilium"
+		],
+		"hip_bone_superior_pubic_ramus": [
+			"Superior pubic ramus"
+		],
+		"hip_bone_inferior_pubic_ramus": [
+			"Inferior pubic ramus"
+		],
+		"hip_bone_ischial_ramus": [
+			"Ramus of the ischium"
+		],
+		"hip_bone_body_of_pubis": [
+			"Body of the pubis"
+		],
+		"hip_bone_body_of_ischium": [
+			"Body of the ischium"
+		],
+		"hip_bone_body_of_ilium": [
+			"Body of the ilium"
+		],
+		"femur_fovea_capitis": [
+			"Fovea capitis"
+		],
+		"femur_head": [
+			"Head of the femur (הכדור של מפרק הירך)",
+			"Head of the femur"
+		],
+		"femur_quadrate_tubercle": [
+			"Quadrate tubercle"
+		],
+		"femur_lesser_trochanter": [
+			"Lesser trochanter"
+		],
+		"femur_intertrochanteric_crest": [
+			"Intertrochanteric crest"
+		],
+		"femur_intertrochanteric_line": [
+			"Intertrochanteric line"
+		],
+		"femur_trochanteric_fossa": [
+			"Trochanteric fossa"
+		],
+		"femur_neck": [
+			"Neck of the femur"
+		],
+		"femur_greater_trochanter": [
+			"Greater trochanter (הבליטה שממששים בצד הירך)",
+			"Greater trochanter"
+		],
+		"femur_adductor_tubercle": [
+			"Adductor tubercle"
+		],
+		"femur_medial_epicondyle": [
+			"Medial epicondyle of the femur (הבליטה הגרמית בצד הפנימי של הברך)",
+			"Medial epicondyle of the femur"
+		],
+		"femur_lateral_epicondyle": [
+			"Lateral epicondyle of the femur (הבליטה הגרמית בצד החיצוני של הברך)",
+			"Lateral epicondyle of the femur"
+		],
+		"femur_patellar_surface": [
+			"Patellar surface (התעלה שבה הפיקה מחליקה)",
+			"Patellar surface"
+		],
+		"femur_intercondylar_fossa": [
+			"Intercondylar fossa"
+		],
+		"femur_medial_condyle": [
+			"Medial condyle of the femur"
+		],
+		"femur_lateral_condyle": [
+			"Lateral condyle of the femur"
+		],
+		"femur_gluteal_tuberosity": [
+			"Gluteal tuberosity"
+		],
+		"femur_pectineal_line": [
+			"Pectineal line of the femur"
+		],
+		"femur_linea_aspera": [
+			"Linea aspera (בלטינית „קו מחוספס”)",
+			"Linea aspera"
+		],
+		"femur_medial_supracondylar_line": [
+			"Medial supracondylar line"
+		],
+		"femur_lateral_supracondylar_line": [
+			"Lateral supracondylar line"
+		],
+		"femur_popliteal_surface": [
+			"Popliteal surface"
+		],
+		"femur_shaft": [
+			"Body (shaft) of the femur"
+		],
+		"patella_apex": [
+			"Apex of the patella"
+		],
+		"patella_base": [
+			"Base of the patella"
+		],
+		"patella_articular_surface": [
+			"Articular surface of the patella"
+		],
+		"patella_anterior_surface": [
+			"Anterior surface of the patella (חזית הפיקה)",
+			"Anterior surface of the patella"
+		],
+		"tibia_intercondylar_eminence": [
+			"Intercondylar eminence"
+		],
+		"tibia_gerdys_tubercle": [
+			"Tubercle of the iliotibial tract (Gerdy's tubercle)"
+		],
+		"tibia_fibular_facet": [
+			"Fibular articular facet of the tibia"
+		],
+		"tibia_tibial_tuberosity": [
+			"Tibial tuberosity (הבליטה שמתחת לפיקה)",
+			"Tibial tuberosity"
+		],
+		"tibia_soleal_line": [
+			"Soleal line"
+		],
+		"tibia_anterior_border": [
+			"Anterior border of the tibia (קדמת השוק)",
+			"Anterior border of the tibia"
+		],
+		"tibia_interosseous_border": [
+			"Interosseous border of the tibia"
+		],
+		"tibia_fibular_notch": [
+			"Fibular notch"
+		],
+		"tibia_medial_malleolus": [
+			"Medial malleolus (הבליטה בצד הפנימי של הקרסול)",
+			"Medial malleolus"
+		],
+		"tibia_inferior_articular_surface": [
+			"Inferior articular surface of the tibia"
+		],
+		"tibia_medial_condyle": [
+			"Medial condyle of the tibia"
+		],
+		"tibia_lateral_condyle": [
+			"Lateral condyle of the tibia"
+		],
+		"tibia_medial_surface": [
+			"Medial surface of the tibia (המשטח השטוח של השוק)",
+			"Medial surface of the tibia"
+		],
+		"tibia_shaft": [
+			"Body (shaft) of the tibia"
+		],
+		"fibula_apex_of_head": [
+			"Apex (styloid process) of the head of the fibula"
+		],
+		"fibula_malleolar_fossa": [
+			"Malleolar fossa"
+		],
+		"fibula_interosseous_border": [
+			"Interosseous border of the fibula"
+		],
+		"fibula_head": [
+			"Head of the fibula (הגבשושית שממששים בצד החיצוני של הרגל, ממש מתחת לברך)",
+			"Head of the fibula"
+		],
+		"fibula_neck": [
+			"Neck of the fibula"
+		],
+		"fibula_lateral_malleolus": [
+			"Lateral malleolus (הבליטה בצד החיצוני של הקרסול)",
+			"Lateral malleolus"
+		],
+		"fibula_shaft": [
+			"Body (shaft) of the fibula"
+		],
+		"calcaneus_fibular_trochlea": [
+			"Fibular trochlea (peroneal tubercle)",
+			"Fibular trochlea"
+		],
+		"calcaneus_posterior_talar_facet": [
+			"Posterior talar articular surface"
+		],
+		"calcaneus_cuboid_facet": [
+			"Articular surface for the cuboid"
+		],
+		"calcaneus_sustentaculum_tali": [
+			"Sustentaculum tali (המדף שנושא את עצם הקרסול)",
+			"Sustentaculum tali"
+		],
+		"calcaneus_calcaneal_tuberosity": [
+			"Calcaneal tuberosity (העקב)",
+			"Calcaneal tuberosity"
+		],
+		"talus_lateral_process": [
+			"Lateral process of the talus"
+		],
+		"talus_trochlea": [
+			"Trochlea of the talus (כיפת מפרק הקרסול)",
+			"Trochlea of the talus"
+		],
+		"talus_head": [
+			"Head of the talus"
+		],
+		"talus_posterior_process": [
+			"Posterior process of the talus"
+		],
+		"talus_neck": [
+			"Neck of the talus"
+		],
+		"navicular_bone_tuberosity": [
+			"Tuberosity of the navicular (הבליטה בצד הפנימי של כף הרגל, לפני הקרסול)",
+			"Tuberosity of the navicular"
+		],
+		"cuboid_bone_groove": [
+			"Groove for the fibularis longus tendon (peroneal sulcus)",
+			"Groove for the fibularis longus tendon"
+		],
+		"fifth_metatarsal_bone_tuberosity": [
+			"Tuberosity of the fifth metatarsal (הבליטה באמצע השפה החיצונית של כף הרגל)",
+			"Tuberosity of the fifth metatarsal"
+		],
+		"first_metatarsal_bone_head": [
+			"Head of a metatarsal (כרית כף הרגל)",
+			"Head of a metatarsal"
+		],
+		"first_metatarsal_bone_base": [
+			"Base of a metatarsal"
+		],
+		"first_metatarsal_bone_shaft": [
+			"Body (shaft) of a metatarsal (גוף)",
+			"Body (shaft) of a metatarsal"
+		],
+		"clavicle_conoid_tubercle": [
+			"Conoid tubercle"
+		],
+		"clavicle_trapezoid_line": [
+			"Trapezoid line"
+		],
+		"clavicle_costoclavicular_impression": [
+			"Impression for the costoclavicular ligament (costal tuberosity)",
+			"Impression for the costoclavicular ligament"
+		],
+		"clavicle_subclavian_groove": [
+			"Subclavian groove"
+		],
+		"clavicle_sternal_end": [
+			"Sternal end of the clavicle"
+		],
+		"clavicle_acromial_end": [
+			"Acromial end of the clavicle"
+		],
+		"clavicle_shaft": [
+			"Body (shaft) of the clavicle"
+		],
+		"scapula_supraglenoid_tubercle": [
+			"Supraglenoid tubercle"
+		],
+		"scapula_infraglenoid_tubercle": [
+			"Infraglenoid tubercle"
+		],
+		"scapula_glenoid_cavity": [
+			"Glenoid cavity (שקע הכתף)",
+			"Glenoid cavity"
+		],
+		"scapula_suprascapular_notch": [
+			"Suprascapular notch (scapular notch)",
+			"Suprascapular notch"
+		],
+		"scapula_spinoglenoid_notch": [
+			"Spinoglenoid notch (great scapular notch)",
+			"Spinoglenoid notch"
+		],
+		"scapula_superior_angle": [
+			"Superior angle of the scapula"
+		],
+		"scapula_inferior_angle": [
+			"Inferior angle of the scapula (הקצה התחתון של השכמה)",
+			"Inferior angle of the scapula"
+		],
+		"scapula_superior_border": [
+			"Superior border of the scapula"
+		],
+		"scapula_medial_border": [
+			"Medial border of the scapula (vertebral border: השפה הקרובה לעמוד השדרה)",
+			"Medial border of the scapula"
+		],
+		"scapula_coracoid_process": [
+			"Coracoid process („מקור העורב” מתחת לחלק החיצוני של עצם הבריח)",
+			"Coracoid process"
+		],
+		"scapula_acromion": [
+			"Acromion (הקצה הגרמי של הכתף)",
+			"Acromion"
+		],
+		"scapula_neck": [
+			"Neck of the scapula"
+		],
+		"scapula_lateral_border": [
+			"Lateral border of the scapula (axillary border: השפה הקרובה לבית השחי)",
+			"Lateral border of the scapula"
+		],
+		"scapula_spine": [
+			"Spine of the scapula (הרכס שממששים לרוחב גב השכמה)",
+			"Spine of the scapula"
+		],
+		"scapula_supraspinous_fossa": [
+			"Supraspinous fossa"
+		],
+		"scapula_infraspinous_fossa": [
+			"Infraspinous fossa"
+		],
+		"scapula_subscapular_fossa": [
+			"Subscapular fossa"
+		],
+		"humerus_anatomical_neck": [
+			"Anatomical neck of the humerus"
+		],
+		"humerus_head": [
+			"Head of the humerus"
+		],
+		"humerus_crest_of_greater_tubercle": [
+			"Crest of the greater tubercle (lateral lip of the bicipital groove)",
+			"Crest of the greater tubercle"
+		],
+		"humerus_crest_of_lesser_tubercle": [
+			"Crest of the lesser tubercle (medial lip of the bicipital groove)",
+			"Crest of the lesser tubercle"
+		],
+		"humerus_intertubercular_sulcus": [
+			"Intertubercular sulcus (bicipital groove)",
+			"Intertubercular sulcus"
+		],
+		"humerus_lesser_tubercle": [
+			"Lesser tubercle"
+		],
+		"humerus_greater_tubercle": [
+			"Greater tubercle"
+		],
+		"humerus_surgical_neck": [
+			"Surgical neck of the humerus"
+		],
+		"humerus_capitulum": [
+			"Capitulum"
+		],
+		"humerus_trochlea": [
+			"Trochlea of the humerus"
+		],
+		"humerus_coronoid_fossa": [
+			"Coronoid fossa"
+		],
+		"humerus_radial_fossa": [
+			"Radial fossa"
+		],
+		"humerus_olecranon_fossa": [
+			"Olecranon fossa"
+		],
+		"humerus_groove_for_ulnar_nerve": [
+			"Groove for the ulnar nerve (המקום שבו מכה במרפק מעבירה זרם בזרוע)",
+			"Groove for the ulnar nerve"
+		],
+		"humerus_medial_epicondyle": [
+			"Medial epicondyle of the humerus (הבליטה הגרמית בצד הפנימי של המרפק)",
+			"Medial epicondyle of the humerus"
+		],
+		"humerus_lateral_epicondyle": [
+			"Lateral epicondyle of the humerus (הבליטה הגרמית בצד החיצוני של המרפק)",
+			"Lateral epicondyle of the humerus"
+		],
+		"humerus_medial_supracondylar_ridge": [
+			"Medial supracondylar ridge"
+		],
+		"humerus_lateral_supracondylar_ridge": [
+			"Lateral supracondylar ridge"
+		],
+		"humerus_deltoid_tuberosity": [
+			"Deltoid tuberosity"
+		],
+		"humerus_radial_groove": [
+			"Radial groove (spiral groove)",
+			"Radial groove"
+		],
+		"humerus_shaft": [
+			"Body (shaft) of the humerus"
+		],
+		"radius_dorsal_tubercle": [
+			"Dorsal tubercle of the radius (Lister's tubercle)"
+		],
+		"radius_ulnar_notch": [
+			"Ulnar notch of the radius"
+		],
+		"radius_carpal_articular_surface": [
+			"Carpal articular surface of the radius"
+		],
+		"radius_styloid_process": [
+			"Styloid process of the radius (הקצה הגרמי בצד האגודל של שורש כף היד)",
+			"Styloid process of the radius"
+		],
+		"radius_head": [
+			"Head of the radius"
+		],
+		"radius_neck": [
+			"Neck of the radius"
+		],
+		"radius_radial_tuberosity": [
+			"Radial tuberosity"
+		],
+		"radius_interosseous_border": [
+			"Interosseous border of the radius"
+		],
+		"radius_shaft": [
+			"Body (shaft) of the radius"
+		],
+		"ulna_radial_notch": [
+			"Radial notch of the ulna"
+		],
+		"ulna_trochlear_notch": [
+			"Trochlear notch"
+		],
+		"ulna_ulnar_tuberosity": [
+			"Tuberosity of the ulna"
+		],
+		"ulna_coronoid_process": [
+			"Coronoid process of the ulna"
+		],
+		"ulna_olecranon": [
+			"Olecranon (חוד המרפק)",
+			"Olecranon"
+		],
+		"ulna_styloid_process": [
+			"Styloid process of the ulna"
+		],
+		"ulna_head": [
+			"Head of the ulna"
+		],
+		"ulna_supinator_crest": [
+			"Supinator crest"
+		],
+		"ulna_interosseous_border": [
+			"Interosseous border of the ulna"
+		],
+		"ulna_shaft": [
+			"Body (shaft) of the ulna"
+		],
+		"hamate_bone_hook": [
+			"Hook of the hamate (hamulus)",
+			"Hook of the hamate"
+		],
+		"scaphoid_bone_tubercle": [
+			"Tubercle of the scaphoid"
+		],
+		"trapezium_bone_tubercle": [
+			"Tubercle of the trapezium (ridge of the trapezium)",
+			"Tubercle of the trapezium"
+		],
+		"third_metacarpal_bone_styloid_process": [
+			"Styloid process of the third metacarpal"
+		],
+		"third_metacarpal_bone_head": [
+			"Head of a metacarpal (פרק האצבע)",
+			"Head of a metacarpal"
+		],
+		"third_metacarpal_bone_base": [
+			"Base of a metacarpal"
+		],
+		"third_metacarpal_bone_shaft": [
+			"Body (shaft) of a metacarpal (גוף)",
+			"Body (shaft) of a metacarpal"
+		],
+		"proximal_phalanx_of_third_finger_of_hand_head": [
+			"Head of a phalanx"
+		],
+		"proximal_phalanx_of_third_finger_of_hand_base": [
+			"Base of a phalanx"
+		],
+		"proximal_phalanx_of_third_finger_of_hand_shaft": [
+			"Body (shaft) of a phalanx (גוף)",
+			"Body (shaft) of a phalanx"
+		],
+		"atlas_c1_facet_for_dens": [
+			"Facet for the dens"
+		],
+		"atlas_c1_anterior_tubercle": [
+			"Anterior tubercle of the atlas"
+		],
+		"atlas_c1_posterior_tubercle": [
+			"Posterior tubercle of the atlas"
+		],
+		"atlas_c1_groove_for_vertebral_artery": [
+			"Groove for the vertebral artery"
+		],
+		"atlas_c1_superior_articular_facet": [
+			"Superior articular surface of the atlas"
+		],
+		"atlas_c1_inferior_articular_facet": [
+			"Inferior articular surface of the atlas"
+		],
+		"atlas_c1_transverse_foramen": [
+			"Transverse foramen of the atlas"
+		],
+		"atlas_c1_transverse_process": [
+			"Transverse process of the atlas"
+		],
+		"atlas_c1_anterior_arch": [
+			"Anterior arch of the atlas"
+		],
+		"atlas_c1_posterior_arch": [
+			"Posterior arch of the atlas"
+		],
+		"atlas_c1_lateral_mass": [
+			"Lateral mass of the atlas"
+		],
+		"axis_c2_dens": [
+			"Dens (odontoid process) (the odontoid process, היתד שעליה מסתובבת החוליה הראשונה)",
+			"Dens (odontoid process)"
+		],
+		"axis_c2_superior_articular_facet": [
+			"Superior articular surface of the axis"
+		],
+		"axis_c2_transverse_foramen": [
+			"Transverse foramen of the axis"
+		],
+		"axis_c2_transverse_process": [
+			"Transverse process of the axis"
+		],
+		"axis_c2_spinous_process": [
+			"Spinous process of the axis (הבליטה הראשונה שממששים בקו האמצע מתחת לגולגולת)",
+			"Spinous process of the axis"
+		],
+		"axis_c2_lamina": [
+			"Lamina of the axis"
+		],
+		"axis_c2_body": [
+			"Body of the axis"
+		],
+		"vertebra_c4_transverse_foramen": [
+			"Transverse foramen"
+		],
+		"vertebra_c4_anterior_tubercle": [
+			"Anterior tubercle of a cervical transverse process"
+		],
+		"vertebra_c4_posterior_tubercle": [
+			"Posterior tubercle of a cervical transverse process"
+		],
+		"vertebra_c4_uncinate_process": [
+			"Uncinate process"
+		],
+		"vertebra_c4_pedicle": [
+			"Pedicle of a cervical vertebra"
+		],
+		"vertebra_c4_vertebral_foramen": [
+			"Vertebral foramen of a cervical vertebra"
+		],
+		"vertebra_c4_spinous_process": [
+			"Spinous process of a cervical vertebra"
+		],
+		"vertebra_c4_superior_articular_process": [
+			"Superior articular process of a cervical vertebra"
+		],
+		"vertebra_c4_inferior_articular_process": [
+			"Inferior articular process of a cervical vertebra"
+		],
+		"vertebra_c4_transverse_process": [
+			"Transverse process of a cervical vertebra"
+		],
+		"vertebra_c4_lamina": [
+			"Lamina of a cervical vertebra"
+		],
+		"vertebra_c4_body": [
+			"Body of a cervical vertebra"
+		],
+		"vertebra_t8_superior_costal_facet": [
+			"Superior costal facet"
+		],
+		"vertebra_t8_inferior_costal_facet": [
+			"Inferior costal facet"
+		],
+		"vertebra_t8_transverse_costal_facet": [
+			"Transverse costal facet"
+		],
+		"vertebra_t8_vertebral_foramen": [
+			"Vertebral foramen of a thoracic vertebra"
+		],
+		"vertebra_t8_transverse_process": [
+			"Transverse process of a thoracic vertebra"
+		],
+		"vertebra_t8_superior_articular_process": [
+			"Superior articular process of a thoracic vertebra"
+		],
+		"vertebra_t8_inferior_articular_process": [
+			"Inferior articular process of a thoracic vertebra"
+		],
+		"vertebra_t8_spinous_process": [
+			"Spinous process of a thoracic vertebra (אחת הבליטות שממששים לאורך אמצע הגב)",
+			"Spinous process of a thoracic vertebra"
+		],
+		"vertebra_t8_pedicle": [
+			"Pedicle of a thoracic vertebra"
+		],
+		"vertebra_t8_lamina": [
+			"Lamina of a thoracic vertebra"
+		],
+		"vertebra_t8_body": [
+			"Body of a thoracic vertebra"
+		],
+		"vertebra_l3_vertebral_foramen": [
+			"Vertebral foramen of a lumbar vertebra"
+		],
+		"vertebra_l3_mammillary_process": [
+			"Mammillary process"
+		],
+		"vertebra_l3_spinous_process": [
+			"Spinous process of a lumbar vertebra (הבליטה שממששים באמצע הגב התחתון)",
+			"Spinous process of a lumbar vertebra"
+		],
+		"vertebra_l3_transverse_process": [
+			"Transverse process of a lumbar vertebra"
+		],
+		"vertebra_l3_superior_articular_process": [
+			"Superior articular process of a lumbar vertebra"
+		],
+		"vertebra_l3_inferior_articular_process": [
+			"Inferior articular process of a lumbar vertebra"
+		],
+		"vertebra_l3_pedicle": [
+			"Pedicle of a lumbar vertebra"
+		],
+		"vertebra_l3_lamina": [
+			"Lamina of a lumbar vertebra"
+		],
+		"vertebra_l3_body": [
+			"Body of a lumbar vertebra"
+		],
+		"sacrum_anterior_sacral_foramina": [
+			"Anterior sacral foramina"
+		],
+		"sacrum_posterior_sacral_foramina": [
+			"Posterior sacral foramina"
+		],
+		"sacrum_sacral_hiatus": [
+			"Sacral hiatus"
+		],
+		"sacrum_sacral_canal": [
+			"Sacral canal"
+		],
+		"sacrum_sacral_cornu": [
+			"Sacral cornu (horn) (קרן)",
+			"Sacral cornu (horn)"
+		],
+		"sacrum_apex": [
+			"Apex of the sacrum"
+		],
+		"sacrum_auricular_surface": [
+			"Auricular surface of the sacrum (משטח דמוי אוזן)",
+			"Auricular surface of the sacrum"
+		],
+		"sacrum_promontory": [
+			"Sacral promontory"
+		],
+		"sacrum_base": [
+			"Base of the sacrum"
+		],
+		"sacrum_superior_articular_process": [
+			"Superior articular process of the sacrum"
+		],
+		"sacrum_sacral_tuberosity": [
+			"Sacral tuberosity"
+		],
+		"sacrum_lateral_sacral_crest": [
+			"Lateral sacral crest"
+		],
+		"sacrum_median_sacral_crest": [
+			"Median sacral crest"
+		],
+		"sacrum_transverse_ridges": [
+			"Transverse ridges of the sacrum"
+		],
+		"sacrum_ala": [
+			"Ala of the sacrum (כנף)",
+			"Ala of the sacrum"
+		],
+		"manubrium_of_sternum_clavicular_notch": [
+			"Clavicular notch"
+		],
+		"manubrium_of_sternum_jugular_notch": [
+			"Jugular (suprasternal) notch (suprasternal notch: השקע בבסיס הצוואר)",
+			"Jugular (suprasternal) notch"
+		],
+		"manubrium_of_sternum_costal_notches": [
+			"Costal notches"
+		],
+		"manubrium_of_sternum_manubrium": [
+			"Manubrium of the sternum (הידית)",
+			"Manubrium of the sternum"
+		],
+		"body_of_sternum_costal_notches": [
+			"Costal notches"
+		],
+		"body_of_sternum_sternal_angle": [
+			"Sternal angle (angle of Louis)",
+			"Sternal angle"
+		],
+		"body_of_sternum_body": [
+			"Body of the sternum"
+		],
+		"xiphoid_process_xiphoid_process": [
+			"Xiphoid process (הקצה הקטן בתחתית עצם החזה)",
+			"Xiphoid process"
+		],
+		"sixth_rib_head": [
+			"Head of a rib"
+		],
+		"sixth_rib_tubercle": [
+			"Tubercle of a rib"
+		],
+		"sixth_rib_neck": [
+			"Neck of a rib"
+		],
+		"sixth_rib_costal_groove": [
+			"Costal groove"
+		],
+		"sixth_rib_angle": [
+			"Angle of a rib"
+		],
+		"sixth_rib_sternal_end": [
+			"Sternal (anterior) end of a rib"
+		],
+		"sixth_rib_shaft": [
+			"Body (shaft) of a rib (גוף)",
+			"Body (shaft) of a rib"
+		],
+		"first_rib_scalene_tubercle": [
+			"Scalene tubercle (הבליטה הקטנה בשפה הפנימית של הצלע הראשונה, בין שני החריצים שלה)",
+			"Scalene tubercle"
+		],
+		"first_rib_groove_for_subclavian_artery": [
+			"Groove for the subclavian artery (החריץ שממש מאחורי ה־scalene tubercle)",
+			"Groove for the subclavian artery"
+		],
+		"first_rib_groove_for_subclavian_vein": [
+			"Groove for the subclavian vein (החריץ שלפני ה־scalene tubercle)",
+			"Groove for the subclavian vein"
+		],
+		"frontal_bone_supraorbital_foramen": [
+			"Supraorbital foramen (notch)"
+		],
+		"frontal_bone_supraorbital_margin": [
+			"Supraorbital margin (השפה הגרמית העליונה של ארובת העין)",
+			"Supraorbital margin"
+		],
+		"frontal_bone_zygomatic_process": [
+			"Zygomatic process of the frontal bone"
+		],
+		"frontal_bone_glabella": [
+			"Glabella (הנקודה החלקה שבין הגבות)",
+			"Glabella"
+		],
+		"frontal_bone_superciliary_arch": [
+			"Superciliary arch (קשת הגבה, מתחת לגבה)",
+			"Superciliary arch"
+		],
+		"frontal_bone_frontal_eminence": [
+			"Frontal eminence (הבליטה המעוגלת של המצח)",
+			"Frontal eminence"
+		],
+		"frontal_bone_frontal_crest": [
+			"Frontal crest"
+		],
+		"frontal_bone_orbital_part": [
+			"Orbital part of the frontal bone"
+		],
+		"frontal_bone_squamous_part": [
+			"Squamous part of the frontal bone (המצח)",
+			"Squamous part of the frontal bone"
+		],
+		"parietal_bone_parietal_foramen": [
+			"Parietal foramen"
+		],
+		"parietal_bone_squamous_suture": [
+			"Squamous suture"
+		],
+		"parietal_bone_coronal_suture": [
+			"Coronal suture"
+		],
+		"parietal_bone_sagittal_suture": [
+			"Sagittal suture"
+		],
+		"parietal_bone_lambdoid_suture": [
+			"Lambdoid suture"
+		],
+		"parietal_bone_superior_temporal_line": [
+			"Superior temporal line"
+		],
+		"parietal_bone_inferior_temporal_line": [
+			"Inferior temporal line"
+		],
+		"parietal_bone_parietal_eminence": [
+			"Parietal eminence (הנקודה הרחבה ביותר של הראש)",
+			"Parietal eminence"
+		],
+		"occipital_bone_hypoglossal_canal": [
+			"Hypoglossal canal"
+		],
+		"occipital_bone_occipital_condyle": [
+			"Occipital condyle"
+		],
+		"occipital_bone_jugular_notch": [
+			"Jugular notch of the occipital bone"
+		],
+		"occipital_bone_foramen_magnum": [
+			"Foramen magnum (החור הגדול בבסיס הגולגולת)",
+			"Foramen magnum"
+		],
+		"occipital_bone_external_occipital_protuberance": [
+			"External occipital protuberance (הבליטה שבעורף)",
+			"External occipital protuberance"
+		],
+		"occipital_bone_internal_occipital_protuberance": [
+			"Internal occipital protuberance"
+		],
+		"occipital_bone_external_occipital_crest": [
+			"External occipital crest"
+		],
+		"occipital_bone_superior_nuchal_line": [
+			"Superior nuchal line"
+		],
+		"occipital_bone_inferior_nuchal_line": [
+			"Inferior nuchal line"
+		],
+		"occipital_bone_groove_for_transverse_sinus": [
+			"Groove for the transverse sinus"
+		],
+		"occipital_bone_basilar_part": [
+			"Basilar part of the occipital bone"
+		],
+		"occipital_bone_squamous_part": [
+			"Squamous part of the occipital bone (אחורי הגולגולת)",
+			"Squamous part of the occipital bone"
+		],
+		"temporal_bone_stylomastoid_foramen": [
+			"Stylomastoid foramen"
+		],
+		"temporal_bone_carotid_canal": [
+			"Carotid canal"
+		],
+		"temporal_bone_jugular_fossa": [
+			"Jugular fossa"
+		],
+		"temporal_bone_internal_acoustic_meatus": [
+			"Internal acoustic meatus"
+		],
+		"temporal_bone_external_acoustic_meatus": [
+			"External acoustic meatus (תעלת האוזן)",
+			"External acoustic meatus"
+		],
+		"temporal_bone_styloid_process": [
+			"Styloid process of the temporal bone"
+		],
+		"temporal_bone_mastoid_notch": [
+			"Mastoid notch"
+		],
+		"temporal_bone_mastoid_process": [
+			"Mastoid process (הבליטה שממששים מאחורי תנוך האוזן)",
+			"Mastoid process"
+		],
+		"temporal_bone_articular_tubercle": [
+			"Articular tubercle"
+		],
+		"temporal_bone_mandibular_fossa": [
+			"Mandibular fossa (שקע מפרק הלסת)",
+			"Mandibular fossa"
+		],
+		"temporal_bone_zygomatic_process": [
+			"Zygomatic process of the temporal bone (החצי האחורי של קשת עצם הלחי)",
+			"Zygomatic process of the temporal bone"
+		],
+		"temporal_bone_tympanic_part": [
+			"Tympanic part of the temporal bone"
+		],
+		"temporal_bone_petrous_part": [
+			"Petrous part of the temporal bone"
+		],
+		"temporal_bone_squamous_part": [
+			"Squamous part of the temporal bone"
+		],
+		"sphenoid_bone_posterior_clinoid_process": [
+			"Posterior clinoid process"
+		],
+		"sphenoid_bone_anterior_clinoid_process": [
+			"Anterior clinoid process"
+		],
+		"sphenoid_bone_tuberculum_sellae": [
+			"Tuberculum sellae"
+		],
+		"sphenoid_bone_optic_canal": [
+			"Optic canal"
+		],
+		"sphenoid_bone_foramen_rotundum": [
+			"Foramen rotundum"
+		],
+		"sphenoid_bone_foramen_spinosum": [
+			"Foramen spinosum"
+		],
+		"sphenoid_bone_foramen_ovale": [
+			"Foramen ovale"
+		],
+		"sphenoid_bone_superior_orbital_fissure": [
+			"Superior orbital fissure"
+		],
+		"sphenoid_bone_dorsum_sellae": [
+			"Dorsum sellae"
+		],
+		"sphenoid_bone_sella_turcica": [
+			"Sella turcica („האוכף הטורקי”)",
+			"Sella turcica"
+		],
+		"sphenoid_bone_pterygoid_hamulus": [
+			"Pterygoid hamulus"
+		],
+		"sphenoid_bone_medial_pterygoid_plate": [
+			"Medial pterygoid plate"
+		],
+		"sphenoid_bone_lateral_pterygoid_plate": [
+			"Lateral pterygoid plate"
+		],
+		"sphenoid_bone_lesser_wing": [
+			"Lesser wing of the sphenoid"
+		],
+		"sphenoid_bone_greater_wing": [
+			"Greater wing of the sphenoid"
+		],
+		"sphenoid_bone_body": [
+			"Body of the sphenoid"
+		],
+		"ethmoid_bone_crista_galli": [
+			"Crista galli (בלטינית „כרבולת התרנגול”)",
+			"Crista galli"
+		],
+		"ethmoid_bone_cribriform_plate": [
+			"Cribriform plate (בלטינית „דמוי נפה”)",
+			"Cribriform plate"
+		],
+		"ethmoid_bone_perpendicular_plate": [
+			"Perpendicular plate of the ethmoid"
+		],
+		"ethmoid_bone_orbital_plate": [
+			"Orbital plate of the ethmoid (נקרא גם lamina papyracea, הלוח הדק כנייר)",
+			"Orbital plate of the ethmoid"
+		],
+		"ethmoid_bone_superior_nasal_concha": [
+			"Superior nasal concha"
+		],
+		"ethmoid_bone_middle_nasal_concha": [
+			"Middle nasal concha"
+		],
+		"maxilla_infraorbital_foramen": [
+			"Infraorbital foramen"
+		],
+		"maxilla_anterior_nasal_spine": [
+			"Anterior nasal spine"
+		],
+		"maxilla_incisive_fossa": [
+			"Incisive fossa"
+		],
+		"maxilla_palatine_process": [
+			"Palatine process of the maxilla (קדמת החך)",
+			"Palatine process of the maxilla"
+		],
+		"maxilla_alveolar_process": [
+			"Alveolar process of the maxilla"
+		],
+		"maxilla_frontal_process": [
+			"Frontal process of the maxilla"
+		],
+		"maxilla_zygomatic_process": [
+			"Zygomatic process of the maxilla"
+		],
+		"maxilla_orbital_surface": [
+			"Orbital surface of the maxilla"
+		],
+		"maxilla_body": [
+			"Body of the maxilla"
+		],
+		"zygomatic_bone_frontal_process": [
+			"Frontal process of the zygomatic bone"
+		],
+		"zygomatic_bone_temporal_process": [
+			"Temporal process of the zygomatic bone"
+		],
+		"zygomatic_bone_body": [
+			"Body of the zygomatic bone (עצם הלחי)",
+			"Body of the zygomatic bone"
+		],
+		"palatine_bone_perpendicular_plate": [
+			"Perpendicular plate of the palatine bone"
+		],
+		"palatine_bone_horizontal_plate": [
+			"Horizontal plate of the palatine bone (אחורי החך)",
+			"Horizontal plate of the palatine bone"
+		],
+		"mandible_lingula": [
+			"Lingula of the mandible"
+		],
+		"mandible_mandibular_foramen": [
+			"Mandibular foramen"
+		],
+		"mandible_mental_foramen": [
+			"Mental foramen"
+		],
+		"mandible_mandibular_notch": [
+			"Mandibular notch"
+		],
+		"mandible_mylohyoid_line": [
+			"Mylohyoid line"
+		],
+		"mandible_oblique_line": [
+			"Oblique line of the mandible"
+		],
+		"mandible_alveolar_process": [
+			"Alveolar process of the mandible"
+		],
+		"mandible_mental_protuberance": [
+			"Mental protuberance (קצה הסנטר)",
+			"Mental protuberance"
+		],
+		"mandible_condylar_process": [
+			"Condylar process of the mandible (הגבשושית שיוצרת את מפרק הלסת)",
+			"Condylar process of the mandible"
+		],
+		"mandible_coronoid_process": [
+			"Coronoid process of the mandible"
+		],
+		"mandible_angle": [
+			"Angle of the mandible (זווית הלסת מתחת לאוזן)",
+			"Angle of the mandible"
+		],
+		"mandible_ramus": [
+			"Ramus of the mandible"
+		],
+		"mandible_body": [
+			"Body of the mandible"
+		],
+		"hyoid_bone_lesser_horn": [
+			"Lesser horn of the hyoid"
+		],
+		"hyoid_bone_greater_horn": [
+			"Greater horn of the hyoid"
+		],
+		"hyoid_bone_body": [
+			"Body of the hyoid"
+		],
+		"hip_bone_ilium": [
+			"Ilium (החלק העליון, דמוי המניפה, של עצם האגן)",
+			"Ilium"
+		],
+		"hip_bone_pubis": [
+			"Pubis (החלק הקדמי של עצם האגן)",
+			"Pubis"
+		],
+		"hip_bone_ischium": [
+			"Ischium (החלק האחורי התחתון: העצם שעליה יושבים)",
+			"Ischium"
+		],
+		"hip_bone_acetabulum": [
+			"Acetabulum (שקע מפרק הירך)",
+			"Acetabulum"
+		],
+		"vertebra_pedicle": [
+			"Pedicle"
+		],
+		"vertebra_vertebral_foramen": [
+			"Vertebral foramen"
+		],
+		"vertebra_spinous_process": [
+			"Spinous process"
+		],
+		"vertebra_superior_articular_process": [
+			"Superior articular process"
+		],
+		"vertebra_inferior_articular_process": [
+			"Inferior articular process"
+		],
+		"vertebra_transverse_process": [
+			"Transverse process"
+		],
+		"vertebra_lamina": [
+			"Lamina"
+		],
+		"vertebra_body": [
+			"Vertebral body"
+		]
+	},
+	"regions": {
+		"skull": "גולגולת",
+		"spine": "עמוד השדרה ובית החזה",
+		"arm": "כתף ויד",
+		"leg": "אגן ורגל"
+	},
+	"subs": {
+		"frontal": "Frontal bone",
+		"parietal": "Parietal bone & sutures",
+		"occipital": "Occipital bone",
+		"temporal": "Temporal bone",
+		"sphenoid": "Sphenoid bone",
+		"ethmoid": "Ethmoid bone",
+		"face": "Maxilla, zygomatic & palatine",
+		"mandible": "Mandible & hyoid",
+		"atlas": "Atlas (C1)",
+		"axis": "Axis (C2)",
+		"vertebrae": "חוליות טיפוסיות",
+		"sacrum": "Sacrum",
+		"sternum": "Sternum",
+		"ribs": "צלעות",
+		"clavicle": "Clavicle",
+		"scapula": "Scapula",
+		"humerus": "Humerus",
+		"radius": "Radius",
+		"ulna": "Ulna",
+		"hand": "כף היד",
+		"hip": "Hip bone",
+		"femur": "Femur",
+		"patella": "Patella",
+		"tibia": "Tibia",
+		"fibula": "Fibula",
+		"talus": "Talus",
+		"calcaneus": "Calcaneus",
+		"foot": "כף הרגל"
+	},
+	"tips": {
+		"all": "בחרו עצם מימין כדי ללמוד אותה לבדה. כל אזור עם שם נמצא היכן שספרי האנטומיה המקובלים ממקמים אותו.",
+		"skull": "Process,‏ foramen,‏ fossa,‏ meatus: בליטה, חור, שקע, תעלה. רוב סימני הדרך בגולגולת נקראים על שם צורתם ועל שם מה שעובר בהם.",
+		"spine": "לכל חוליה אותם חלקים: body מלפנים, arch מאחור, ו־processes לשרירים ולמפרקים. האזורים נבדלים בפרטים.",
+		"arm": "Head,‏ neck,‏ tubercle,‏ epicondyle,‏ condyle: העצמות הארוכות חוזרות על אותו אוצר מילים. למדו אותו פעם אחת על ה־humerus.",
+		"leg": "Trochanters יש רק ב־femur; ה־malleoli הן הבליטות של הקרסול. ה־hip bone הוא שלוש עצמות שהתאחו: ilium,‏ ischium,‏ pubis.",
+		"frontal": "עצם המצח היא גם תקרת ארובות העיניים ורצפת החלק הקדמי של חלל הגולגולת.",
+		"parietal": "ארבעה תפרים ממסגרים את ה־parietal bones: coronal מלפנים, sagittal ביניהם, lambdoid מאחור, squamous מתחת.",
+		"occipital": "ב־foramen magnum גזע המוח הופך לחוט השדרה; ה־condyles שלצדו יושבים על ה־atlas.",
+		"temporal": "ארבעה חלקים: squamous (שטוח), tympanic (תעלת האוזן), mastoid (מאחורי האוזן), petrous (הסלע שבו שוכנת האוזן הפנימית).",
+		"sphenoid": "פרפר: body עם ה־sella turcica, שתי greater wings, שתי lesser wings, וה־pterygoid processes שתלויים מתחת.",
+		"ethmoid": "עצם קלה וספוגית בין ארובות העיניים: התקרה והדפנות העליונות של חלל האף.",
+		"face": "ה־maxilla נושאת את השיניים העליונות ואת רוב החך הקשה; ה־palatine bones משלימות אותו מאחור.",
+		"mandible": "Body,‏ angle,‏ ramus; כל ramus מסתיים בשני processes: ה־coronoid מלפנים וה־condylar מאחור.",
+		"atlas": "ל־C1 אין body ואין spinous process: טבעת של שתי קשתות ושתי lateral masses שנושאות את הגולגולת.",
+		"axis": "ל־C2 יש dens, היתד שעליה ה־atlas מסתובב כשמנידים את הראש.",
+		"vertebrae": "צוואריות: חורים ב־transverse processes, קוץ מפוצל. חזיות: משטחים לצלעות, קוץ ארוך ומשופע. מותניות: body מסיבי, קוץ בצורת גרזן.",
+		"sacrum": "חמש חוליות שהתאחו: ה־median crest הוא הקוצים שלהן, וה־foramina הם הפתחים שביניהן, שדרכם יוצאים עצבי העצה.",
+		"sternum": "Manubrium,‏ body,‏ xiphoid process. ה־sternal angle שבין השניים הראשונים מסמן את הצלע השנייה.",
+		"ribs": "צלע טיפוסית: head (שני משטחים), neck,‏ tubercle,‏ angle, ו־shaft עם ה־costal groove מתחתיו.",
+		"clavicle": "הקצה הפונה לעצם החזה מעוגל, והקצה הפונה ל־acromion שטוח; ה־conoid tubercle נמצא מתחת, לכיוון האחור.",
+		"scapula": "שלושה fossae לשרוול המסובב: supraspinous,‏ infraspinous,‏ subscapular. ה־spine מסתיים ב־acromion.",
+		"humerus": "ה־greater tubercle בצד החיצוני, ה־lesser tubercle מלפנים; ה־capitulum לעצם החישור, ה־trochlea לעצם הגומד.",
+		"radius": "ה־radius נמצא בצד האגודל: head קטן במרפק, קצה רחב בשורש כף היד.",
+		"ulna": "ה־ulna נמצאת בצד הזרת: גדולה במרפק (olecranon), קטנה בשורש כף היד (ה־head שלה בקצה שליד שורש כף היד).",
+		"hand": "Carpals,‏ metacarpals,‏ phalanges. לכל עצם ארוכה בכף היד יש base,‏ body ו־head.",
+		"hip": "Ilium למעלה, ischium למטה ומאחור, pubis מלפנים. הם נפגשים ב־acetabulum.",
+		"femur": "ה־greater trochanter בצד החיצוני, ה־lesser trochanter מאחור ומבפנים; ה־linea aspera יורד לאורך הגב.",
+		"patella": "משולש שחודו למטה: base למעלה, apex למטה; הגב מחליק על ה־femur.",
+		"tibia": "עצם השוק: שני condyles שטוחים למעלה, ה־tuberosity מלפנים, ה־medial malleolus בקרסול.",
+		"fibula": "העצם הדקה בצד החיצוני של השוק: head ליד הברך, lateral malleolus בקרסול. היא נושאת מעט ממשקל הגוף.",
+		"talus": "ה־talus נושא את הרגל: ה־trochlea שלו מתחת ל־tibia, ה־head שלו קדימה אל ה־navicular, והוא נשען על ה־calcaneus.",
+		"calcaneus": "עצם העקב: ה־tuberosity מאחור, ה־sustentaculum tali (המדף שנושא את ה־talus) בצד הפנימי.",
+		"foot": "Tarsals,‏ metatarsals,‏ phalanges. לכל עצם ארוכה בכף הרגל יש base,‏ body ו־head."
+	},
+	"context": {
+		"parietal_bone_rest_l": "left parietal bone",
+		"parietal_bone_rest_r": "right parietal bone",
+		"frontal_bone_rest": "frontal bone",
+		"occipital_bone_rest": "occipital bone",
+		"ethmoid_bone_rest": "ethmoid bone",
+		"b_inferior_nasal_concha_bone_r": "right inferior nasal concha bone",
+		"b_lacrimal_bone_r": "right lacrimal bone",
+		"b_nasal_bone_r": "right nasal bone",
+		"mandible_rest": "mandible",
+		"b_malleus_r": "right malleus",
+		"b_incus_r": "right incus",
+		"b_stapes_r": "right stapes",
+		"t_upper_medial_incisor_r": "right upper medial incisor",
+		"t_upper_lateral_incisor_r": "right upper lateral incisor",
+		"t_upper_canine_r": "right upper canine",
+		"t_lower_medial_incisor_r": "right lower medial incisor",
+		"t_lower_lateral_incisor_r": "right lower lateral incisor",
+		"t_lower_canine_r": "right lower canine",
+		"t_upper_first_premolar_r": "right upper first premolar",
+		"t_upper_second_premolar_r": "right upper second premolar",
+		"t_upper_first_molar_tooth_r": "right upper first molar tooth",
+		"t_upper_second_molar_tooth_r": "right upper second molar tooth",
+		"t_lower_first_premolar_r": "right lower first premolar",
+		"t_lower_second_premolar_r": "right lower second premolar",
+		"t_lower_first_molar_tooth_r": "right lower first molar tooth",
+		"t_lower_second_molar_tooth_r": "right lower second molar tooth",
+		"b_vertebra_c6": "C6 vertebra",
+		"b_vertebra_c3": "C3 vertebra",
+		"b_vertebra_c5": "C5 vertebra",
+		"b_vertebra_c7": "C7 vertebra",
+		"vertebra_c4_rest": "C4 vertebra",
+		"b_vertebra_t2": "T2 vertebra",
+		"b_vertebra_t3": "T3 vertebra",
+		"b_vertebra_t4": "T4 vertebra",
+		"b_vertebra_t5": "T5 vertebra",
+		"b_vertebra_t6": "T6 vertebra",
+		"b_vertebra_t7": "T7 vertebra",
+		"b_vertebra_t9": "T9 vertebra",
+		"b_vertebra_t10": "T10 vertebra",
+		"b_vertebra_t11": "T11 vertebra",
+		"b_vertebra_t12": "T12 vertebra",
+		"vertebra_t8_rest": "T8 vertebra",
+		"b_vertebra_t1": "T1 vertebra",
+		"b_vertebra_l1": "L1 vertebra",
+		"b_vertebra_l2": "L2 vertebra",
+		"b_vertebra_l4": "L4 vertebra",
+		"b_vertebra_l5": "L5 vertebra",
+		"vertebra_l3_rest": "L3 vertebra",
+		"b_coccyx": "coccyx",
+		"b_fifth_rib_r": "right fifth rib",
+		"b_fourth_rib_r": "right fourth rib",
+		"b_second_rib_r": "right second rib",
+		"b_seventh_rib_r": "right seventh rib",
+		"b_third_rib_r": "right third rib",
+		"b_eleventh_rib_r": "right eleventh rib",
+		"b_twelfth_rib_r": "right twelfth rib",
+		"b_eighth_rib_r": "right eighth rib",
+		"b_ninth_rib_r": "right ninth rib",
+		"b_tenth_rib_r": "right tenth rib",
+		"c_costal_cartilage_of_first_rib_r": "costal cartilage of the right first rib",
+		"c_costal_cartilage_of_second_rib_r": "costal cartilage of the right second rib",
+		"c_costal_cartilage_of_third_rib_r": "costal cartilage of the right third rib",
+		"c_costal_cartilage_of_fourth_rib_r": "costal cartilage of the right fourth rib",
+		"c_costal_cartilage_of_fifth_rib_r": "costal cartilage of the right fifth rib",
+		"c_costal_cartilage_of_sixth_rib_r": "costal cartilage of the right sixth rib",
+		"c_costal_cartilage_of_seventh_rib_r": "costal cartilage of the right seventh rib",
+		"c_costal_cartilage_of_eighth_rib_r": "costal cartilage of the right eighth rib",
+		"c_costal_cartilage_of_tenth_rib_r": "costal cartilage of the right tenth rib",
+		"c_costal_cartilage_of_ninth_rib_r": "costal cartilage of the right ninth rib",
+		"b_intermediate_cuneiform_bone_r": "right intermediate cuneiform",
+		"b_lateral_cuneiform_bone_r": "right lateral cuneiform",
+		"b_medial_cuneiform_bone_r": "right medial cuneiform",
+		"b_second_metatarsal_bone_r": "right second metatarsal",
+		"b_third_metatarsal_bone_r": "right third metatarsal",
+		"b_fourth_metatarsal_bone_r": "right fourth metatarsal",
+		"b_distal_phalanx_of_fifth_finger_of_foot_r": "right distal phalanx of little toe",
+		"b_distal_phalanx_of_first_finger_of_foot_r": "right distal phalanx of big toe",
+		"b_distal_phalanx_of_fourth_finger_of_foot_r": "right distal phalanx of 4th toe",
+		"b_distal_phalanx_of_second_finger_of_foot_r": "right distal phalanx of 2nd toe",
+		"b_distal_phalanx_of_third_finger_of_foot_r": "right distal phalanx of 3rd toe",
+		"b_middle_phalanx_of_second_finger_of_foot_r": "right middle phalanx of 2nd toe",
+		"b_middle_phalanx_of_third_finger_of_foot_r": "right middle phalanx of 3rd toe",
+		"b_middle_phalanx_of_fourth_finger_of_foot_r": "right middle phalanx of 4th toe",
+		"b_middle_phalanx_of_fifth_finger_of_foot_r": "right middle phalanx of little toe",
+		"b_proximal_phalanx_of_first_finger_of_foot_r": "right proximal phalanx of big toe",
+		"b_proximal_phalanx_of_second_finger_of_foot_r": "right proximal phalanx of 2nd toe",
+		"b_proximal_phalanx_of_third_finger_of_foot_r": "right proximal phalanx of 3rd toe",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_r": "right proximal phalanx of 4th toe",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_r": "right proximal phalanx of little toe",
+		"b_sesamoid_bones_of_foot_r": "right sesamoid bones of foot",
+		"b_distal_phalanx_of_first_finger_of_hand_r": "right distal phalanx of thumb",
+		"b_distal_phalanx_of_second_finger_of_hand_r": "right distal phalanx of index finger",
+		"b_distal_phalanx_of_third_finger_of_hand_r": "right distal phalanx of middle finger",
+		"b_distal_phalanx_of_fourth_finger_of_hand_r": "right distal phalanx of ring finger",
+		"b_distal_phalanx_of_fifth_finger_of_hand_r": "right distal phalanx of little finger",
+		"b_middle_phalanx_of_second_finger_of_hand_r": "right middle phalanx of index finger",
+		"b_middle_phalanx_of_third_finger_of_hand_r": "right middle phalanx of middle finger",
+		"b_middle_phalanx_of_fourth_finger_of_hand_r": "right middle phalanx of ring finger",
+		"b_middle_phalanx_of_fifth_finger_of_hand_r": "right middle phalanx of little finger",
+		"b_proximal_phalanx_of_first_finger_of_hand_r": "right proximal phalanx of thumb",
+		"b_proximal_phalanx_of_second_finger_of_hand_r": "right proximal phalanx of index finger",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_r": "right proximal phalanx of ring finger",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_r": "right proximal phalanx of little finger",
+		"b_first_metacarpal_bone_r": "right first metacarpal",
+		"b_second_metacarpal_bone_r": "right second metacarpal",
+		"b_fourth_metacarpal_bone_r": "right fourth metacarpal",
+		"b_fifth_metacarpal_bone_r": "right fifth metacarpal",
+		"b_capitate_bone_r": "right capitate",
+		"b_lunate_bone_r": "right lunate",
+		"b_pisiform_bone_r": "right pisiform",
+		"b_trapezoid_bone_r": "right trapezoid",
+		"b_triquetrum_bone_r": "right triquetrum",
+		"axis_c2_rest": "Axis (C2)",
+		"sacrum_rest": "sacrum",
+		"temporal_bone_rest_l": "left temporal bone",
+		"temporal_bone_rest_r": "right temporal bone",
+		"b_inferior_nasal_concha_bone_l": "left inferior nasal concha bone",
+		"b_lacrimal_bone_l": "left lacrimal bone",
+		"b_nasal_bone_l": "left nasal bone",
+		"b_vomer": "vomer",
+		"maxilla_rest_l": "left maxilla",
+		"maxilla_rest_r": "right maxilla",
+		"palatine_bone_rest_l": "left palatine bone",
+		"palatine_bone_rest_r": "right palatine bone",
+		"b_malleus_l": "left malleus",
+		"b_incus_l": "left incus",
+		"b_stapes_l": "left stapes",
+		"t_upper_medial_incisor_l": "left upper medial incisor",
+		"t_upper_lateral_incisor_l": "left upper lateral incisor",
+		"t_upper_canine_l": "left upper canine",
+		"t_lower_medial_incisor_l": "left lower medial incisor",
+		"t_lower_lateral_incisor_l": "left lower lateral incisor",
+		"t_lower_canine_l": "left lower canine",
+		"t_upper_first_premolar_l": "left upper first premolar",
+		"t_upper_second_premolar_l": "left upper second premolar",
+		"t_upper_first_molar_tooth_l": "left upper first molar tooth",
+		"t_upper_second_molar_tooth_l": "left upper second molar tooth",
+		"t_lower_first_premolar_l": "left lower first premolar",
+		"t_lower_second_premolar_l": "left lower second premolar",
+		"t_lower_first_molar_tooth_l": "left lower first molar tooth",
+		"t_lower_second_molar_tooth_l": "left lower second molar tooth",
+		"b_fifth_rib_l": "left fifth rib",
+		"first_rib_rest_l": "left first rib",
+		"first_rib_rest_r": "right first rib",
+		"b_fourth_rib_l": "left fourth rib",
+		"b_second_rib_l": "left second rib",
+		"b_seventh_rib_l": "left seventh rib",
+		"b_third_rib_l": "left third rib",
+		"b_eleventh_rib_l": "left eleventh rib",
+		"b_twelfth_rib_l": "left twelfth rib",
+		"b_ninth_rib_l": "left ninth rib",
+		"b_tenth_rib_l": "left tenth rib",
+		"c_costal_cartilage_of_first_rib_l": "costal cartilage of the left first rib",
+		"c_costal_cartilage_of_second_rib_l": "costal cartilage of the left second rib",
+		"c_costal_cartilage_of_third_rib_l": "costal cartilage of the left third rib",
+		"c_costal_cartilage_of_fourth_rib_l": "costal cartilage of the left fourth rib",
+		"c_costal_cartilage_of_fifth_rib_l": "costal cartilage of the left fifth rib",
+		"c_costal_cartilage_of_sixth_rib_l": "costal cartilage of the left sixth rib",
+		"c_costal_cartilage_of_seventh_rib_l": "costal cartilage of the left seventh rib",
+		"c_costal_cartilage_of_eighth_rib_l": "costal cartilage of the left eighth rib",
+		"c_costal_cartilage_of_tenth_rib_l": "costal cartilage of the left tenth rib",
+		"c_costal_cartilage_of_ninth_rib_l": "costal cartilage of the left ninth rib",
+		"humerus_rest_l": "left humerus",
+		"humerus_rest_r": "right humerus",
+		"talus_rest_l": "left talus",
+		"talus_rest_r": "right talus",
+		"calcaneus_rest_l": "left calcaneus",
+		"calcaneus_rest_r": "right calcaneus",
+		"navicular_bone_rest_l": "left navicular",
+		"navicular_bone_rest_r": "right navicular",
+		"cuboid_bone_rest_l": "left cuboid",
+		"cuboid_bone_rest_r": "right cuboid",
+		"b_intermediate_cuneiform_bone_l": "left intermediate cuneiform",
+		"b_lateral_cuneiform_bone_l": "left lateral cuneiform",
+		"b_medial_cuneiform_bone_l": "left medial cuneiform",
+		"fifth_metatarsal_bone_rest_l": "left fifth metatarsal",
+		"fifth_metatarsal_bone_rest_r": "right fifth metatarsal",
+		"b_second_metatarsal_bone_l": "left second metatarsal",
+		"b_third_metatarsal_bone_l": "left third metatarsal",
+		"b_fourth_metatarsal_bone_l": "left fourth metatarsal",
+		"b_distal_phalanx_of_fifth_finger_of_foot_l": "left distal phalanx of little toe",
+		"b_distal_phalanx_of_first_finger_of_foot_l": "left distal phalanx of big toe",
+		"b_distal_phalanx_of_fourth_finger_of_foot_l": "left distal phalanx of 4th toe",
+		"b_distal_phalanx_of_second_finger_of_foot_l": "left distal phalanx of 2nd toe",
+		"b_distal_phalanx_of_third_finger_of_foot_l": "left distal phalanx of 3rd toe",
+		"b_middle_phalanx_of_second_finger_of_foot_l": "left middle phalanx of 2nd toe",
+		"b_middle_phalanx_of_third_finger_of_foot_l": "left middle phalanx of 3rd toe",
+		"b_middle_phalanx_of_fourth_finger_of_foot_l": "left middle phalanx of 4th toe",
+		"b_middle_phalanx_of_fifth_finger_of_foot_l": "left middle phalanx of little toe",
+		"b_proximal_phalanx_of_first_finger_of_foot_l": "left proximal phalanx of big toe",
+		"b_proximal_phalanx_of_second_finger_of_foot_l": "left proximal phalanx of 2nd toe",
+		"b_proximal_phalanx_of_third_finger_of_foot_l": "left proximal phalanx of 3rd toe",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_l": "left proximal phalanx of 4th toe",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_l": "left proximal phalanx of little toe",
+		"b_sesamoid_bones_of_foot_l": "left sesamoid bones of foot",
+		"b_distal_phalanx_of_first_finger_of_hand_l": "left distal phalanx of thumb",
+		"b_distal_phalanx_of_second_finger_of_hand_l": "left distal phalanx of index finger",
+		"b_distal_phalanx_of_third_finger_of_hand_l": "left distal phalanx of middle finger",
+		"b_distal_phalanx_of_fourth_finger_of_hand_l": "left distal phalanx of ring finger",
+		"b_distal_phalanx_of_fifth_finger_of_hand_l": "left distal phalanx of little finger",
+		"b_middle_phalanx_of_second_finger_of_hand_l": "left middle phalanx of index finger",
+		"b_middle_phalanx_of_third_finger_of_hand_l": "left middle phalanx of middle finger",
+		"b_middle_phalanx_of_fourth_finger_of_hand_l": "left middle phalanx of ring finger",
+		"b_middle_phalanx_of_fifth_finger_of_hand_l": "left middle phalanx of little finger",
+		"b_proximal_phalanx_of_first_finger_of_hand_l": "left proximal phalanx of thumb",
+		"b_proximal_phalanx_of_second_finger_of_hand_l": "left proximal phalanx of index finger",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_l": "left proximal phalanx of ring finger",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_l": "left proximal phalanx of little finger",
+		"b_first_metacarpal_bone_l": "left first metacarpal",
+		"b_second_metacarpal_bone_l": "left second metacarpal",
+		"b_fourth_metacarpal_bone_l": "left fourth metacarpal",
+		"b_fifth_metacarpal_bone_l": "left fifth metacarpal",
+		"b_capitate_bone_l": "left capitate",
+		"hamate_bone_rest_l": "left hamate",
+		"hamate_bone_rest_r": "right hamate",
+		"b_lunate_bone_l": "left lunate",
+		"b_pisiform_bone_l": "left pisiform",
+		"scaphoid_bone_rest_l": "left scaphoid",
+		"scaphoid_bone_rest_r": "right scaphoid",
+		"trapezium_bone_rest_l": "left trapezium",
+		"trapezium_bone_rest_r": "right trapezium",
+		"b_trapezoid_bone_l": "left trapezoid",
+		"b_triquetrum_bone_l": "left triquetrum",
+		"hip_bone_rest_l": "left hip bone",
+		"hip_bone_rest_r": "right hip bone",
+		"tibia_rest_l": "left tibia",
+		"tibia_rest_r": "right tibia",
+		"b_eighth_rib_l": "left eighth rib"
+	}
+}

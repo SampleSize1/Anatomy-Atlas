@@ -1,0 +1,1839 @@
+{
+	"ui": {
+		"canvas_aria": "3D دل اور خون کی رگیں۔ گھمانے کے لیے کھینچیں، زوم کے لیے اسکرول یا پنچ کریں، منتخب کرنے کے لیے کسی رگ پر کلک کریں۔",
+		"loading_name": "دل اور رگیں",
+		"sub": "دل اور اس کی رگیں سیکھیں",
+		"review_hint": "نام دیکھنے کے لیے کسی بھی رگ پر کلک کریں۔",
+		"voice_title": "صوتی احکام (V)، صرف انگریزی میں۔ کسی حصے کا نام لیں، جیسے “heart”، “left arm”، “head” یا “whole body”۔",
+		"layer_2": "شریانیں",
+		"layer_3": "والو",
+		"layer_1_title": "شریانیں، وریدیں اور دل",
+		"layer_2_title": "وریدیں چھپائیں: شریانیں اور دل کی دیوار",
+		"layer_3_title": "رگیں اور دل کی دیوار چھپائیں: اندر کے والو اور papillary muscles",
+		"xray_title": "ہر چیز کے آر پار دیکھیں اور نیچے والی رگ پر کلک کریں (X)",
+		"peel_title": "کسی رگ کو چھپا کر اس کے نیچے دیکھنے کے لیے اس پر کلک کریں۔ Shift-کلک بھی یہی کرتا ہے۔",
+		"bones_title": "وہ ڈھانچا اور دماغ دکھائیں یا چھپائیں جن میں سے رگیں گزرتی ہیں (B)",
+		"view_hint_narrow": "زوم صرف کیمرا ہلاتا ہے؛ کوئز جاری رہتا ہے۔ ایکسرے سے سامنے کی کسی بھی چیز کے آر پار رگ کو چھو سکتے ہیں۔ پرت ہٹانے کا موڈ چھوئی ہوئی رگ کو چھپا دیتا ہے۔",
+		"bones": "رگیں",
+		"set_names": "اہم 81",
+		"set_all": "تمام 250",
+		"set_hint_names": "وہ 81 حصے جو اناٹومی کے کورسوں میں نام سے پڑھائے جاتے ہیں: خانے اور والو، بڑی رگیں، اور سر، دھڑ اور ہاتھ پاؤں کی اہم شریانیں اور وریدیں۔ رگ کی کوئی بھی شاخ اسی رگ میں شمار ہوتی ہے۔",
+		"set_hint_all": "ماڈل کی ہر رگ، شاخ اور والو کا پٹ، کل 250، ایک ایک کر کے پوچھے جاتے ہیں۔",
+		"find_bone": "رگ تلاش کریں",
+		"search_ph": "مثلاً aorta، jugular، femoral",
+		"what_all": "تمام 250 پر جانے",
+		"what_names": "اہم 81 پر جانے",
+		"ctx_cns": "یہ {name} ہے۔ Brain Atlas میں اس کے حصے ہیں۔",
+		"ctx_organ": "یہ {name} ہے۔ یہ رگوں میں سے نہیں۔",
+		"ctx_other": "یہ رگوں میں سے نہیں۔",
+		"thats_the_reveal": "یہ {name} ہے۔ چمکتے حصے پر کلک کریں۔",
+		"zoom_heart": "دل",
+		"zoom_brain": "دماغ",
+		"zoom_thigh": "ران",
+		"zoom_face": "چہرہ",
+		"one_hand": [
+			"بایاں کلائی والا بازو اور ہاتھ",
+			"دایاں کلائی والا بازو اور ہاتھ"
+		],
+		"voice_listening": "سن رہا ہوں… کہیں “heart”، “left arm”، “head”، “whole body”",
+		"study_meta": "{n} میں سے {i} · آگے بڑھنے کو ← →، کسی بھی رگ پر کلک کریں، ہٹانے کو Esc",
+		"peek_meta": "اہم سیٹ میں نہیں: اس پر سوال کے لیے رگیں تمام 250 پر کریں · فہرست پر واپسی کو ← →",
+		"no_bones": "اس انتخاب میں کوئی رگ نہیں",
+		"reveal_eyebrow": "یہ رہا۔ چمکتے حصے پر کلک کریں",
+		"rail_title": "ایک وقت میں ایک حصہ پڑھیں",
+		"hint_study": "تیروں سے ہر رگ پر جائیں یا نام، کہاں سے آتی ہے اور کیا فراہم یا نکاسی کرتی ہے، دیکھنے کے لیے کسی پر کلک کریں۔ Esc انتخاب ہٹاتا ہے۔ کوئی اسکور نہیں۔",
+		"hint_practice": "ہر رگ تلاش کریں۔ غلطیاں چند سوالوں بعد واپس آتی ہیں جب تک درست نہ ہوں۔ چھوٹی رگیں پتلی ہیں: تھوڑا سا ساتھ کلک کریں تب بھی لگ جائے گا۔ والو دل کے اندر ہیں: ایکسرے یا والو والی پرت استعمال کریں۔",
+		"hint_test": "ہر رگ ایک بار، وقت کے ساتھ، بغیر مدد۔ آپ کا بہترین اسکور اس براؤزر میں محفوظ ہوتا ہے۔",
+		"hints_hint_on": "نام بتاتے ہیں کہ رگ کیا کرتی ہے، جیسے “Radial artery (کلائی کی نبض)” اور “Median cubital vein (کہنی پر خون کے ٹیسٹ والی ورید)”۔",
+		"hints_hint_off": "صرف تشریحی نام، جیسے “Radial artery” اور “Median cubital vein”۔",
+		"keys_common": "<kbd>1</kbd>–<kbd>0</kbd> زوم (بائیں کے لیے دوبارہ، پھر دائیں) · <kbd>Esc</kbd> انتخاب ہٹائیں، پھر زوم آؤٹ · <kbd>V</kbd> صوتی احکام · <kbd>L</kbd> پرتیں · <kbd>H</kbd> اشارے · <kbd>X</kbd> ایکسرے · <kbd>B</kbd> ہڈیاں · <kbd>C</kbd> صاف منظر · <kbd>R</kbd> منظر ری سیٹ",
+		"peel_on": "پرت ہٹانے کا موڈ آن: رگ پر کلک کرنے سے وہ چھپ جاتی ہے۔",
+		"layer_toast": [
+			"سب: شریانیں، وریدیں اور دل",
+			"شریانیں اور دل: وریدیں چھپیں",
+			"والو: صرف دل کا اندر"
+		],
+		"drains": "نکاسی کرتی ہے:",
+		"receives": "وصول کرتا ہے:",
+		"sends": "پمپ کرتا ہے:",
+		"between": "درمیان:"
+	},
+	"units": {
+		"ra": [
+			"Right atrium (جسم سے نیلا (غیر صاف) خون لیتا ہے)",
+			"Right atrium"
+		],
+		"rv": [
+			"Right ventricle (پھیپھڑوں کی طرف پمپ کرتا ہے)",
+			"Right ventricle"
+		],
+		"la": [
+			"Left atrium (پھیپھڑوں سے سرخ (صاف) خون لیتا ہے)",
+			"Left atrium"
+		],
+		"lv": [
+			"Left ventricle (پورے جسم میں پمپ کرتا ہے؛ سب سے موٹی دیوار)",
+			"Left ventricle"
+		],
+		"pap_ant_rv": [
+			"Anterior papillary muscle of the right ventricle",
+			"Anterior papillary muscle of right ventricle"
+		],
+		"pap_inf_rv": [
+			"Inferior papillary muscle of the right ventricle",
+			"Inferior papillary muscle of right ventricle"
+		],
+		"pap_sept_rv": [
+			"Septal papillary muscle of the right ventricle",
+			"Septal papillary muscle of right ventricle"
+		],
+		"pap_inf_lv": [
+			"Inferior papillary muscle of the left ventricle",
+			"Inferior papillary muscle of left ventricle"
+		],
+		"leaflet_lc": [
+			"Left coronary leaflet of the aortic valve",
+			"Left coronary leaflet"
+		],
+		"leaflet_rc": [
+			"Right coronary leaflet of the aortic valve",
+			"Right coronary leaflet"
+		],
+		"leaflet_nc": [
+			"Non-coronary leaflet of the aortic valve (پیچھے والا)",
+			"Non-coronary leaflet"
+		],
+		"pv_ant": [
+			"Anterior leaflet of the pulmonary valve",
+			"Anterior semilunar leaflet of pulmonary valve"
+		],
+		"pv_left": [
+			"Left leaflet of the pulmonary valve",
+			"Left semilunar leaflet of pulmonary valve"
+		],
+		"pv_right": [
+			"Right leaflet of the pulmonary valve",
+			"Right semilunar leaflet of pulmonary valve"
+		],
+		"tri_septal": [
+			"Septal leaflet of the tricuspid valve",
+			"Septal leaflet of tricuspid valve"
+		],
+		"tri_inf": [
+			"Inferior (posterior) leaflet of the tricuspid valve",
+			"Inferior leaflet of tricuspid valve"
+		],
+		"mitral_post": [
+			"Posterior leaflet of the mitral valve",
+			"Posterior leaflet of mitral valve"
+		],
+		"lca_main": [
+			"Left coronary artery (بایاں مرکزی تنا)",
+			"Left coronary artery"
+		],
+		"lad": [
+			"Anterior interventricular artery (LAD، “widow-maker”)",
+			"Anterior interventricular artery (LAD)"
+		],
+		"cx": [
+			"Circumflex artery (دل کے بائیں حصے کے گرد لپٹتی ہے)",
+			"Circumflex artery"
+		],
+		"rca": [
+			"Right coronary artery (دائیں طرف اور نچلی طرف؛ دل کا pacemaker)",
+			"Right coronary artery"
+		],
+		"coronary_sinus": [
+			"Coronary sinus (دل کا اپنا وریدی خون دائیں atrium میں جمع کرتا ہے)",
+			"Coronary sinus"
+		],
+		"great_cardiac_v": [
+			"Great cardiac vein (LAD کے ساتھ چلتی ہے، پھر گھوم کر پیچھے)",
+			"Great cardiac vein"
+		],
+		"middle_cardiac_v": [
+			"Middle cardiac vein (ventricles کے درمیان پچھلی نالی)",
+			"Middle cardiac vein"
+		],
+		"inf_lv_v": [
+			"Inferior vein of the left ventricle (posterior vein)",
+			"Inferior vein of left ventricle"
+		],
+		"asc_aorta": [
+			"Ascending aorta (پہلا حصہ؛ coronary arteries نکالتی ہے)",
+			"Ascending aorta"
+		],
+		"aortic_arch": [
+			"Aortic arch (سر اور بازوؤں کی طرف تین شاخیں نکالتی ہے)",
+			"Aortic arch"
+		],
+		"pulmonary_trunk": [
+			"Pulmonary trunk (دائیں ventricle سے نیلا خون؛ بائیں اور دائیں تقسیم ہوتا ہے)",
+			"Pulmonary trunk"
+		],
+		"pulm_artery": [
+			"Pulmonary artery (ہر پھیپھڑے کے لیے ایک)",
+			"Pulmonary artery"
+		],
+		"lobar_pa": [
+			"Lobar arteries of the right lung (superior, middle, inferior)",
+			"Lobar arteries of right lung"
+		],
+		"segmental_pa": [
+			"Segmental pulmonary arteries (پھیپھڑے کے ہر segment کے لیے ایک)",
+			"Segmental pulmonary arteries"
+		],
+		"sup_pv": [
+			"Superior pulmonary vein"
+		],
+		"inf_pv": [
+			"Inferior pulmonary vein"
+		],
+		"segmental_pv": [
+			"Branches of the pulmonary veins (پھیپھڑے کے ہر segment کے لیے ایک)",
+			"Segmental pulmonary veins"
+		],
+		"svc": [
+			"Superior vena cava (سر اور بازوؤں سے خون واپس لاتی ہے)",
+			"Superior vena cava"
+		],
+		"ivc": [
+			"Inferior vena cava (diaphragm کے نیچے سے خون واپس لاتی ہے)",
+			"Inferior vena cava"
+		],
+		"common_carotid": [
+			"Common carotid artery (گردن کی نبض)",
+			"Common carotid artery"
+		],
+		"ext_carotid": [
+			"External carotid artery (چہرہ، سر کی جلد، جبڑا)",
+			"External carotid artery"
+		],
+		"int_carotid": [
+			"Internal carotid artery (دماغ اور آنکھ تک؛ گردن میں کوئی شاخ نہیں)",
+			"Internal carotid artery"
+		],
+		"vertebral_a": [
+			"Vertebral artery (گردن کے مہروں کے سوراخوں سے اوپر دماغ تک)",
+			"Vertebral artery"
+		],
+		"asc_pharyngeal": [
+			"Ascending pharyngeal artery (گلا؛ carotid کی سب سے پتلی شاخ)",
+			"Ascending pharyngeal artery"
+		],
+		"thyrocervical_trunk": [
+			"Thyrocervical trunk (subclavian سے نکلا چھوٹا تنا)",
+			"Thyrocervical trunk"
+		],
+		"inferior_thyroid": [
+			"Inferior thyroid artery (thyroid اور parathyroids)",
+			"Inferior thyroid artery"
+		],
+		"transverse_cervical": [
+			"Transverse cervical artery (گردن کے آر پار trapezius تک)",
+			"Transverse cervical artery"
+		],
+		"costocervical": [
+			"Costocervical trunk (گردن کے گہرے پٹھے اور اوپر کی دو پسلیوں کے درمیانی خلا)",
+			"Costocervical trunk"
+		],
+		"int_jugular": [
+			"Internal jugular vein (دماغ کی مرکزی نکاسی، carotid کے پاس)",
+			"Internal jugular vein"
+		],
+		"ext_jugular": [
+			"External jugular vein (جو گردن کے پہلو میں نظر آتی ہے)",
+			"External jugular vein"
+		],
+		"ant_jugular": [
+			"Anterior jugular vein (گردن کا اگلا حصہ)",
+			"Anterior jugular vein"
+		],
+		"vertebral_v": [
+			"Vertebral vein (vertebral artery کے ساتھ)",
+			"Vertebral vein"
+		],
+		"sup_thyroid_v": [
+			"Superior thyroid vein"
+		],
+		"lingual_v": [
+			"Lingual vein (زبان)",
+			"Lingual vein"
+		],
+		"facial_a_trunk": [
+			"Facial artery (masseter کے آگے جبڑے پر محسوس ہوتی ہے)",
+			"Facial artery"
+		],
+		"labial_a": [
+			"Labial arteries (ہونٹ)",
+			"Labial arteries"
+		],
+		"angular_a": [
+			"Angular artery (facial artery کا آخر، ناک اور آنکھ کے پاس)",
+			"Angular artery"
+		],
+		"submental_a": [
+			"Submental artery (ٹھوڑی کے نیچے)",
+			"Submental artery"
+		],
+		"stemporal_trunk": [
+			"Superficial temporal artery (کنپٹی کے اوپر؛ کان کے آگے محسوس ہوتی ہے)",
+			"Superficial temporal artery"
+		],
+		"frontal_branch": [
+			"Frontal branch of the superficial temporal artery (ماتھا)",
+			"Frontal branch of superficial temporal artery"
+		],
+		"transverse_facial": [
+			"Transverse facial artery (گال کے آر پار، گال کی ہڈی کے نیچے)",
+			"Transverse facial artery"
+		],
+		"occipital_a": [
+			"Occipital artery (سر کی جلد کا پچھلا حصہ)",
+			"Occipital artery"
+		],
+		"maxillary_trunk": [
+			"Maxillary artery (جبڑے کے جوڑ کے پیچھے، چہرے کی گہرائی میں)",
+			"Maxillary artery"
+		],
+		"inferior_alveolar": [
+			"Inferior alveolar artery (جبڑے کے اندر سے نیچے کے دانتوں اور ٹھوڑی تک)",
+			"Inferior alveolar artery"
+		],
+		"deep_temporal": [
+			"Deep temporal arteries (temporalis پٹھا)",
+			"Deep temporal arteries"
+		],
+		"buccal_a": [
+			"Buccal artery (گال)",
+			"Buccal artery"
+		],
+		"post_sup_alveolar": [
+			"Posterior superior alveolar artery (اوپر کے پچھلے دانت)",
+			"Posterior superior alveolar artery"
+		],
+		"infraorbital": [
+			"Infra-orbital artery (گال اور اوپر کے اگلے دانت)",
+			"Infra-orbital artery"
+		],
+		"palatine_a": [
+			"Palatine arteries (منہ کی چھت)",
+			"Palatine arteries"
+		],
+		"sphenopalatine": [
+			"Sphenopalatine artery (ناک؛ نکسیر والی شریان)",
+			"Sphenopalatine artery"
+		],
+		"pterygoid_canal_a": [
+			"Artery of the pterygoid canal",
+			"Artery of pterygoid canal"
+		],
+		"middle_meningeal": [
+			"Middle meningeal artery (dura؛ کنپٹی پر کھوپڑی ٹوٹنے سے پھٹتی ہے)",
+			"Middle meningeal artery"
+		],
+		"ophthalmic_trunk": [
+			"Ophthalmic artery (internal carotid کی پہلی شاخ، آنکھ کے گڑھے میں)",
+			"Ophthalmic artery"
+		],
+		"central_retinal": [
+			"Central retinal artery (retina کی واحد فراہمی)",
+			"Central retinal artery"
+		],
+		"ciliary_a": [
+			"Ciliary arteries (آنکھ کے گولے کی دیوار)",
+			"Ciliary arteries"
+		],
+		"lacrimal_a": [
+			"Lacrimal artery (آنسو کا غدود)",
+			"Lacrimal artery"
+		],
+		"ethmoidal_a": [
+			"Ethmoidal arteries (ناک کی چھت)",
+			"Ethmoidal arteries"
+		],
+		"supraorbital_a": [
+			"Supra-orbital artery (ماتھا، آنکھ کے گڑھے کے اوپر سے باہر)",
+			"Supra-orbital artery"
+		],
+		"supratrochlear_a": [
+			"Supratrochlear artery (ماتھا، درمیانی لکیر کے قریب)",
+			"Supratrochlear artery"
+		],
+		"facial_v_trunk": [
+			"Facial vein (facial artery کے ساتھ چلتی ہے، بغیر والو کے)",
+			"Facial vein"
+		],
+		"angular_v": [
+			"Angular vein (آنکھ کا اندرونی کونا؛ cavernous sinus سے جڑتی ہے)",
+			"Angular vein"
+		],
+		"labial_v": [
+			"Labial veins (ہونٹ)",
+			"Labial veins"
+		],
+		"submental_v": [
+			"Submental vein (ٹھوڑی کے نیچے)",
+			"Submental vein"
+		],
+		"retromandibular_v": [
+			"Retromandibular vein (جبڑے کے پیچھے، parotid غدود کے اندر)",
+			"Retromandibular vein"
+		],
+		"stemporal_v": [
+			"Superficial temporal veins (کنپٹی)",
+			"Superficial temporal veins"
+		],
+		"maxillary_v": [
+			"Maxillary veins (چہرے کا گہرا حصہ)",
+			"Maxillary veins"
+		],
+		"occipital_v": [
+			"Occipital vein (سر کی جلد کا پچھلا حصہ)",
+			"Occipital vein"
+		],
+		"post_auricular_v": [
+			"Posterior auricular vein (کان کے پیچھے)",
+			"Posterior auricular vein"
+		],
+		"ophthalmic_v": [
+			"Ophthalmic veins (آنکھ کے گڑھے سے cavernous sinus تک)",
+			"Ophthalmic veins"
+		],
+		"basilar": [
+			"Basilar artery (دونوں vertebrals مل کر، pons کے نیچے چلتی ہیں)",
+			"Basilar artery"
+		],
+		"pontine_branches": [
+			"Pontine branches of the basilar artery (pons میں جانے والی چھوٹی ٹہنیاں)",
+			"Pontine branches of basilar artery"
+		],
+		"aca_trunk": [
+			"Anterior cerebral artery (نصف کروں کے درمیان آگے اور اوپر)",
+			"Anterior cerebral artery"
+		],
+		"pericallosal": [
+			"Pericallosal artery (corpus callosum کے اوپر اوپر)",
+			"Pericallosal artery"
+		],
+		"callosomarginal": [
+			"Callosomarginal artery (frontal lobe کی اندرونی سطح)",
+			"Callosomarginal artery"
+		],
+		"orbitofrontal_a": [
+			"Orbitofrontal branches (frontal lobe کا نچلا حصہ)",
+			"Orbitofrontal branches of anterior cerebral artery"
+		],
+		"acom": [
+			"Anterior communicating artery (دونوں anterior cerebrals کے درمیان چھوٹا رابطہ؛ aneurysm کی سب سے عام جگہ)",
+			"Anterior communicating artery"
+		],
+		"mca_m1": [
+			"Middle cerebral artery, M1 segment (تنا، sylvian fissure تک)",
+			"Middle cerebral artery (M1)"
+		],
+		"mca_m2": [
+			"Middle cerebral artery, M2 segment (insular شاخیں، sylvian fissure کی گہرائی میں)",
+			"Middle cerebral artery (M2)"
+		],
+		"mca_m3": [
+			"Middle cerebral artery, M3 segment (fissure سے نکل کر سطح پر)",
+			"Middle cerebral artery (M3)"
+		],
+		"mca_cortical": [
+			"Cortical branches of the middle cerebral artery (frontal، parietal اور temporal)",
+			"Cortical branches of middle cerebral artery"
+		],
+		"striate": [
+			"Lenticulostriate arteries (چھوٹی گہری شاخیں؛ ہائی بلڈ پریشر میں انہی سے خون بہتا ہے)",
+			"Lateral striate branches"
+		],
+		"pca_trunk": [
+			"Posterior cerebral artery (midbrain کے گرد دماغ کے پچھلے حصے تک)",
+			"Posterior cerebral artery"
+		],
+		"pca_branches": [
+			"Occipital branches of the posterior cerebral artery (بینائی کا cortex)",
+			"Occipital branches of posterior cerebral artery"
+		],
+		"pcom": [
+			"Posterior communicating artery (carotid اور basilar نظاموں کو جوڑتی ہے)",
+			"Posterior communicating artery"
+		],
+		"sca": [
+			"Superior cerebellar artery (cerebellum کا اوپری حصہ)",
+			"Superior cerebellar artery"
+		],
+		"aica": [
+			"Anterior inferior cerebellar artery (AICA؛ cerebellum کا اگلا نچلا حصہ، اندرونی کان)",
+			"Anterior inferior cerebellar artery"
+		],
+		"pica": [
+			"Posterior inferior cerebellar artery (PICA؛ cerebellum کا پچھلا حصہ اور medulla کا پہلو)",
+			"Posterior inferior cerebellar artery"
+		],
+		"ant_spinal": [
+			"Anterior spinal artery (حرام مغز کے سامنے سے نیچے)",
+			"Anterior spinal artery"
+		],
+		"sss": [
+			"Superior sagittal sinus (کھوپڑی کے اوپر، آگے سے پیچھے)",
+			"Superior sagittal sinus"
+		],
+		"iss": [
+			"Inferior sagittal sinus (falx کا نچلا کنارا)",
+			"Inferior sagittal sinus"
+		],
+		"straight_sinus": [
+			"Straight sinus (inferior sagittal کو کھوپڑی کے پچھلے حصے سے جوڑتا ہے)",
+			"Straight sinus"
+		],
+		"transverse_sinus": [
+			"Transverse sinus (کھوپڑی کے پچھلے حصے میں پہلو کی طرف)",
+			"Transverse sinus"
+		],
+		"sigmoid_sinus": [
+			"Sigmoid sinus (S-موڑ لے کر نیچے internal jugular vein تک)",
+			"Sigmoid sinus"
+		],
+		"cavernous_sinus": [
+			"Cavernous sinus (pituitary کے پاس؛ carotid اور آنکھ کے اعصاب اس میں سے گزرتے ہیں)",
+			"Cavernous sinus"
+		],
+		"intercavernous": [
+			"Intercavernous sinuses (pituitary کے گرد دونوں cavernous sinuses کو جوڑتے ہیں)",
+			"Intercavernous sinuses"
+		],
+		"petrosal_sinuses": [
+			"Petrosal sinuses (petrous ہڈی کے ساتھ)",
+			"Petrosal sinuses"
+		],
+		"occipital_sinus": [
+			"Occipital sinus (چھوٹا، کھوپڑی کے فرش کے پچھلے حصے میں)",
+			"Occipital sinus"
+		],
+		"basilar_plexus": [
+			"Basilar venous plexus (clivus پر جال)",
+			"Basilar venous plexus"
+		],
+		"brachiocephalic_trunk": [
+			"Brachiocephalic trunk (arch کی پہلی شاخ؛ دائیں بازو اور سر کے دائیں حصے تک)",
+			"Brachiocephalic trunk"
+		],
+		"subclavian_a": [
+			"Subclavian artery (ہنسلی کے نیچے، بازو کی طرف جاتے ہوئے)",
+			"Subclavian artery"
+		],
+		"thoracic_aorta": [
+			"Thoracic aorta (سینے میں نیچے جاتی aorta، ریڑھ کے بائیں)",
+			"Thoracic aorta"
+		],
+		"post_intercostal_a": [
+			"Posterior intercostal arteries (aorta سے، ہر پسلی کے نیچے ایک)",
+			"Posterior intercostal arteries"
+		],
+		"sup_phrenic_a": [
+			"Superior phrenic arteries (diaphragm کا اوپری حصہ)",
+			"Superior phrenic arteries"
+		],
+		"int_thoracic_trunk": [
+			"Internal thoracic artery (sternum کے پاس سینے کی دیوار کے اندر نیچے)",
+			"Internal thoracic artery"
+		],
+		"sup_epigastric_a": [
+			"Superior epigastric artery (rectus sheath میں)",
+			"Superior epigastric artery"
+		],
+		"musculophrenic_a": [
+			"Musculophrenic artery (پسلیوں کے کنارے کے ساتھ diaphragm تک)",
+			"Musculophrenic artery"
+		],
+		"brachiocephalic_v": [
+			"Brachiocephalic vein (jugular اور subclavian؛ دونوں مل کر SVC بناتی ہیں)",
+			"Brachiocephalic vein"
+		],
+		"subclavian_v": [
+			"Subclavian vein (بازو کا خون، ہنسلی کے نیچے)",
+			"Subclavian vein"
+		],
+		"azygos_v": [
+			"Azygos vein (ریڑھ کے دائیں طرف اوپر SVC میں)",
+			"Azygos vein"
+		],
+		"hemiazygos_v": [
+			"Hemi-azygos vein (بائیں طرف، نچلا سینہ)",
+			"Hemi-azygos vein"
+		],
+		"acc_hemiazygos_v": [
+			"Accessory hemi-azygos vein (بائیں طرف، اوپری سینہ)",
+			"Accessory hemi-azygos vein"
+		],
+		"sup_intercostal_v": [
+			"Superior intercostal vein (اوپر کی پسلیوں کے درمیانی خلا)",
+			"Superior intercostal vein"
+		],
+		"subcostal_v": [
+			"Subcostal vein (آخری پسلی کے نیچے)",
+			"Subcostal vein"
+		],
+		"asc_lumbar_v": [
+			"Ascending lumbar vein (lumbar veins کو azygos نظام سے جوڑتی ہے)",
+			"Ascending lumbar vein"
+		],
+		"int_thoracic_v": [
+			"Internal thoracic veins (شریان کے ساتھ، brachiocephalic میں)",
+			"Internal thoracic veins"
+		],
+		"sup_phrenic_v": [
+			"Right superior phrenic vein"
+		],
+		"abdominal_aorta": [
+			"Abdominal aorta (diaphragm سے L4 پر اس کی تقسیم تک)",
+			"Abdominal aorta"
+		],
+		"celiac_trunk": [
+			"Coeliac trunk (چھوٹا، چوڑا؛ پہلی غیر جفت شاخ، T12 پر)",
+			"Coeliac trunk"
+		],
+		"left_gastric": [
+			"Left gastric artery (معدے کی lesser curve)",
+			"Left gastric artery"
+		],
+		"splenic_a": [
+			"Splenic artery (لبلبے کے ساتھ گھومتی ہوئی تلی تک)",
+			"Splenic artery"
+		],
+		"hepatic_a": [
+			"Common and proper hepatic arteries (جگر)",
+			"Hepatic arteries"
+		],
+		"gastroduodenal": [
+			"Gastroduodenal artery (duodenum کے پیچھے؛ السر سے گھس جاتی ہے)",
+			"Gastroduodenal artery"
+		],
+		"sma_trunk": [
+			"Superior mesenteric artery (L1 پر، mesentery میں پنکھے کی طرح پھیلتی ہے)",
+			"Superior mesenteric artery"
+		],
+		"ileocolic": [
+			"Ileocolic artery (caecum، appendix، ileum کا آخر)",
+			"Ileocolic artery"
+		],
+		"right_colic": [
+			"Right colic artery (ascending colon)",
+			"Right colic artery"
+		],
+		"middle_colic": [
+			"Middle colic artery (transverse colon)",
+			"Middle colic artery"
+		],
+		"inf_pancreaticoduodenal": [
+			"Inferior pancreaticoduodenal arteries (لبلبے کا سر اور duodenum)",
+			"Inferior pancreaticoduodenal arteries"
+		],
+		"ima_trunk": [
+			"Inferior mesenteric artery (L3 پر، بائیں colon تک)",
+			"Inferior mesenteric artery"
+		],
+		"left_colic": [
+			"Left colic artery (descending colon)",
+			"Left colic artery"
+		],
+		"sigmoid_a": [
+			"Sigmoid arteries (sigmoid colon)",
+			"Sigmoid arteries"
+		],
+		"sup_rectal": [
+			"Superior rectal artery (IMA کا آخر؛ مقعد)",
+			"Superior rectal artery"
+		],
+		"marginal_a": [
+			"Marginal artery (of Drummond؛ colon کے ساتھ تمام colic arteries کو جوڑتی ہے)",
+			"Marginal artery"
+		],
+		"renal_a_trunk": [
+			"Renal artery (دائیں والی IVC کے پیچھے سے گزرتی ہے)",
+			"Renal artery"
+		],
+		"renal_divisions": [
+			"Anterior and posterior branches of the renal artery",
+			"Branches of renal artery"
+		],
+		"intrarenal_a": [
+			"Intrarenal arteries (segmental اور interlobar، گردے کے اندر)",
+			"Intrarenal arteries"
+		],
+		"gonadal_a": [
+			"Testicular artery (gonadal artery؛ لمبی، سیدھی aorta سے)",
+			"Testicular artery"
+		],
+		"inf_suprarenal": [
+			"Inferior suprarenal artery (adrenal غدود، renal artery سے)",
+			"Inferior suprarenal artery"
+		],
+		"inf_phrenic_a": [
+			"Inferior phrenic artery (diaphragm کا نچلا حصہ)",
+			"Inferior phrenic artery"
+		],
+		"lumbar_a": [
+			"Lumbar arteries (aorta کے پیچھے سے چار جوڑے)",
+			"Lumbar arteries"
+		],
+		"renal_v": [
+			"Renal vein (بائیں والی لمبی ہے اور SMA کے نیچے سے گزرتی ہے)",
+			"Renal vein"
+		],
+		"intrarenal_v": [
+			"Intrarenal veins (گردے کے اندر)",
+			"Intrarenal veins"
+		],
+		"hepatic_v": [
+			"Hepatic veins (جگر سے IVC میں، diaphragm کے بالکل نیچے)",
+			"Hepatic veins"
+		],
+		"gonadal_v": [
+			"Testicular vein (gonadal vein؛ بائیں والی renal vein میں جاتی ہے)",
+			"Testicular vein"
+		],
+		"lumbar_v": [
+			"Lumbar veins (IVC میں)",
+			"Lumbar veins"
+		],
+		"portal_v": [
+			"Hepatic portal vein (آنتوں کا سارا خون، جگر میں)",
+			"Hepatic portal vein"
+		],
+		"smv": [
+			"Superior mesenteric vein (چھوٹی آنت اور دایاں colon)",
+			"Superior mesenteric vein"
+		],
+		"splenic_v": [
+			"Splenic vein (لبلبے کے پیچھے، SMV سے مل کر portal vein بناتی ہے)",
+			"Splenic vein"
+		],
+		"imv": [
+			"Inferior mesenteric vein (بایاں colon، splenic vein میں)",
+			"Inferior mesenteric vein"
+		],
+		"portal_tribs": [
+			"Tributaries of the portal system (colic، sigmoid اور gastro-omental veins)",
+			"Portal tributaries"
+		],
+		"common_iliac_a": [
+			"Common iliac artery (aorta کی آخری دو شاخیں)",
+			"Common iliac artery"
+		],
+		"external_iliac_a": [
+			"External iliac artery (پیڑو کے کنارے کے ساتھ؛ آگے femoral بنتی ہے)",
+			"External iliac artery"
+		],
+		"int_iliac_trunk": [
+			"Internal iliac artery (پیڑو میں؛ anterior اور posterior divisions)",
+			"Internal iliac artery"
+		],
+		"sup_gluteal_a": [
+			"Superior gluteal artery (greater sciatic notch سے نکل کر کولہے تک)",
+			"Superior gluteal artery"
+		],
+		"inf_gluteal_a": [
+			"Inferior gluteal artery (کولہے کا نچلا حصہ)",
+			"Inferior gluteal artery"
+		],
+		"obturator_a": [
+			"Obturator artery (obturator canal سے گزر کر اندرونی ران تک)",
+			"Obturator artery"
+		],
+		"int_pudendal_a": [
+			"Internal pudendal artery (perineum اور تناسلی اعضا)",
+			"Internal pudendal artery"
+		],
+		"iliolumbar_a": [
+			"Iliolumbar artery (واپس اوپر iliac fossa اور کمر تک)",
+			"Iliolumbar artery"
+		],
+		"penile_a": [
+			"Arteries of the penis (dorsal اور deep)",
+			"Penile arteries"
+		],
+		"inf_epigastric_a": [
+			"Inferior epigastric artery (rectus کے پیچھے اوپر؛ hernia کی نشانی)",
+			"Inferior epigastric artery"
+		],
+		"median_sacral": [
+			"Median sacral artery (aorta کی دم، sacrum پر نیچے)",
+			"Median sacral artery"
+		],
+		"common_iliac_v": [
+			"Common iliac vein (دونوں L5 پر مل کر IVC بناتی ہیں)",
+			"Common iliac vein"
+		],
+		"external_iliac_v": [
+			"External iliac vein (femoral vein، پیڑو میں آگے)",
+			"External iliac vein"
+		],
+		"int_iliac_v_trunk": [
+			"Internal iliac vein (پیڑو کی نکاسی)",
+			"Internal iliac vein"
+		],
+		"gluteal_v": [
+			"Gluteal veins (کولہا)",
+			"Gluteal veins"
+		],
+		"int_pudendal_v": [
+			"Internal pudendal vein (perineum)",
+			"Internal pudendal vein"
+		],
+		"lateral_sacral_v": [
+			"Lateral sacral veins (sacrum کا اگلا حصہ)",
+			"Lateral sacral veins"
+		],
+		"iliolumbar_v": [
+			"Iliolumbar vein"
+		],
+		"penile_v": [
+			"Dorsal veins of the penis (گہری اور سطحی)",
+			"Dorsal veins of penis"
+		],
+		"inf_epigastric_v": [
+			"Inferior epigastric vein"
+		],
+		"axillary_trunk": [
+			"Axillary artery (پہلی پسلی پر subclavian کا نیا نام، بغل میں سے)",
+			"Axillary artery"
+		],
+		"thoracoacromial": [
+			"Thoraco-acromial artery (سینے اور کندھے کے پٹھوں تک چھوٹا تنا)",
+			"Thoraco-acromial artery"
+		],
+		"lateral_thoracic_a": [
+			"Lateral thoracic artery (سینے کے پہلو سے نیچے؛ چھاتی)",
+			"Lateral thoracic artery"
+		],
+		"subscapular_a": [
+			"Subscapular artery (اپنی circumflex scapular اور thoracodorsal شاخوں کے ساتھ)",
+			"Subscapular artery"
+		],
+		"circumflex_humeral": [
+			"Circumflex humeral arteries (humerus کی گردن کے گرد)",
+			"Circumflex humeral arteries"
+		],
+		"suprascapular_a": [
+			"Suprascapular artery (scapular notch کے اوپر سے کندھے کے پھلکے کے پٹھوں تک)",
+			"Suprascapular artery"
+		],
+		"brachial_trunk": [
+			"Brachial artery (اوپری بازو کا اندرونی حصہ، کہنی کی شکن پر محسوس ہوتی ہے)",
+			"Brachial artery"
+		],
+		"deep_brachial": [
+			"Deep brachial artery (profunda brachii؛ radial nerve کے ساتھ پیچھے گھومتی ہے)",
+			"Deep brachial artery"
+		],
+		"collateral_a": [
+			"Collateral arteries of the elbow (جوڑ کے گرد جال)",
+			"Collateral arteries of arm"
+		],
+		"cephalic_v": [
+			"Cephalic vein (بازو کا بیرونی حصہ، نالی سے کندھے تک اوپر)",
+			"Cephalic vein"
+		],
+		"basilic_v": [
+			"Basilic vein (بازو کا اندرونی حصہ؛ آگے axillary vein بنتی ہے)",
+			"Basilic vein"
+		],
+		"median_cubital": [
+			"Median cubital vein (کہنی پر خون کے ٹیسٹ والی ورید)",
+			"Median cubital vein"
+		],
+		"axillary_v": [
+			"Axillary vein (بغل؛ آگے subclavian بنتی ہے)",
+			"Axillary vein"
+		],
+		"brachial_v": [
+			"Brachial veins (جوڑوں میں، شریان کے دونوں طرف)",
+			"Brachial veins"
+		],
+		"circumflex_humeral_v": [
+			"Circumflex humeral veins"
+		],
+		"subscapular_v": [
+			"Subscapular vein (circumflex scapular اور thoracodorsal کے ساتھ)",
+			"Subscapular vein"
+		],
+		"lateral_thoracic_v": [
+			"Lateral thoracic vein"
+		],
+		"suprascapular_v": [
+			"Suprascapular vein (کندھے کے پھلکے کے اوپر)",
+			"Suprascapular vein"
+		],
+		"radial_trunk": [
+			"Radial artery (کلائی والے بازو کی انگوٹھے والی طرف؛ کلائی پر محسوس ہوتی ہے)",
+			"Radial artery"
+		],
+		"palmar_carpal_r": [
+			"Palmar carpal branch of the radial artery",
+			"Palmar carpal branch of radial artery"
+		],
+		"dorsal_carpal_arch": [
+			"Dorsal carpal arch (کلائی کی پشت پر جال)",
+			"Dorsal carpal anastomosis"
+		],
+		"deep_palmar_arch": [
+			"Deep palmar arch (زیادہ تر radial artery سے، ٹینڈنز کے نیچے)",
+			"Deep palmar arch"
+		],
+		"ulnar_trunk": [
+			"Ulnar artery (کلائی والے بازو کی چھنگلی والی طرف)",
+			"Ulnar artery"
+		],
+		"ulnar_recurrent": [
+			"Ulnar recurrent arteries (واپس اوپر کہنی تک)",
+			"Ulnar recurrent artery"
+		],
+		"common_interosseous": [
+			"Common interosseous artery (چھوٹی، ulnar سے)",
+			"Common interosseous artery"
+		],
+		"post_interosseous": [
+			"Posterior interosseous artery (کلائی والے بازو کا پچھلا حصہ)",
+			"Posterior interosseous artery"
+		],
+		"dorsal_carpal_u": [
+			"Dorsal carpal branch of the ulnar artery",
+			"Dorsal carpal branch of ulnar artery"
+		],
+		"superficial_palmar_arch": [
+			"Superficial palmar arch (زیادہ تر ulnar artery سے، ہتھیلی کے بالکل نیچے)",
+			"Superficial palmar arch"
+		],
+		"digital_a_hand": [
+			"Digital arteries of the hand (ہر انگلی کے دونوں طرف)",
+			"Digital arteries of hand"
+		],
+		"forearm_deep_v": [
+			"Radial and ulnar veins (گہری، جوڑوں میں، شریانوں کے ساتھ)",
+			"Radial and ulnar veins"
+		],
+		"median_antebrachial_v": [
+			"Median antebrachial vein (کلائی والے بازو کے اگلے حصے کا درمیان)",
+			"Median antebrachial vein"
+		],
+		"dorsal_venous_network": [
+			"Dorsal venous network of the hand (جہاں cephalic اور basilic veins شروع ہوتی ہیں)",
+			"Dorsal venous network of hand"
+		],
+		"palmar_venous": [
+			"Palmar venous arches (شریانی محرابوں کے ساتھ)",
+			"Palmar venous arches"
+		],
+		"femoral_trunk": [
+			"Femoral artery (inguinal ligament کے نیچے external iliac کا نیا نام)",
+			"Femoral artery"
+		],
+		"deep_femoral": [
+			"Deep femoral artery (profunda femoris؛ ران کے زیادہ تر پٹھے)",
+			"Deep femoral artery"
+		],
+		"circumflex_femoral": [
+			"Circumflex femoral arteries (femur کی گردن کے گرد؛ اندرونی والی femur کے سر کو خون دیتی ہے)",
+			"Circumflex femoral arteries"
+		],
+		"perforating_a": [
+			"Perforating arteries (adductor magnus سے گزر کر hamstrings تک)",
+			"Perforating arteries"
+		],
+		"superficial_femoral_br": [
+			"Superficial branches of the femoral artery (epigastric اور external pudendal)",
+			"Superficial branches of femoral artery"
+		],
+		"femoral_v": [
+			"Femoral vein (جانگھ پر femoral artery کی اندرونی طرف)",
+			"Femoral vein"
+		],
+		"deep_femoral_v": [
+			"Deep femoral vein (profunda femoris vein)",
+			"Deep femoral vein"
+		],
+		"great_saphenous": [
+			"Great saphenous vein (ٹانگ کا اندرونی حصہ، ٹخنے سے جانگھ تک؛ سب سے لمبی ورید، graft میں استعمال ہوتی ہے)",
+			"Great saphenous vein"
+		],
+		"circumflex_femoral_v": [
+			"Circumflex femoral veins"
+		],
+		"external_pudendal_v": [
+			"External pudendal veins (great saphenous میں)",
+			"External pudendal veins"
+		],
+		"superficial_epigastric_v": [
+			"Superficial epigastric vein (پیٹ کے نچلے حصے کی جلد، great saphenous میں)",
+			"Superficial epigastric vein"
+		],
+		"perforating_v": [
+			"Perforating veins (سطحی وریدوں کو گہری وریدوں سے جوڑتی ہیں)",
+			"Perforating veins"
+		],
+		"popliteal_a": [
+			"Popliteal artery (گھٹنے کے پیچھے؛ fossa میں سب سے گہری)",
+			"Popliteal artery"
+		],
+		"genicular_a": [
+			"Genicular arteries (گھٹنے کے گرد جال)",
+			"Genicular arteries"
+		],
+		"anterior_tibial": [
+			"Anterior tibial artery (interosseous membrane سے گزر کر، پنڈلی کے سامنے سے نیچے)",
+			"Anterior tibial artery"
+		],
+		"post_tibial_trunk": [
+			"Posterior tibial artery (پنڈلی کے پیچھے سے نیچے، اندرونی ٹخنے کی ہڈی کے پیچھے)",
+			"Posterior tibial artery"
+		],
+		"calcaneal_pt": [
+			"Calcaneal branches of the posterior tibial artery (ایڑی)",
+			"Calcaneal branches of posterior tibial artery"
+		],
+		"fibular_a": [
+			"Fibular artery (peroneal؛ fibula کے پاس پنڈلی کے بیرونی حصے میں نیچے)",
+			"Fibular artery"
+		],
+		"dp_trunk": [
+			"Dorsalis pedis artery (پاؤں کے اوپر آگے جاری anterior tibial)",
+			"Dorsalis pedis artery"
+		],
+		"lateral_tarsal": [
+			"Lateral tarsal artery (پاؤں کے اوپر آر پار)",
+			"Lateral tarsal artery"
+		],
+		"arcuate_a": [
+			"Arcuate artery and dorsal metatarsal arteries (پاؤں کے اوپر سے انگلیوں تک)",
+			"Arcuate and dorsal metatarsal arteries"
+		],
+		"deep_plantar_a": [
+			"Deep plantar artery (پہلی دو metatarsals کے درمیان غوطہ لگا کر plantar arch مکمل کرتی ہے)",
+			"Deep plantar artery"
+		],
+		"medial_plantar_a": [
+			"Medial plantar artery (تلوے کا اندرونی حصہ)",
+			"Medial plantar artery"
+		],
+		"lateral_plantar_a": [
+			"Lateral plantar artery (تلوے کا بیرونی حصہ، پھر plantar arch بن کر آر پار مڑتی ہے)",
+			"Lateral plantar artery"
+		],
+		"plantar_arch": [
+			"Plantar arch and digital arteries (تلوے کی گہرائی میں، انگلیوں تک)",
+			"Plantar arch and plantar digital arteries"
+		],
+		"popliteal_v": [
+			"Popliteal vein (گھٹنے کے پیچھے، شریان اور عصب کے درمیان)",
+			"Popliteal vein"
+		],
+		"small_saphenous": [
+			"Small saphenous vein (پنڈلی کے پیچھے سے اوپر popliteal vein میں)",
+			"Small saphenous vein"
+		],
+		"deep_leg_v": [
+			"Deep veins of the leg (tibial اور fibular، شریانوں کے ساتھ جوڑوں میں؛ جہاں DVT شروع ہوتی ہے)",
+			"Deep veins of leg"
+		],
+		"genicular_v": [
+			"Genicular veins (گھٹنے کے گرد)",
+			"Genicular veins"
+		],
+		"dorsal_venous_arch": [
+			"Dorsal venous arch of the foot (جہاں great اور small saphenous veins شروع ہوتی ہیں)",
+			"Dorsal venous arch of foot"
+		],
+		"plantar_v": [
+			"Plantar veins (تلوے کا پمپ، ہر قدم پر دبتا ہے)",
+			"Plantar veins"
+		]
+	},
+	"groups": {
+		"ra": [
+			"Right atrium (جسم سے نیلا (غیر صاف) خون لیتا ہے)",
+			"Right atrium"
+		],
+		"rv": [
+			"Right ventricle (پھیپھڑوں کی طرف پمپ کرتا ہے)",
+			"Right ventricle"
+		],
+		"la": [
+			"Left atrium (پھیپھڑوں سے سرخ (صاف) خون لیتا ہے)",
+			"Left atrium"
+		],
+		"lv": [
+			"Left ventricle (پورے جسم میں پمپ کرتا ہے؛ سب سے موٹی دیوار)",
+			"Left ventricle"
+		],
+		"papillary": [
+			"Papillary muscles (اپنی ڈوریوں سے والو کے پٹ بند رکھتے ہیں)",
+			"Papillary muscles"
+		],
+		"aortic_valve": [
+			"Aortic valve (تین پٹ، بائیں ventricle سے aorta تک)",
+			"Aortic valve"
+		],
+		"pulmonary_valve": [
+			"Pulmonary valve (تین پٹ، دائیں ventricle سے pulmonary trunk تک)",
+			"Pulmonary valve"
+		],
+		"tricuspid": [
+			"Tricuspid valve (دایاں atrioventricular والو)",
+			"Tricuspid valve"
+		],
+		"mitral": [
+			"Mitral valve (بایاں atrioventricular والو، bicuspid)",
+			"Mitral valve"
+		],
+		"lca": [
+			"Left coronary artery (بائیں ventricle کا زیادہ حصہ)",
+			"Left coronary artery"
+		],
+		"rca": [
+			"Right coronary artery (دائیں طرف اور نچلی طرف؛ دل کا pacemaker)",
+			"Right coronary artery"
+		],
+		"coronary_sinus": [
+			"Coronary sinus (دل کا اپنا وریدی خون دائیں atrium میں جمع کرتا ہے)",
+			"Coronary sinus"
+		],
+		"cardiac_veins": [
+			"Cardiac veins (great، middle اور inferior)",
+			"Cardiac veins"
+		],
+		"asc_aorta": [
+			"Ascending aorta (پہلا حصہ؛ coronary arteries نکالتی ہے)",
+			"Ascending aorta"
+		],
+		"aortic_arch": [
+			"Aortic arch (سر اور بازوؤں کی طرف تین شاخیں نکالتی ہے)",
+			"Aortic arch"
+		],
+		"pulmonary_trunk": [
+			"Pulmonary trunk (دائیں ventricle سے نیلا خون؛ بائیں اور دائیں تقسیم ہوتا ہے)",
+			"Pulmonary trunk"
+		],
+		"pulmonary_arteries": [
+			"Pulmonary arteries (پھیپھڑوں تک نیلا خون)",
+			"Pulmonary arteries"
+		],
+		"pulmonary_veins": [
+			"Pulmonary veins (چار، سرخ خون واپس بائیں atrium میں)",
+			"Pulmonary veins"
+		],
+		"svc": [
+			"Superior vena cava (سر اور بازوؤں سے خون واپس لاتی ہے)",
+			"Superior vena cava"
+		],
+		"ivc": [
+			"Inferior vena cava (diaphragm کے نیچے سے خون واپس لاتی ہے)",
+			"Inferior vena cava"
+		],
+		"common_carotid": [
+			"Common carotid artery (گردن کی نبض)",
+			"Common carotid artery"
+		],
+		"ext_carotid": [
+			"External carotid artery (چہرہ، سر کی جلد، جبڑا)",
+			"External carotid artery"
+		],
+		"int_carotid": [
+			"Internal carotid artery (دماغ اور آنکھ تک؛ گردن میں کوئی شاخ نہیں)",
+			"Internal carotid artery"
+		],
+		"vertebral_a": [
+			"Vertebral artery (گردن کے مہروں کے سوراخوں سے اوپر دماغ تک)",
+			"Vertebral artery"
+		],
+		"asc_pharyngeal": [
+			"Ascending pharyngeal artery (گلا؛ carotid کی سب سے پتلی شاخ)",
+			"Ascending pharyngeal artery"
+		],
+		"thyrocervical": [
+			"Thyrocervical trunk and its branches",
+			"Thyrocervical trunk"
+		],
+		"costocervical": [
+			"Costocervical trunk (گردن کے گہرے پٹھے اور اوپر کی دو پسلیوں کے درمیانی خلا)",
+			"Costocervical trunk"
+		],
+		"int_jugular": [
+			"Internal jugular vein (دماغ کی مرکزی نکاسی، carotid کے پاس)",
+			"Internal jugular vein"
+		],
+		"ext_jugular": [
+			"External jugular vein (جو گردن کے پہلو میں نظر آتی ہے)",
+			"External jugular vein"
+		],
+		"ant_jugular": [
+			"Anterior jugular vein (گردن کا اگلا حصہ)",
+			"Anterior jugular vein"
+		],
+		"vertebral_v": [
+			"Vertebral vein (vertebral artery کے ساتھ)",
+			"Vertebral vein"
+		],
+		"sup_thyroid_v": [
+			"Superior thyroid vein"
+		],
+		"lingual_v": [
+			"Lingual vein (زبان)",
+			"Lingual vein"
+		],
+		"facial_a": [
+			"Facial artery (جبڑے کے اوپر سے گھوم کر آنکھ کے کونے تک)",
+			"Facial artery"
+		],
+		"sup_temporal": [
+			"Superficial temporal artery (کان کے آگے کی نبض)",
+			"Superficial temporal artery"
+		],
+		"occipital_a": [
+			"Occipital artery (سر کی جلد کا پچھلا حصہ)",
+			"Occipital artery"
+		],
+		"maxillary": [
+			"Maxillary artery (چہرے کا گہرا حصہ: جبڑا، دانت، ناک، تالو)",
+			"Maxillary artery"
+		],
+		"middle_meningeal": [
+			"Middle meningeal artery (dura؛ کنپٹی پر کھوپڑی ٹوٹنے سے پھٹتی ہے)",
+			"Middle meningeal artery"
+		],
+		"ophthalmic": [
+			"Ophthalmic artery (آنکھ اور ماتھا)",
+			"Ophthalmic artery"
+		],
+		"facial_v": [
+			"Facial vein (چہرے کا خون internal jugular میں لے جاتی ہے)",
+			"Facial vein"
+		],
+		"retromandibular_v": [
+			"Retromandibular vein (جبڑے کے پیچھے، parotid غدود کے اندر)",
+			"Retromandibular vein"
+		],
+		"stemporal_v": [
+			"Superficial temporal veins (کنپٹی)",
+			"Superficial temporal veins"
+		],
+		"maxillary_v": [
+			"Maxillary veins (چہرے کا گہرا حصہ)",
+			"Maxillary veins"
+		],
+		"occipital_v": [
+			"Occipital vein (سر کی جلد کا پچھلا حصہ)",
+			"Occipital vein"
+		],
+		"post_auricular_v": [
+			"Posterior auricular vein (کان کے پیچھے)",
+			"Posterior auricular vein"
+		],
+		"ophthalmic_v": [
+			"Ophthalmic veins (آنکھ کے گڑھے سے cavernous sinus تک)",
+			"Ophthalmic veins"
+		],
+		"basilar": [
+			"Basilar artery (دونوں vertebrals مل کر، pons کے نیچے چلتی ہیں)",
+			"Basilar artery"
+		],
+		"pontine_branches": [
+			"Pontine branches of the basilar artery (pons میں جانے والی چھوٹی ٹہنیاں)",
+			"Pontine branches of basilar artery"
+		],
+		"aca": [
+			"Anterior cerebral artery (frontal lobe کا اندرونی حصہ؛ ٹانگیں)",
+			"Anterior cerebral artery"
+		],
+		"acom": [
+			"Anterior communicating artery (دونوں anterior cerebrals کے درمیان چھوٹا رابطہ؛ aneurysm کی سب سے عام جگہ)",
+			"Anterior communicating artery"
+		],
+		"mca": [
+			"Middle cerebral artery (دماغ کی بیرونی سطح؛ stroke کی عام شریان)",
+			"Middle cerebral artery"
+		],
+		"pca": [
+			"Posterior cerebral artery (occipital lobe؛ بینائی)",
+			"Posterior cerebral artery"
+		],
+		"pcom": [
+			"Posterior communicating artery (carotid اور basilar نظاموں کو جوڑتی ہے)",
+			"Posterior communicating artery"
+		],
+		"cerebellar": [
+			"Cerebellar arteries (superior, anterior inferior, posterior inferior)",
+			"Cerebellar arteries"
+		],
+		"ant_spinal": [
+			"Anterior spinal artery (حرام مغز کے سامنے سے نیچے)",
+			"Anterior spinal artery"
+		],
+		"dural_sinuses": [
+			"Dural venous sinuses (دماغ کی نکاسی کی نالیاں)",
+			"Dural venous sinuses"
+		],
+		"brachiocephalic_trunk": [
+			"Brachiocephalic trunk (arch کی پہلی شاخ؛ دائیں بازو اور سر کے دائیں حصے تک)",
+			"Brachiocephalic trunk"
+		],
+		"subclavian_a": [
+			"Subclavian artery (ہنسلی کے نیچے، بازو کی طرف جاتے ہوئے)",
+			"Subclavian artery"
+		],
+		"thoracic_aorta": [
+			"Thoracic aorta (سینے میں نیچے جاتی aorta، ریڑھ کے بائیں)",
+			"Thoracic aorta"
+		],
+		"post_intercostal_a": [
+			"Posterior intercostal arteries (aorta سے، ہر پسلی کے نیچے ایک)",
+			"Posterior intercostal arteries"
+		],
+		"sup_phrenic_a": [
+			"Superior phrenic arteries (diaphragm کا اوپری حصہ)",
+			"Superior phrenic arteries"
+		],
+		"internal_thoracic": [
+			"Internal thoracic artery (سینے کی ہڈی کے پیچھے؛ bypass graft والی شریان)",
+			"Internal thoracic artery"
+		],
+		"brachiocephalic_v": [
+			"Brachiocephalic vein (jugular اور subclavian؛ دونوں مل کر SVC بناتی ہیں)",
+			"Brachiocephalic vein"
+		],
+		"subclavian_v": [
+			"Subclavian vein (بازو کا خون، ہنسلی کے نیچے)",
+			"Subclavian vein"
+		],
+		"azygos": [
+			"Azygos system (سینے کی دیوار کا خون superior vena cava میں لے جاتا ہے)",
+			"Azygos system"
+		],
+		"int_thoracic_v": [
+			"Internal thoracic veins (شریان کے ساتھ، brachiocephalic میں)",
+			"Internal thoracic veins"
+		],
+		"sup_phrenic_v": [
+			"Right superior phrenic vein"
+		],
+		"abdominal_aorta": [
+			"Abdominal aorta (diaphragm سے L4 پر اس کی تقسیم تک)",
+			"Abdominal aorta"
+		],
+		"celiac": [
+			"Coeliac trunk (معدہ، جگر، تلی، لبلبہ)",
+			"Coeliac trunk"
+		],
+		"sma": [
+			"Superior mesenteric artery (چھوٹی آنت اور دایاں colon)",
+			"Superior mesenteric artery"
+		],
+		"ima": [
+			"Inferior mesenteric artery (بایاں colon اور مقعد)",
+			"Inferior mesenteric artery"
+		],
+		"renal_a": [
+			"Renal artery (ہر گردے کی ایک؛ ہر ایک میں دل کے خون کا پانچواں حصہ)",
+			"Renal artery"
+		],
+		"gonadal_a": [
+			"Testicular artery (gonadal artery؛ لمبی، سیدھی aorta سے)",
+			"Testicular artery"
+		],
+		"inf_suprarenal": [
+			"Inferior suprarenal artery (adrenal غدود، renal artery سے)",
+			"Inferior suprarenal artery"
+		],
+		"inf_phrenic_a": [
+			"Inferior phrenic artery (diaphragm کا نچلا حصہ)",
+			"Inferior phrenic artery"
+		],
+		"lumbar_a": [
+			"Lumbar arteries (aorta کے پیچھے سے چار جوڑے)",
+			"Lumbar arteries"
+		],
+		"renal_v": [
+			"Renal vein (بائیں والی لمبی ہے اور SMA کے نیچے سے گزرتی ہے)",
+			"Renal vein"
+		],
+		"intrarenal_v": [
+			"Intrarenal veins (گردے کے اندر)",
+			"Intrarenal veins"
+		],
+		"hepatic_v": [
+			"Hepatic veins (جگر سے IVC میں، diaphragm کے بالکل نیچے)",
+			"Hepatic veins"
+		],
+		"gonadal_v": [
+			"Testicular vein (gonadal vein؛ بائیں والی renal vein میں جاتی ہے)",
+			"Testicular vein"
+		],
+		"lumbar_v": [
+			"Lumbar veins (IVC میں)",
+			"Lumbar veins"
+		],
+		"portal": [
+			"Hepatic portal system (آنتوں کا خون جگر تک)",
+			"Hepatic portal system"
+		],
+		"common_iliac_a": [
+			"Common iliac artery (aorta کی آخری دو شاخیں)",
+			"Common iliac artery"
+		],
+		"external_iliac_a": [
+			"External iliac artery (پیڑو کے کنارے کے ساتھ؛ آگے femoral بنتی ہے)",
+			"External iliac artery"
+		],
+		"internal_iliac": [
+			"Internal iliac artery (پیڑو کے اعضا اور کولہا)",
+			"Internal iliac artery"
+		],
+		"inf_epigastric_a": [
+			"Inferior epigastric artery (rectus کے پیچھے اوپر؛ hernia کی نشانی)",
+			"Inferior epigastric artery"
+		],
+		"median_sacral": [
+			"Median sacral artery (aorta کی دم، sacrum پر نیچے)",
+			"Median sacral artery"
+		],
+		"common_iliac_v": [
+			"Common iliac vein (دونوں L5 پر مل کر IVC بناتی ہیں)",
+			"Common iliac vein"
+		],
+		"external_iliac_v": [
+			"External iliac vein (femoral vein، پیڑو میں آگے)",
+			"External iliac vein"
+		],
+		"internal_iliac_v": [
+			"Internal iliac vein (اور اس کی معاون وریدیں)",
+			"Internal iliac vein"
+		],
+		"penile_v": [
+			"Dorsal veins of the penis (گہری اور سطحی)",
+			"Dorsal veins of penis"
+		],
+		"inf_epigastric_v": [
+			"Inferior epigastric vein"
+		],
+		"axillary": [
+			"Axillary artery (بغل میں سے)",
+			"Axillary artery"
+		],
+		"brachial": [
+			"Brachial artery (بلڈ پریشر کف والی شریان)",
+			"Brachial artery"
+		],
+		"cephalic_v": [
+			"Cephalic vein (بازو کا بیرونی حصہ، نالی سے کندھے تک اوپر)",
+			"Cephalic vein"
+		],
+		"basilic_v": [
+			"Basilic vein (بازو کا اندرونی حصہ؛ آگے axillary vein بنتی ہے)",
+			"Basilic vein"
+		],
+		"median_cubital": [
+			"Median cubital vein (کہنی پر خون کے ٹیسٹ والی ورید)",
+			"Median cubital vein"
+		],
+		"axillary_v": [
+			"Axillary vein (بغل؛ آگے subclavian بنتی ہے)",
+			"Axillary vein"
+		],
+		"brachial_v": [
+			"Brachial veins (جوڑوں میں، شریان کے دونوں طرف)",
+			"Brachial veins"
+		],
+		"circumflex_humeral_v": [
+			"Circumflex humeral veins"
+		],
+		"subscapular_v": [
+			"Subscapular vein (circumflex scapular اور thoracodorsal کے ساتھ)",
+			"Subscapular vein"
+		],
+		"lateral_thoracic_v": [
+			"Lateral thoracic vein"
+		],
+		"suprascapular_v": [
+			"Suprascapular vein (کندھے کے پھلکے کے اوپر)",
+			"Suprascapular vein"
+		],
+		"radial": [
+			"Radial artery (کلائی کی نبض)",
+			"Radial artery"
+		],
+		"ulnar": [
+			"Ulnar artery (کلائی والے بازو کا اندرونی حصہ؛ ہتھیلی کا زیادہ حصہ)",
+			"Ulnar artery"
+		],
+		"digital_a_hand": [
+			"Digital arteries of the hand (ہر انگلی کے دونوں طرف)",
+			"Digital arteries of hand"
+		],
+		"forearm_deep_v": [
+			"Radial and ulnar veins (گہری، جوڑوں میں، شریانوں کے ساتھ)",
+			"Radial and ulnar veins"
+		],
+		"median_antebrachial_v": [
+			"Median antebrachial vein (کلائی والے بازو کے اگلے حصے کا درمیان)",
+			"Median antebrachial vein"
+		],
+		"dorsal_venous_network": [
+			"Dorsal venous network of the hand (جہاں cephalic اور basilic veins شروع ہوتی ہیں)",
+			"Dorsal venous network of hand"
+		],
+		"palmar_venous": [
+			"Palmar venous arches (شریانی محرابوں کے ساتھ)",
+			"Palmar venous arches"
+		],
+		"femoral": [
+			"Femoral artery (جانگھ کی نبض)",
+			"Femoral artery"
+		],
+		"femoral_v": [
+			"Femoral vein (جانگھ پر femoral artery کی اندرونی طرف)",
+			"Femoral vein"
+		],
+		"deep_femoral_v": [
+			"Deep femoral vein (profunda femoris vein)",
+			"Deep femoral vein"
+		],
+		"great_saphenous": [
+			"Great saphenous vein (ٹانگ کا اندرونی حصہ، ٹخنے سے جانگھ تک؛ سب سے لمبی ورید، graft میں استعمال ہوتی ہے)",
+			"Great saphenous vein"
+		],
+		"circumflex_femoral_v": [
+			"Circumflex femoral veins"
+		],
+		"external_pudendal_v": [
+			"External pudendal veins (great saphenous میں)",
+			"External pudendal veins"
+		],
+		"superficial_epigastric_v": [
+			"Superficial epigastric vein (پیٹ کے نچلے حصے کی جلد، great saphenous میں)",
+			"Superficial epigastric vein"
+		],
+		"perforating_v": [
+			"Perforating veins (سطحی وریدوں کو گہری وریدوں سے جوڑتی ہیں)",
+			"Perforating veins"
+		],
+		"popliteal_a": [
+			"Popliteal artery (گھٹنے کے پیچھے؛ fossa میں سب سے گہری)",
+			"Popliteal artery"
+		],
+		"genicular_a": [
+			"Genicular arteries (گھٹنے کے گرد جال)",
+			"Genicular arteries"
+		],
+		"anterior_tibial": [
+			"Anterior tibial artery (interosseous membrane سے گزر کر، پنڈلی کے سامنے سے نیچے)",
+			"Anterior tibial artery"
+		],
+		"post_tibial": [
+			"Posterior tibial artery (اندرونی ٹخنے کے پیچھے)",
+			"Posterior tibial artery"
+		],
+		"fibular_a": [
+			"Fibular artery (peroneal؛ fibula کے پاس پنڈلی کے بیرونی حصے میں نیچے)",
+			"Fibular artery"
+		],
+		"dorsalis_pedis": [
+			"Dorsalis pedis artery (پاؤں کے اوپر کی نبض)",
+			"Dorsalis pedis artery"
+		],
+		"plantar": [
+			"Plantar arteries (تلوا: medial اور lateral plantar، plantar arch)",
+			"Plantar arteries"
+		],
+		"popliteal_v": [
+			"Popliteal vein (گھٹنے کے پیچھے، شریان اور عصب کے درمیان)",
+			"Popliteal vein"
+		],
+		"small_saphenous": [
+			"Small saphenous vein (پنڈلی کے پیچھے سے اوپر popliteal vein میں)",
+			"Small saphenous vein"
+		],
+		"deep_leg_v": [
+			"Deep veins of the leg (tibial اور fibular، شریانوں کے ساتھ جوڑوں میں؛ جہاں DVT شروع ہوتی ہے)",
+			"Deep veins of leg"
+		],
+		"genicular_v": [
+			"Genicular veins (گھٹنے کے گرد)",
+			"Genicular veins"
+		],
+		"dorsal_venous_arch": [
+			"Dorsal venous arch of the foot (جہاں great اور small saphenous veins شروع ہوتی ہیں)",
+			"Dorsal venous arch of foot"
+		],
+		"plantar_v": [
+			"Plantar veins (تلوے کا پمپ، ہر قدم پر دبتا ہے)",
+			"Plantar veins"
+		]
+	},
+	"regions": {
+		"heart": "دل",
+		"head": "سر اور گردن",
+		"torso": "دھڑ",
+		"arm": "بازو",
+		"leg": "ٹانگ"
+	},
+	"subs": {
+		"chambers": "خانے",
+		"valves": "والو",
+		"coronary": "Coronary رگیں",
+		"great": "بڑی رگیں",
+		"neck": "گردن",
+		"face": "چہرہ اور سر کی جلد",
+		"brain": "دماغ",
+		"chest": "سینہ",
+		"abdomen": "پیٹ",
+		"pelvis": "پیڑو",
+		"shoulder": "کندھا اور بازو",
+		"forearm": "کلائی والا بازو اور ہاتھ",
+		"thigh": "کولہا اور ران",
+		"lowerleg": "پنڈلی اور پاؤں"
+	},
+	"tips": {},
+	"context": {
+		"b_parietal_bone_r": "right parietal bone",
+		"b_parietal_bone_l": "left parietal bone",
+		"b_frontal_bone": "frontal bone",
+		"b_occipital_bone": "occipital bone",
+		"b_sphenoid_bone": "sphenoid bone",
+		"b_temporal_bone_r": "right temporal bone",
+		"b_ethmoid_bone": "ethmoid bone",
+		"b_inferior_nasal_concha_bone_r": "right inferior nasal concha bone",
+		"b_lacrimal_bone_r": "right lacrimal bone",
+		"b_nasal_bone_r": "right nasal bone",
+		"b_maxilla_r": "right maxilla",
+		"b_palatine_bone_r": "right palatine bone",
+		"b_zygomatic_bone_r": "right zygomatic bone",
+		"b_mandible": "mandible",
+		"b_hyoid_bone": "hyoid bone",
+		"b_malleus_r": "right malleus",
+		"b_incus_r": "right incus",
+		"b_stapes_r": "right stapes",
+		"b_atlas_c1": "atlas (C1)",
+		"b_vertebra_c6": "C6 vertebra",
+		"b_vertebra_c3": "C3 vertebra",
+		"b_vertebra_c5": "C5 vertebra",
+		"b_vertebra_c7": "C7 vertebra",
+		"b_vertebra_c4": "C4 vertebra",
+		"b_vertebra_t2": "T2 vertebra",
+		"b_vertebra_t3": "T3 vertebra",
+		"b_vertebra_t4": "T4 vertebra",
+		"b_vertebra_t5": "T5 vertebra",
+		"b_vertebra_t6": "T6 vertebra",
+		"b_vertebra_t7": "T7 vertebra",
+		"b_vertebra_t9": "T9 vertebra",
+		"b_vertebra_t10": "T10 vertebra",
+		"b_vertebra_t11": "T11 vertebra",
+		"b_vertebra_t12": "T12 vertebra",
+		"b_vertebra_t8": "T8 vertebra",
+		"b_vertebra_t1": "T1 vertebra",
+		"b_vertebra_l1": "L1 vertebra",
+		"b_vertebra_l2": "L2 vertebra",
+		"b_vertebra_l4": "L4 vertebra",
+		"b_vertebra_l5": "L5 vertebra",
+		"b_vertebra_l3": "L3 vertebra",
+		"b_coccyx": "coccyx",
+		"b_fifth_rib_r": "right fifth rib",
+		"b_first_rib_r": "right first rib",
+		"b_fourth_rib_r": "right fourth rib",
+		"b_second_rib_r": "right second rib",
+		"b_seventh_rib_r": "right seventh rib",
+		"b_sixth_rib_r": "right sixth rib",
+		"b_third_rib_r": "right third rib",
+		"b_eleventh_rib_r": "right eleventh rib",
+		"b_twelfth_rib_r": "right twelfth rib",
+		"b_eighth_rib_r": "right eighth rib",
+		"b_ninth_rib_r": "right ninth rib",
+		"b_tenth_rib_r": "right tenth rib",
+		"b_manubrium_of_sternum": "manubrium of sternum",
+		"b_xiphoid_process": "xiphoid process",
+		"b_body_of_sternum": "body of sternum",
+		"b_clavicle_r": "right clavicle",
+		"b_humerus_r": "right humerus",
+		"b_patella_r": "right patella",
+		"b_talus_r": "right talus",
+		"b_calcaneus_r": "right calcaneus",
+		"b_navicular_bone_r": "right navicular bone",
+		"b_cuboid_bone_r": "right cuboid bone",
+		"b_intermediate_cuneiform_bone_r": "right intermediate cuneiform bone",
+		"b_lateral_cuneiform_bone_r": "right lateral cuneiform bone",
+		"b_medial_cuneiform_bone_r": "right medial cuneiform bone",
+		"b_first_metatarsal_bone_r": "right first metatarsal bone",
+		"b_fifth_metatarsal_bone_r": "right fifth metatarsal bone",
+		"b_second_metatarsal_bone_r": "right second metatarsal bone",
+		"b_third_metatarsal_bone_r": "right third metatarsal bone",
+		"b_fourth_metatarsal_bone_r": "right fourth metatarsal bone",
+		"b_distal_phalanx_of_fifth_finger_of_foot_r": "right distal phalanx of fifth finger of foot",
+		"b_distal_phalanx_of_first_finger_of_foot_r": "right distal phalanx of first finger of foot",
+		"b_distal_phalanx_of_fourth_finger_of_foot_r": "right distal phalanx of fourth finger of foot",
+		"b_distal_phalanx_of_second_finger_of_foot_r": "right distal phalanx of second finger of foot",
+		"b_distal_phalanx_of_third_finger_of_foot_r": "right distal phalanx of third finger of foot",
+		"b_middle_phalanx_of_second_finger_of_foot_r": "right middle phalanx of second finger of foot",
+		"b_middle_phalanx_of_third_finger_of_foot_r": "right middle phalanx of third finger of foot",
+		"b_middle_phalanx_of_fourth_finger_of_foot_r": "right middle phalanx of fourth finger of foot",
+		"b_middle_phalanx_of_fifth_finger_of_foot_r": "right middle phalanx of fifth finger of foot",
+		"b_proximal_phalanx_of_first_finger_of_foot_r": "right proximal phalanx of first finger of foot",
+		"b_proximal_phalanx_of_second_finger_of_foot_r": "right proximal phalanx of second finger of foot",
+		"b_proximal_phalanx_of_third_finger_of_foot_r": "right proximal phalanx of third finger of foot",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_r": "right proximal phalanx of fourth finger of foot",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_r": "right proximal phalanx of fifth finger of foot",
+		"b_sesamoid_bones_of_foot_r": "right sesamoid bones of foot",
+		"b_distal_phalanx_of_first_finger_of_hand_r": "right distal phalanx of first finger of hand",
+		"b_distal_phalanx_of_second_finger_of_hand_r": "right distal phalanx of second finger of hand",
+		"b_distal_phalanx_of_third_finger_of_hand_r": "right distal phalanx of third finger of hand",
+		"b_distal_phalanx_of_fourth_finger_of_hand_r": "right distal phalanx of fourth finger of hand",
+		"b_distal_phalanx_of_fifth_finger_of_hand_r": "right distal phalanx of fifth finger of hand",
+		"b_middle_phalanx_of_second_finger_of_hand_r": "right middle phalanx of second finger of hand",
+		"b_middle_phalanx_of_third_finger_of_hand_r": "right middle phalanx of third finger of hand",
+		"b_middle_phalanx_of_fourth_finger_of_hand_r": "right middle phalanx of fourth finger of hand",
+		"b_middle_phalanx_of_fifth_finger_of_hand_r": "right middle phalanx of fifth finger of hand",
+		"b_proximal_phalanx_of_first_finger_of_hand_r": "right proximal phalanx of first finger of hand",
+		"b_proximal_phalanx_of_second_finger_of_hand_r": "right proximal phalanx of second finger of hand",
+		"b_proximal_phalanx_of_third_finger_of_hand_r": "right proximal phalanx of third finger of hand",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_r": "right proximal phalanx of fourth finger of hand",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_r": "right proximal phalanx of fifth finger of hand",
+		"b_first_metacarpal_bone_r": "right first metacarpal bone",
+		"b_second_metacarpal_bone_r": "right second metacarpal bone",
+		"b_third_metacarpal_bone_r": "right third metacarpal bone",
+		"b_fourth_metacarpal_bone_r": "right fourth metacarpal bone",
+		"b_fifth_metacarpal_bone_r": "right fifth metacarpal bone",
+		"b_capitate_bone_r": "right capitate bone",
+		"b_hamate_bone_r": "right hamate bone",
+		"b_lunate_bone_r": "right lunate bone",
+		"b_pisiform_bone_r": "right pisiform bone",
+		"b_scaphoid_bone_r": "right scaphoid bone",
+		"b_trapezium_bone_r": "right trapezium bone",
+		"b_trapezoid_bone_r": "right trapezoid bone",
+		"b_triquetrum_bone_r": "right triquetrum bone",
+		"b_axis_c2": "axis (C2)",
+		"b_scapula_r": "right scapula",
+		"b_radius_r": "right radius",
+		"b_ulna_r": "right ulna",
+		"b_femur_r": "right femur",
+		"b_hip_bone_r": "right hip bone",
+		"b_tibia_r": "right tibia",
+		"b_fibula_r": "right fibula",
+		"b_sacrum": "sacrum",
+		"b_temporal_bone_l": "left temporal bone",
+		"b_inferior_nasal_concha_bone_l": "left inferior nasal concha bone",
+		"b_lacrimal_bone_l": "left lacrimal bone",
+		"b_nasal_bone_l": "left nasal bone",
+		"b_vomer": "vomer",
+		"b_maxilla_l": "left maxilla",
+		"b_palatine_bone_l": "left palatine bone",
+		"b_zygomatic_bone_l": "left zygomatic bone",
+		"b_malleus_l": "left malleus",
+		"b_incus_l": "left incus",
+		"b_stapes_l": "left stapes",
+		"b_fifth_rib_l": "left fifth rib",
+		"b_first_rib_l": "left first rib",
+		"b_fourth_rib_l": "left fourth rib",
+		"b_second_rib_l": "left second rib",
+		"b_seventh_rib_l": "left seventh rib",
+		"b_sixth_rib_l": "left sixth rib",
+		"b_third_rib_l": "left third rib",
+		"b_eleventh_rib_l": "left eleventh rib",
+		"b_twelfth_rib_l": "left twelfth rib",
+		"b_ninth_rib_l": "left ninth rib",
+		"b_tenth_rib_l": "left tenth rib",
+		"b_clavicle_l": "left clavicle",
+		"b_humerus_l": "left humerus",
+		"b_patella_l": "left patella",
+		"b_talus_l": "left talus",
+		"b_calcaneus_l": "left calcaneus",
+		"b_navicular_bone_l": "left navicular bone",
+		"b_cuboid_bone_l": "left cuboid bone",
+		"b_intermediate_cuneiform_bone_l": "left intermediate cuneiform bone",
+		"b_lateral_cuneiform_bone_l": "left lateral cuneiform bone",
+		"b_medial_cuneiform_bone_l": "left medial cuneiform bone",
+		"b_first_metatarsal_bone_l": "left first metatarsal bone",
+		"b_fifth_metatarsal_bone_l": "left fifth metatarsal bone",
+		"b_second_metatarsal_bone_l": "left second metatarsal bone",
+		"b_third_metatarsal_bone_l": "left third metatarsal bone",
+		"b_fourth_metatarsal_bone_l": "left fourth metatarsal bone",
+		"b_distal_phalanx_of_fifth_finger_of_foot_l": "left distal phalanx of fifth finger of foot",
+		"b_distal_phalanx_of_first_finger_of_foot_l": "left distal phalanx of first finger of foot",
+		"b_distal_phalanx_of_fourth_finger_of_foot_l": "left distal phalanx of fourth finger of foot",
+		"b_distal_phalanx_of_second_finger_of_foot_l": "left distal phalanx of second finger of foot",
+		"b_distal_phalanx_of_third_finger_of_foot_l": "left distal phalanx of third finger of foot",
+		"b_middle_phalanx_of_second_finger_of_foot_l": "left middle phalanx of second finger of foot",
+		"b_middle_phalanx_of_third_finger_of_foot_l": "left middle phalanx of third finger of foot",
+		"b_middle_phalanx_of_fourth_finger_of_foot_l": "left middle phalanx of fourth finger of foot",
+		"b_middle_phalanx_of_fifth_finger_of_foot_l": "left middle phalanx of fifth finger of foot",
+		"b_proximal_phalanx_of_first_finger_of_foot_l": "left proximal phalanx of first finger of foot",
+		"b_proximal_phalanx_of_second_finger_of_foot_l": "left proximal phalanx of second finger of foot",
+		"b_proximal_phalanx_of_third_finger_of_foot_l": "left proximal phalanx of third finger of foot",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_l": "left proximal phalanx of fourth finger of foot",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_l": "left proximal phalanx of fifth finger of foot",
+		"b_sesamoid_bones_of_foot_l": "left sesamoid bones of foot",
+		"b_distal_phalanx_of_first_finger_of_hand_l": "left distal phalanx of first finger of hand",
+		"b_distal_phalanx_of_second_finger_of_hand_l": "left distal phalanx of second finger of hand",
+		"b_distal_phalanx_of_third_finger_of_hand_l": "left distal phalanx of third finger of hand",
+		"b_distal_phalanx_of_fourth_finger_of_hand_l": "left distal phalanx of fourth finger of hand",
+		"b_distal_phalanx_of_fifth_finger_of_hand_l": "left distal phalanx of fifth finger of hand",
+		"b_middle_phalanx_of_second_finger_of_hand_l": "left middle phalanx of second finger of hand",
+		"b_middle_phalanx_of_third_finger_of_hand_l": "left middle phalanx of third finger of hand",
+		"b_middle_phalanx_of_fourth_finger_of_hand_l": "left middle phalanx of fourth finger of hand",
+		"b_middle_phalanx_of_fifth_finger_of_hand_l": "left middle phalanx of fifth finger of hand",
+		"b_proximal_phalanx_of_first_finger_of_hand_l": "left proximal phalanx of first finger of hand",
+		"b_proximal_phalanx_of_second_finger_of_hand_l": "left proximal phalanx of second finger of hand",
+		"b_proximal_phalanx_of_third_finger_of_hand_l": "left proximal phalanx of third finger of hand",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_l": "left proximal phalanx of fourth finger of hand",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_l": "left proximal phalanx of fifth finger of hand",
+		"b_first_metacarpal_bone_l": "left first metacarpal bone",
+		"b_second_metacarpal_bone_l": "left second metacarpal bone",
+		"b_third_metacarpal_bone_l": "left third metacarpal bone",
+		"b_fourth_metacarpal_bone_l": "left fourth metacarpal bone",
+		"b_fifth_metacarpal_bone_l": "left fifth metacarpal bone",
+		"b_capitate_bone_l": "left capitate bone",
+		"b_hamate_bone_l": "left hamate bone",
+		"b_lunate_bone_l": "left lunate bone",
+		"b_pisiform_bone_l": "left pisiform bone",
+		"b_scaphoid_bone_l": "left scaphoid bone",
+		"b_trapezium_bone_l": "left trapezium bone",
+		"b_trapezoid_bone_l": "left trapezoid bone",
+		"b_triquetrum_bone_l": "left triquetrum bone",
+		"b_scapula_l": "left scapula",
+		"b_radius_l": "left radius",
+		"b_ulna_l": "left ulna",
+		"b_femur_l": "left femur",
+		"b_hip_bone_l": "left hip bone",
+		"b_tibia_l": "left tibia",
+		"b_fibula_l": "left fibula",
+		"b_eighth_rib_l": "left eighth rib",
+		"brain": "brain",
+		"t_lower_canine_l": "left lower canine",
+		"t_lower_canine_r": "right lower canine",
+		"t_lower_first_molar_tooth_l": "left lower first molar tooth",
+		"t_lower_first_molar_tooth_r": "right lower first molar tooth",
+		"t_lower_first_premolar_l": "left lower first premolar",
+		"t_lower_first_premolar_r": "right lower first premolar",
+		"t_lower_lateral_incisor_l": "left lower lateral incisor",
+		"t_lower_lateral_incisor_r": "right lower lateral incisor",
+		"t_lower_medial_incisor_l": "left lower medial incisor",
+		"t_lower_medial_incisor_r": "right lower medial incisor",
+		"t_lower_second_molar_tooth_l": "left lower second molar tooth",
+		"t_lower_second_molar_tooth_r": "right lower second molar tooth",
+		"t_lower_second_premolar_l": "left lower second premolar",
+		"t_lower_second_premolar_r": "right lower second premolar",
+		"t_upper_canine_l": "left upper canine",
+		"t_upper_canine_r": "right upper canine",
+		"t_upper_first_molar_tooth_l": "left upper first molar tooth",
+		"t_upper_first_molar_tooth_r": "right upper first molar tooth",
+		"t_upper_first_premolar_l": "left upper first premolar",
+		"t_upper_first_premolar_r": "right upper first premolar",
+		"t_upper_lateral_incisor_l": "left upper lateral incisor",
+		"t_upper_lateral_incisor_r": "right upper lateral incisor",
+		"t_upper_medial_incisor_l": "left upper medial incisor",
+		"t_upper_medial_incisor_r": "right upper medial incisor",
+		"t_upper_second_molar_tooth_l": "left upper second molar tooth",
+		"t_upper_second_molar_tooth_r": "right upper second molar tooth",
+		"t_upper_second_premolar_l": "left upper second premolar",
+		"t_upper_second_premolar_r": "right upper second premolar"
+	}
+}

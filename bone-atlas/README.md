@@ -11,14 +11,14 @@ Made by [@samplesize_1](https://www.instagram.com/samplesize_1/) to learn all 20
 - All 206 bones of the adult skeleton on a 3D model you can rotate and zoom
 - Two levels: the 60 bone names (bones of the same kind share one name), or all 206 bones one by one
 - The whole body or one region at a time: head, torso, arm, hand, leg or foot
-- **Study**: step through the bones with the arrows, or click any bone to see its name
-- **Practice**: find each bone; misses come back a few questions later until you get them right
+- **Explore**: step through the bones with the arrows, or click any bone to see its name
+- **Learn**: find each bone; a miss comes back a few questions later, and once more after that
 - **Test**: every bone once, timed, no help, with your best score saved
-- **Name it**: Practice and Test can also ask the other way round. One piece is shown on its own and you type its name: clues in Practice (its length, its first letter, then the name), close spellings count. Wide screens start on it, phones on Find it; the Questions switch in Settings changes it
+- **Name it**: Learn and Test can also ask the other way round. One piece is shown on its own and you type its name: in Learn a name that is new to you is shown to copy and comes back with less help each time (its first letter and length, then its length, then nothing), and close spellings count. Wide screens start on it, phones on Find it; the Questions switch in Settings changes it
 - Hints on or off: everyday names like "Patella (kneecap)", or technical names only
 - X-ray and peel modes to reach bones hidden inside others
 - Voice commands to zoom ("left foot", "spine", "whole body") in Chrome, Edge and Safari
-- English, French, Spanish, Portuguese (Brazil) and German, plus Latin: the official Latin bone names (Terminologia Anatomica) with the interface in English
+- English, French, Spanish, Portuguese (Brazil), German, Italian, Dutch, Polish, Russian and Ukrainian, plus Latin: the official Latin bone names (Terminologia Anatomica) with the interface in English
 - Progress and best scores stay in your browser: no account, nothing is sent anywhere
 
 ## Files
@@ -29,7 +29,7 @@ This atlas is one folder of [Anatomy Atlas](../README.md) and runs on the engine
 | --- | --- |
 | `index.html` | The page, and the settings that make it this atlas (zoom areas, colours, voice words) |
 | `data.js` | Everything the atlas teaches, in English: regions, names, notes, and its own words |
-| `lang/<code>.json` | The atlas in French, Spanish, Portuguese and German, and its names in Latin |
+| `lang/<code>.json` | The atlas in 25 other languages, its words and names (in Hindi, Bengali, Urdu, Arabic, Persian and Hebrew the names stay English, with everyday names as hints; Arabic, Persian, Hebrew and Urdu laid out right to left), and its names in Latin |
 | `skeleton.glb` | The 3D skeleton |
 
 ## Licences and credits

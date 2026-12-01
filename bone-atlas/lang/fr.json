@@ -2,6 +2,7 @@
 	"ui": {
 		"canvas_aria": "Squelette 3D. Faites glisser pour pivoter, faites défiler ou pincez pour zoomer, cliquez sur un os pour le sélectionner.",
 		"loading_name": "Squelette",
+		"sub": "Apprenez tous les os du corps",
 		"review_hint": "Cliquez sur un os pour voir son nom.",
 		"voice_title": "Commandes vocales (V), en anglais uniquement. Dites une zone, par exemple « left foot », « spine » ou « whole body ».",
 		"left_title": "La gauche du squelette lui-même",
@@ -14,6 +15,8 @@
 		"bones": "Os",
 		"set_names": "60 noms",
 		"set_all": "Les 206",
+		"set_hint_names": "Les 60 noms d’os différents. Un nom que plusieurs os partagent (côtes, vertèbres, phalanges, un gauche et un droit) n’est demandé qu’une fois.",
+		"set_hint_all": "Les 206 os un par un : chaque côte, chaque vertèbre et chaque phalange, à gauche et à droite.",
 		"find_bone": "Trouver un os",
 		"search_ph": "ex. : hamatum, 7e côte, T4",
 		"what_all": "Passer aux 206 os",
@@ -50,7 +53,7 @@
 		"hints_hint_off": "Noms techniques uniquement, comme « Patella » et « Phalange distale du 5e orteil ». Les doigts et les orteils sont numérotés à partir du pouce et du gros orteil (1er).",
 		"toast_hints_off": "Indices désactivés : noms techniques uniquement",
 		"peel_on": "Masquage activé : cliquer sur un os le masque.",
-		"keys_common": "<kbd>1</kbd>–<kbd>0</kbd> zoom (encore pour la gauche, puis la droite) · <kbd>Échap</kbd> dézoomer · <kbd>V</kbd> commandes vocales (en anglais) · <kbd>H</kbd> indices · <kbd>X</kbd> rayons X · <kbd>C</kbd> vue épurée · <kbd>R</kbd> recadrer"
+		"keys_common": "<kbd>1</kbd>–<kbd>0</kbd> zoom (encore pour la gauche, puis la droite) · <kbd>Échap</kbd> effacer la sélection, puis dézoomer · <kbd>V</kbd> commandes vocales (en anglais) · <kbd>H</kbd> indices · <kbd>X</kbd> rayons X · <kbd>C</kbd> vue épurée · <kbd>R</kbd> recadrer"
 	},
 	"units": {
 		"frontal": [

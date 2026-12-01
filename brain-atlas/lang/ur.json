@@ -1,0 +1,659 @@
+{
+	"ui": {
+		"canvas_aria": "3D دماغ۔ گھمانے کے لیے کھینچیں، زوم کے لیے اسکرول یا پنچ کریں، منتخب کرنے کے لیے دماغ کے کسی حصے پر کلک کریں۔",
+		"rail_aria": "دماغ کے حصے",
+		"loading_name": "دماغ",
+		"sub": "دماغ کا ہر حصہ سیکھیں",
+		"review_hint": "نام دیکھنے کے لیے کسی بھی حصے پر کلک کریں۔",
+		"voice_title": "صوتی احکام (V)، صرف انگریزی میں۔ کسی حصے یا منظر کا نام لیں، جیسے “cerebellum”، “deep structures”، “ventricles” یا “whole brain”۔",
+		"left_title": "دماغ کا اپنا بایاں نصف",
+		"right_title": "دماغ کا اپنا دایاں نصف",
+		"look_left_title": "دماغ کی بائیں طرف دیکھیں",
+		"look_right_title": "دماغ کی دائیں طرف دیکھیں",
+		"xray_title": "دماغ کے آر پار دیکھیں اور نیچے والے حصوں پر کلک کریں (X)",
+		"peel_title": "کسی حصے کو چھپا کر اس کے نیچے دیکھنے کے لیے اس پر کلک کریں۔ Shift-کلک بھی یہی کرتا ہے۔",
+		"bones_title": "",
+		"view_hint_narrow": "زوم ایک حصہ الگ سے دکھاتا ہے، دماغ کے خاکے کے اندر؛ کوئز جاری رہتا ہے۔ ایکسرے سے نیچے والے حصوں کو چھو سکتے ہیں۔",
+		"bones": "حصے",
+		"set_names": "اہم 46",
+		"set_all": "تمام 114",
+		"set_hint_names": "دماغ کے وہ 46 حصے جو اناٹومی کے ابتدائی کورس میں جاننے ہوتے ہیں: lobes اور نشانیاں، subcortical ساختیں، diencephalon، brainstem، cerebellum اور ventricles۔",
+		"set_hint_all": "ماڈل کا ہر حصہ، کل 114: ہر gyrus اور sulcus، cerebellum کے حصے اور بہت کچھ۔",
+		"find_bone": "حصہ تلاش کریں",
+		"search_ph": "مثلاً thalamus، motor cortex، Broca",
+		"what_all": "تمام 114 پر جانے",
+		"what_names": "اہم 46 پر جانے",
+		"ctx_tooth": "",
+		"ctx_cartilage": "",
+		"ctx_disc": "",
+		"ctx_bone": "{name}",
+		"ctx_other": "یہ دماغ کے حصوں میں سے نہیں۔",
+		"thats_the_reveal": "یہ {name} ہے۔ چمکتے حصے پر کلک کریں۔",
+		"show_hidden": {
+			"one": "{n} چھپا حصہ دکھائیں",
+			"other": "{n} چھپے حصے دکھائیں"
+		},
+		"zoom_key1_title": "کی 1۔ Esc بھی پورے دماغ پر واپس لاتا ہے۔",
+		"zoom_all": "پورا دماغ",
+		"zoom_brainstem": "Brainstem",
+		"zoom_cerebellum": "Cerebellum",
+		"zoom_frontal": "Frontal lobe",
+		"zoom_parietal": "Parietal lobe",
+		"zoom_temporal": "Temporal lobe",
+		"zoom_occipital": "Occipital lobe",
+		"voice_listening": "سن رہا ہوں… کہیں “cerebellum”، “deep structures”، “ventricles”، “whole brain”",
+		"study_none": "کسی بھی حصے پر کلک کریں",
+		"study_meta": "{n} میں سے {i} · آگے بڑھنے کو ← →، یا کسی بھی حصے پر کلک کریں",
+		"no_bones": "اس انتخاب میں کوئی حصہ نہیں",
+		"reveal_eyebrow": "یہ رہا۔ چمکتے حصے پر کلک کریں",
+		"rail_title": "ایک وقت میں ایک حصہ پڑھیں",
+		"whole_body": "پورا دماغ",
+		"hint_study": "تیروں سے ہر حصے پر جائیں یا نام اور کام دیکھنے کے لیے کسی بھی حصے پر کلک کریں۔ کوئی اسکور نہیں۔",
+		"hint_practice": "ہر حصہ تلاش کریں۔ غلطیاں چند سوالوں بعد واپس آتی ہیں جب تک درست نہ ہوں۔",
+		"hint_test": "ہر حصہ ایک بار، وقت کے ساتھ، بغیر مدد۔ آپ کا بہترین اسکور اس براؤزر میں محفوظ ہوتا ہے۔",
+		"hints_hint_on": "ناموں کے ساتھ یہ بھی کہ حصہ کیا کرتا ہے یا کس نام سے جانا جاتا ہے، جیسے “Precentral gyrus (primary motor cortex)” اور “Hippocampus (یادداشت)”۔",
+		"hints_hint_off": "صرف تشریحی نام، جیسے “Precentral gyrus” اور “Hippocampus”۔",
+		"keys_common": "<kbd>1</kbd>–<kbd>8</kbd> زوم (بائیں کے لیے دوبارہ، پھر دائیں) · <kbd>Esc</kbd> انتخاب ہٹائیں، پھر پورا دماغ · <kbd>V</kbd> صوتی احکام · <kbd>H</kbd> اشارے · <kbd>X</kbd> ایکسرے · <kbd>C</kbd> صاف منظر · <kbd>R</kbd> منظر ری سیٹ",
+		"peel_on": "پرت ہٹانے کا موڈ آن: حصے پر کلک کرنے سے وہ چھپ جاتا ہے۔",
+		"trained": "جاننے کی بات:",
+		"zoom_cortex": "Cortex",
+		"zoom_subcortical": "Subcortical",
+		"zoom_dience": "Diencephalon",
+		"zoom_ventricles": "Ventricles",
+		"zoom_deep": "گہری ساختیں"
+	},
+	"units": {
+		"sfg": [
+			"Superior frontal gyrus"
+		],
+		"mfg": [
+			"Middle frontal gyrus"
+		],
+		"ifg_operc": [
+			"Inferior frontal gyrus, opercular part (Broca's area)",
+			"Inferior frontal gyrus, opercular part"
+		],
+		"ifg_tri": [
+			"Inferior frontal gyrus, triangular part (Broca's area)",
+			"Inferior frontal gyrus, triangular part"
+		],
+		"ifg_orb": [
+			"Inferior frontal gyrus, orbital part"
+		],
+		"precentral": [
+			"Precentral gyrus (primary motor cortex)",
+			"Precentral gyrus"
+		],
+		"orbital_gyri": [
+			"Orbital gyri"
+		],
+		"frontomarginal": [
+			"Frontomarginal gyrus"
+		],
+		"frontopolar": [
+			"Transverse frontopolar gyri"
+		],
+		"gyrus_rectus": [
+			"Gyrus rectus (straight gyrus)",
+			"Gyrus rectus"
+		],
+		"paracentral": [
+			"Paracentral lobule"
+		],
+		"sfs": [
+			"Superior frontal sulcus"
+		],
+		"ifs": [
+			"Inferior frontal sulcus"
+		],
+		"precentral_s": [
+			"Precentral sulcus"
+		],
+		"olfactory_s": [
+			"Olfactory sulcus"
+		],
+		"orbital_s": [
+			"Orbital sulci"
+		],
+		"lat_orbital_s": [
+			"Lateral orbital sulcus"
+		],
+		"mfs": [
+			"Middle frontal sulcus"
+		],
+		"postcentral": [
+			"Postcentral gyrus (primary somatosensory cortex)",
+			"Postcentral gyrus"
+		],
+		"spl": [
+			"Superior parietal lobule"
+		],
+		"supramarginal": [
+			"Supramarginal gyrus"
+		],
+		"angular": [
+			"Angular gyrus"
+		],
+		"precuneus": [
+			"Precuneus"
+		],
+		"subcentral": [
+			"Subcentral gyrus"
+		],
+		"postcentral_s": [
+			"Postcentral sulcus"
+		],
+		"intraparietal_s": [
+			"Intraparietal sulcus"
+		],
+		"subparietal_s": [
+			"Subparietal sulcus"
+		],
+		"stg": [
+			"Superior temporal gyrus"
+		],
+		"mtg": [
+			"Middle temporal gyrus"
+		],
+		"itg": [
+			"Inferior temporal gyrus"
+		],
+		"temporal_pole": [
+			"Temporal pole"
+		],
+		"heschl": [
+			"Transverse temporal gyri (primary auditory cortex)",
+			"Transverse temporal gyri"
+		],
+		"planum_temporale": [
+			"Planum temporale (Wernicke's area کا حصہ)",
+			"Planum temporale"
+		],
+		"fusiform": [
+			"Fusiform gyrus (lateral occipitotemporal gyrus)",
+			"Fusiform gyrus"
+		],
+		"sts": [
+			"Superior temporal sulcus"
+		],
+		"its": [
+			"Inferior temporal sulcus"
+		],
+		"occipitotemporal_s": [
+			"Occipitotemporal sulcus"
+		],
+		"collateral_s": [
+			"Collateral sulcus"
+		],
+		"cuneus": [
+			"Cuneus"
+		],
+		"lingual": [
+			"Lingual gyrus"
+		],
+		"sog": [
+			"Superior occipital gyrus"
+		],
+		"mog": [
+			"Middle occipital gyrus (lateral occipital gyrus)",
+			"Middle occipital gyrus"
+		],
+		"iog": [
+			"Inferior occipital gyrus"
+		],
+		"occipital_pole": [
+			"Occipital pole"
+		],
+		"calcarine": [
+			"Calcarine sulcus (primary visual cortex)",
+			"Calcarine sulcus"
+		],
+		"lunate_s": [
+			"Lunate sulcus"
+		],
+		"ant_occ_s": [
+			"Anterior occipital sulcus"
+		],
+		"post_trans_coll_s": [
+			"Posterior transverse collateral sulcus"
+		],
+		"insula": [
+			"Insula (insular cortex)",
+			"Insula"
+		],
+		"cingulate": [
+			"Cingulate gyrus"
+		],
+		"marginal_s": [
+			"Marginal sulcus (cingulate sulcus کا حصہ)",
+			"Marginal sulcus"
+		],
+		"parahippocampal": [
+			"Parahippocampal gyrus"
+		],
+		"central_s": [
+			"Central sulcus"
+		],
+		"lat_s_post": [
+			"Lateral sulcus, posterior ramus"
+		],
+		"lat_s_asc": [
+			"Lateral sulcus, ascending ramus"
+		],
+		"lat_s_hor": [
+			"Lateral sulcus, horizontal ramus"
+		],
+		"parieto_occ_s": [
+			"Parieto-occipital sulcus"
+		],
+		"caudate": [
+			"Caudate nucleus (basal nuclei)",
+			"Caudate nucleus"
+		],
+		"putamen": [
+			"Putamen (basal nuclei)",
+			"Putamen"
+		],
+		"globus_pallidus": [
+			"Globus pallidus (basal nuclei)",
+			"Globus pallidus"
+		],
+		"hippocampus": [
+			"Hippocampus (یادداشت)",
+			"Hippocampus"
+		],
+		"amygdala": [
+			"Amygdala (خوف اور جذبات)",
+			"Amygdala"
+		],
+		"fornix": [
+			"Fornix"
+		],
+		"stria_terminalis": [
+			"Stria terminalis"
+		],
+		"septal_nuclei": [
+			"Septal nuclei"
+		],
+		"thalamus": [
+			"Thalamus (کارٹیکس تک اشارے پہنچاتا ہے)",
+			"Thalamus"
+		],
+		"hypothalamus": [
+			"Hypothalamus"
+		],
+		"mammillary": [
+			"Mammillary body"
+		],
+		"lgn": [
+			"Lateral geniculate body (بینائی کا ریلے)",
+			"Lateral geniculate body"
+		],
+		"mgn": [
+			"Medial geniculate body (سننے کا ریلے)",
+			"Medial geniculate body"
+		],
+		"habenula": [
+			"Habenula"
+		],
+		"pineal": [
+			"Pineal gland (melatonin)",
+			"Pineal gland"
+		],
+		"adenohypophysis": [
+			"Anterior pituitary (adenohypophysis)",
+			"Anterior pituitary"
+		],
+		"neurohypophysis": [
+			"Posterior pituitary (neurohypophysis)",
+			"Posterior pituitary"
+		],
+		"optic_chiasm": [
+			"Optic chiasm"
+		],
+		"optic_tract": [
+			"Optic tract"
+		],
+		"corpus_callosum": [
+			"Corpus callosum (دونوں نصف کروں کو جوڑتا ہے)",
+			"Corpus callosum"
+		],
+		"ant_commissure": [
+			"Anterior commissure"
+		],
+		"post_commissure": [
+			"Posterior commissure"
+		],
+		"lateral_ventricle": [
+			"Lateral ventricle"
+		],
+		"third_ventricle": [
+			"Third ventricle"
+		],
+		"aqueduct": [
+			"Cerebral aqueduct (aqueduct of the midbrain)",
+			"Cerebral aqueduct"
+		],
+		"fourth_ventricle": [
+			"Fourth ventricle"
+		],
+		"choroid_plexus": [
+			"Choroid plexus (دماغی و نخاعی مائع بناتا ہے)",
+			"Choroid plexus"
+		],
+		"septum_pellucidum": [
+			"Septum pellucidum"
+		],
+		"midbrain_tegmentum": [
+			"Midbrain tegmentum"
+		],
+		"crus_cerebri": [
+			"Cerebral peduncle (crus cerebri)",
+			"Cerebral peduncle"
+		],
+		"sup_colliculus": [
+			"Superior colliculus (بینائی کے اضطراری عمل)",
+			"Superior colliculus"
+		],
+		"inf_colliculus": [
+			"Inferior colliculus (سننے کا ریلے)",
+			"Inferior colliculus"
+		],
+		"red_nucleus": [
+			"Red nucleus"
+		],
+		"pons": [
+			"Pons"
+		],
+		"medulla": [
+			"Medulla oblongata (سانس اور دل کی دھڑکن)",
+			"Medulla oblongata"
+		],
+		"pyramid": [
+			"Pyramid (حرکت کا راستہ)",
+			"Pyramid"
+		],
+		"olive": [
+			"Olive"
+		],
+		"lingula": [
+			"Lingula"
+		],
+		"central_lobule": [
+			"Central lobule"
+		],
+		"culmen": [
+			"Culmen"
+		],
+		"declive": [
+			"Declive"
+		],
+		"folium": [
+			"Folium of vermis"
+		],
+		"tuber": [
+			"Tuber of vermis"
+		],
+		"pyramis": [
+			"Pyramis of vermis"
+		],
+		"uvula": [
+			"Uvula of vermis"
+		],
+		"nodule": [
+			"Nodule of vermis"
+		],
+		"wing_central": [
+			"Wing of central lobule"
+		],
+		"ant_quadrangular": [
+			"Anterior quadrangular lobule"
+		],
+		"post_quadrangular": [
+			"Posterior quadrangular lobule"
+		],
+		"sup_semilunar": [
+			"Superior semilunar lobule"
+		],
+		"inf_semilunar": [
+			"Inferior semilunar lobule"
+		],
+		"gracile_lobule": [
+			"Gracile lobule"
+		],
+		"biventral": [
+			"Biventral lobule"
+		],
+		"tonsil": [
+			"Cerebellar tonsil"
+		],
+		"flocculus": [
+			"Flocculus"
+		],
+		"sup_cerebellar_peduncle": [
+			"Superior cerebellar peduncle"
+		],
+		"flocculus_peduncle": [
+			"Peduncle of flocculus"
+		]
+	},
+	"groups": {
+		"frontal_lobe": [
+			"Frontal lobe (منصوبہ بندی، حرکت، گویائی)",
+			"Frontal lobe"
+		],
+		"parietal_lobe": [
+			"Parietal lobe (لمس اور جگہ کا احساس)",
+			"Parietal lobe"
+		],
+		"temporal_lobe": [
+			"Temporal lobe (سننا، یادداشت، زبان)",
+			"Temporal lobe"
+		],
+		"occipital_lobe": [
+			"Occipital lobe (بینائی)",
+			"Occipital lobe"
+		],
+		"insula": [
+			"Insula (insular cortex)",
+			"Insula"
+		],
+		"precentral": [
+			"Precentral gyrus (primary motor cortex)",
+			"Precentral gyrus"
+		],
+		"postcentral": [
+			"Postcentral gyrus (primary somatosensory cortex)",
+			"Postcentral gyrus"
+		],
+		"broca": [
+			"Broca's area (بولنا)",
+			"Broca's area"
+		],
+		"heschl": [
+			"Transverse temporal gyri (primary auditory cortex)",
+			"Transverse temporal gyri"
+		],
+		"calcarine": [
+			"Calcarine sulcus (primary visual cortex)",
+			"Calcarine sulcus"
+		],
+		"cingulate": [
+			"Cingulate gyrus"
+		],
+		"parahippocampal": [
+			"Parahippocampal gyrus"
+		],
+		"central_s": [
+			"Central sulcus"
+		],
+		"lateral_s": [
+			"Lateral sulcus (Sylvian fissure)",
+			"Lateral sulcus"
+		],
+		"parieto_occ_s": [
+			"Parieto-occipital sulcus"
+		],
+		"caudate": [
+			"Caudate nucleus (basal nuclei)",
+			"Caudate nucleus"
+		],
+		"putamen": [
+			"Putamen (basal nuclei)",
+			"Putamen"
+		],
+		"globus_pallidus": [
+			"Globus pallidus (basal nuclei)",
+			"Globus pallidus"
+		],
+		"hippocampus": [
+			"Hippocampus (یادداشت)",
+			"Hippocampus"
+		],
+		"amygdala": [
+			"Amygdala (خوف اور جذبات)",
+			"Amygdala"
+		],
+		"fornix": [
+			"Fornix"
+		],
+		"thalamus": [
+			"Thalamus (کارٹیکس تک اشارے پہنچاتا ہے)",
+			"Thalamus"
+		],
+		"hypothalamus": [
+			"Hypothalamus (بھوک، پیاس، درجۂ حرارت، ہارمون)",
+			"Hypothalamus"
+		],
+		"mammillary": [
+			"Mammillary body"
+		],
+		"pineal": [
+			"Pineal gland (melatonin)",
+			"Pineal gland"
+		],
+		"pituitary": [
+			"Pituitary gland (ماسٹر غدود)",
+			"Pituitary gland"
+		],
+		"optic_chiasm": [
+			"Optic chiasm"
+		],
+		"optic_tract": [
+			"Optic tract"
+		],
+		"corpus_callosum": [
+			"Corpus callosum (دونوں نصف کروں کو جوڑتا ہے)",
+			"Corpus callosum"
+		],
+		"septum_pellucidum": [
+			"Septum pellucidum"
+		],
+		"lateral_ventricle": [
+			"Lateral ventricle"
+		],
+		"third_ventricle": [
+			"Third ventricle"
+		],
+		"aqueduct": [
+			"Cerebral aqueduct"
+		],
+		"fourth_ventricle": [
+			"Fourth ventricle"
+		],
+		"choroid_plexus": [
+			"Choroid plexus (دماغی و نخاعی مائع بناتا ہے)",
+			"Choroid plexus"
+		],
+		"midbrain": [
+			"Midbrain"
+		],
+		"cerebral_peduncle": [
+			"Cerebral peduncle"
+		],
+		"sup_colliculus": [
+			"Superior colliculus (بینائی کے اضطراری عمل)",
+			"Superior colliculus"
+		],
+		"inf_colliculus": [
+			"Inferior colliculus (سننے کا ریلے)",
+			"Inferior colliculus"
+		],
+		"pons": [
+			"Pons"
+		],
+		"medulla": [
+			"Medulla oblongata (سانس اور دل کی دھڑکن)",
+			"Medulla oblongata"
+		],
+		"pyramid": [
+			"Pyramid (حرکت کا راستہ)",
+			"Pyramid"
+		],
+		"olive": [
+			"Olive"
+		],
+		"vermis": [
+			"Vermis"
+		],
+		"cerebellar_hemisphere": [
+			"Cerebellar hemisphere"
+		],
+		"sup_cerebellar_peduncle": [
+			"Superior cerebellar peduncle"
+		],
+		"stria_terminalis": [
+			"Stria terminalis"
+		],
+		"septal_nuclei": [
+			"Septal nuclei"
+		],
+		"habenula": [
+			"Habenula"
+		],
+		"ant_commissure": [
+			"Anterior commissure"
+		],
+		"post_commissure": [
+			"Posterior commissure"
+		],
+		"marginal_s": [
+			"Marginal sulcus"
+		],
+		"flocculus_peduncle": [
+			"Peduncle of flocculus"
+		]
+	},
+	"regions": {
+		"cortex": "Cerebral cortex",
+		"subcortical": "Subcortical ساختیں",
+		"dience": "Diencephalon",
+		"brainstem": "Brainstem",
+		"cerebellum": "Cerebellum",
+		"ventricles": "Ventricles"
+	},
+	"subs": {
+		"frontal": "Frontal lobe",
+		"parietal": "Parietal lobe",
+		"temporal": "Temporal lobe",
+		"occipital": "Occipital lobe",
+		"insula": "Insula",
+		"limbic": "Limbic lobe",
+		"sulci": "اہم sulci",
+		"basal": "Basal nuclei",
+		"limbicdeep": "Limbic ساختیں",
+		"white": "Commissures",
+		"thalamus": "Thalamus",
+		"hypothalamus": "Hypothalamus اور pituitary",
+		"epithalamus": "Epithalamus",
+		"optic": "Optic chiasm اور tracts",
+		"midbrain": "Midbrain",
+		"pons": "Pons",
+		"medulla": "Medulla",
+		"vermis": "Vermis",
+		"hemisphere": "نصف کرے",
+		"peduncles": "Peduncles"
+	},
+	"tips": {},
+	"context": {}
+}

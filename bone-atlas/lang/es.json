@@ -2,6 +2,7 @@
 	"ui": {
 		"canvas_aria": "Esqueleto 3D. Arrastra para girar, desplázate o pellizca para hacer zoom y haz clic en un hueso para seleccionarlo.",
 		"loading_name": "Esqueleto",
+		"sub": "Aprende todos los huesos del cuerpo",
 		"review_hint": "Haz clic en cualquier hueso para ver su nombre.",
 		"voice_title": "Comandos de voz (V), solo en inglés. Di una zona, como “left foot”, “spine” o “whole body”.",
 		"left_title": "El lado izquierdo del propio esqueleto",
@@ -14,6 +15,8 @@
 		"bones": "Huesos",
 		"set_names": "60 nombres",
 		"set_all": "Los 206",
+		"set_hint_names": "Los 60 nombres de hueso distintos. Un nombre que comparten varios huesos (costillas, vértebras, falanges, uno izquierdo y uno derecho) se pregunta una sola vez.",
+		"set_hint_all": "Los 206 huesos uno por uno: cada costilla, cada vértebra y cada falange, a izquierda y derecha.",
 		"find_bone": "Buscar un hueso",
 		"search_ph": "p. ej.: ganchoso, 7.ª costilla, T4",
 		"what_all": "Cambiar a los 206 huesos",
@@ -50,7 +53,7 @@
 		"hints_hint_off": "Solo nombres técnicos, como “Patela” y “Falange distal del 5.º dedo del pie”. Los dedos se numeran desde el pulgar y el dedo gordo (1.º).",
 		"toast_hints_off": "Pistas desactivadas: solo nombres técnicos",
 		"peel_on": "Ocultar activado: al hacer clic en un hueso, se oculta.",
-		"keys_common": "<kbd>1</kbd>–<kbd>0</kbd> zoom (otra vez para la izquierda y luego la derecha) · <kbd>Esc</kbd> alejar · <kbd>V</kbd> comandos de voz (en inglés) · <kbd>H</kbd> pistas · <kbd>X</kbd> rayos X · <kbd>C</kbd> vista limpia · <kbd>R</kbd> reencuadrar"
+		"keys_common": "<kbd>1</kbd>–<kbd>0</kbd> zoom (otra vez para la izquierda y luego la derecha) · <kbd>Esc</kbd> quitar selección, luego alejar · <kbd>V</kbd> comandos de voz (en inglés) · <kbd>H</kbd> pistas · <kbd>X</kbd> rayos X · <kbd>C</kbd> vista limpia · <kbd>R</kbd> reencuadrar"
 	},
 	"units": {
 		"frontal": [

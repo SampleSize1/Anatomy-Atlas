@@ -10,12 +10,13 @@ Learn the teeth on an interactive 3D model: the 28 permanent teeth by name and b
 
 - The 14 kinds of tooth, upper and lower (central and lateral incisor, canine, first and second premolar, first and second molar; either side counts), or all 28 teeth one by one with their side ("upper right first molar")
 - The whole mouth or one part at a time: upper or lower jaw, front teeth (incisors and canines) or back teeth (premolars and molars), one side at a time
-- **Study** each tooth's name, its FDI, Universal and Palmer numbers, when it erupts, its cusps and roots, and what matters in the clinic
-- **Practice**: find each tooth; misses come back a few questions later until you get them right
+- **Explore** each tooth's name, its FDI, Universal and Palmer numbers, when it erupts, its cusps and roots, and what matters in the clinic
+- **Learn**: find each tooth; a miss comes back a few questions later, and once more after that
 - **Test**: every tooth once, timed, no help, with your best score saved
-- **Name it**: Practice and Test can also ask the other way round. One piece is shown on its own and you type its name: clues in Practice (its length, its first letter, then the name), close spellings count. Wide screens start on it, phones on Find it; the Questions switch in Settings changes it
+- **Name it**: Learn and Test can also ask the other way round. One piece is shown on its own and you type its name: in Learn a name that is new to you is shown to copy and comes back with less help each time (its first letter and length, then its length, then nothing), and close spellings count. Wide screens start on it, phones on Find it; the Questions switch in Settings changes it
 - The skull as a see-through frame, so the back teeth can be found behind the cheekbone; clicking a bone names it
 - Hints on or off: names with the numbers and what the tooth does ("Upper right canine (13 · #6, eye tooth)") or names only
+- The names in Latin too, as in Terminologia Anatomica (the language menu), with the English name as the hint and the rest of the page in English. Typed answers count in Latin or English
 - Esc clears the selection; X-ray and peel modes reach a tooth behind another
 - Voice commands ("upper jaw", "lower left", "front teeth", "whole mouth") in Chrome, Edge and Safari
 - Progress and best scores stay in your browser: no account, nothing is sent anywhere
@@ -30,7 +31,7 @@ This atlas is one folder of [Anatomy Atlas](../README.md) and runs on the engine
 | --- | --- |
 | `index.html` | The page, and the settings that make it this atlas (zoom areas, colours, voice words) |
 | `data.js` | Everything the atlas teaches, in English: regions, names, notes |
-| `lang/<code>.json` | The atlas in 17 other languages: its words and the tooth names (the study notes stay English) |
+| `lang/<code>.json` | The atlas in 25 other languages (Arabic, Persian, Hebrew and Urdu laid out right to left): its words and the tooth names (the study notes stay English); `la.json`, the tooth names in Latin |
 | `teeth.glb` | The 3D model: the 28 teeth and the bones of the skull |
 
 ## Licences and credits

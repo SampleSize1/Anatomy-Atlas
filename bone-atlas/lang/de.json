@@ -2,6 +2,7 @@
 	"ui": {
 		"canvas_aria": "3D-Skelett. Zum Drehen ziehen, zum Zoomen scrollen oder mit zwei Fingern ziehen, zum Auswählen auf einen Knochen klicken.",
 		"loading_name": "Skelett",
+		"sub": "Lerne alle Knochen des Körpers",
 		"review_hint": "Klicke auf einen Knochen, um seinen Namen zu sehen.",
 		"voice_title": "Sprachbefehle (V), nur auf Englisch. Sag einen Bereich, z. B. „left foot“, „spine“ oder „whole body“.",
 		"left_title": "Die linke Seite des Skeletts selbst",
@@ -14,6 +15,8 @@
 		"bones": "Knochen",
 		"set_names": "60 Namen",
 		"set_all": "Alle 206",
+		"set_hint_names": "Die 60 verschiedenen Knochennamen. Ein Name, den sich mehrere Knochen teilen (Rippen, Wirbel, Fingerknochen, ein linker und ein rechter), wird nur einmal gefragt.",
+		"set_hint_all": "Alle 206 Knochen einzeln: jede Rippe, jeder Wirbel und jeder Fingerknochen, links und rechts.",
 		"find_bone": "Knochen suchen",
 		"search_ph": "z. B. Hakenbein, 7. Rippe, Th4",
 		"what_all": "Der Wechsel zu allen 206 Knochen",
@@ -50,7 +53,7 @@
 		"hints_hint_off": "Nur Fachbegriffe, z. B. „Patella“ und „Phalanx distalis, 5. Zehe“. Finger und Zehen werden ab Daumen und Großzehe gezählt (1.).",
 		"toast_hints_off": "Hinweise aus: nur Fachbegriffe",
 		"peel_on": "Ausblenden an: Ein Klick auf einen Knochen blendet ihn aus.",
-		"keys_common": "<kbd>1</kbd>–<kbd>0</kbd> Zoom (nochmal für links, dann rechts) · <kbd>Esc</kbd> herauszoomen · <kbd>V</kbd> Sprachbefehle (auf Englisch) · <kbd>H</kbd> Hinweise · <kbd>X</kbd> Röntgen · <kbd>C</kbd> klare Ansicht · <kbd>R</kbd> zentrieren"
+		"keys_common": "<kbd>1</kbd>–<kbd>0</kbd> Zoom (nochmal für links, dann rechts) · <kbd>Esc</kbd> Auswahl aufheben, dann herauszoomen · <kbd>V</kbd> Sprachbefehle (auf Englisch) · <kbd>H</kbd> Hinweise · <kbd>X</kbd> Röntgen · <kbd>C</kbd> klare Ansicht · <kbd>R</kbd> zentrieren"
 	},
 	"units": {
 		"frontal": [

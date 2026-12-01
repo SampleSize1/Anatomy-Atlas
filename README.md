@@ -1,6 +1,6 @@
 # Anatomy Atlas
 
-Ten interactive 3D atlases for learning human anatomy: bones and their landmarks, muscles, ligaments, nerves, the heart and blood vessels, the lymphatic system, the organs, the brain and the teeth. Each one has a Study mode, a Practice mode that brings your misses back, and a timed Test, all in the browser, with no account.
+Ten interactive 3D atlases for learning human anatomy: bones and their landmarks, muscles, ligaments, nerves, the heart and blood vessels, the lymphatic system, the organs, the brain and the teeth. Each one has an Explore mode, a Learn mode that brings your misses back, and a timed Test, all in the browser, with no account.
 
 Made by [@samplesize_1](https://www.instagram.com/samplesize_1/). **Use them at [samplesize1.com/tools/anatomy](https://samplesize1.com/tools/anatomy/).**
 
@@ -18,6 +18,8 @@ Made by [@samplesize_1](https://www.instagram.com/samplesize_1/). **Use them at 
 | Tooth Atlas | The adult teeth, by name and number | [Open](https://samplesize1.com/tools/tooth-atlas/) | [`tooth-atlas/`](tooth-atlas/) |
 
 Each atlas's folder has its own README: what it covers, its files and where its 3D model comes from.
+
+Every atlas is in English and 23 more languages (the language menu on its page): Spanish, French, Portuguese, German, Italian, Dutch, Polish, Russian, Ukrainian, Japanese, Korean, Chinese (simplified and traditional), Turkish, Vietnamese, Indonesian, Swedish, Hungarian, Greek, Hindi, Hebrew, Arabic and Persian, with its names in Latin too. Hindi, Hebrew, Arabic and Persian keep the English names, as their medical schools teach them, with the interface and the everyday hints in the language; Hebrew, Arabic and Persian are laid out right to left.
 
 ## Run them yourself
 
@@ -37,13 +39,14 @@ Every atlas runs on one engine. An atlas's folder holds only what makes it that 
 
 | Shared file | What it is |
 | --- | --- |
-| `atlas-engine/atlas.js` | The atlas engine: the 3D view, Study, Practice and Test, zooming, X-ray, voice commands |
+| `atlas-engine/atlas.js` | The atlas engine: the 3D view, Explore, Learn and Test, zooming, X-ray, voice commands |
 | `atlas-engine/answers.js` | Typed answers for "Name it" questions: which spellings count, and the hints |
 | `atlas-engine/atlas.css` | The styles |
 | `atlas-engine/text.js` | The words every atlas shares, in English; `atlas-engine/lang/<code>.json` has them in other languages |
 | `atlas-engine/three-bundle.js` | [three.js](https://threejs.org/) r169, bundled into one file |
 | `js/progress.js` | Saves progress and best scores in the browser (localStorage) |
 | `js/language.js` | Languages: picks one (a `?lang=` link, the one picked before, the browser's), the menu, and the text in it |
+| `js/sound.js` | The sounds (right and wrong answers, the end of a round…), made in the browser with Web Audio: no sound files |
 
 ## Licences and credits
 

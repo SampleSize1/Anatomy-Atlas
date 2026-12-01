@@ -2,6 +2,7 @@
 	"ui": {
 		"canvas_aria": "Esqueleto 3D. Arraste para girar, role ou faça pinça para dar zoom e clique em um osso para selecioná-lo.",
 		"loading_name": "Esqueleto",
+		"sub": "Aprenda todos os ossos do corpo",
 		"review_hint": "Clique em qualquer osso para ver o nome.",
 		"voice_title": "Comandos de voz (V), só em inglês. Diga uma área, como “left foot”, “spine” ou “whole body”.",
 		"left_title": "O lado esquerdo do próprio esqueleto",
@@ -14,6 +15,8 @@
 		"bones": "Ossos",
 		"set_names": "60 nomes",
 		"set_all": "Todos os 206",
+		"set_hint_names": "Os 60 nomes de osso diferentes. Um nome que vários ossos compartilham (costelas, vértebras, falanges, um esquerdo e um direito) é perguntado uma vez só.",
+		"set_hint_all": "Os 206 ossos um por um: cada costela, cada vértebra e cada falange, à esquerda e à direita.",
 		"find_bone": "Buscar um osso",
 		"search_ph": "ex.: hamato, 7ª costela, T4",
 		"what_all": "Mudar para os 206 ossos",
@@ -50,7 +53,7 @@
 		"hints_hint_off": "Só nomes técnicos, como “Patela” e “Falange distal do 5º dedo do pé”. Os dedos são numerados a partir do polegar e do dedão (1º).",
 		"toast_hints_off": "Dicas desativadas: só nomes técnicos",
 		"peel_on": "Ocultar ativado: clicar em um osso o esconde.",
-		"keys_common": "<kbd>1</kbd>–<kbd>0</kbd> zoom (de novo para a esquerda, depois a direita) · <kbd>Esc</kbd> afastar · <kbd>V</kbd> comandos de voz (em inglês) · <kbd>H</kbd> dicas · <kbd>X</kbd> raio-X · <kbd>C</kbd> visão limpa · <kbd>R</kbd> reenquadrar"
+		"keys_common": "<kbd>1</kbd>–<kbd>0</kbd> zoom (de novo para a esquerda, depois a direita) · <kbd>Esc</kbd> limpar seleção, depois afastar · <kbd>V</kbd> comandos de voz (em inglês) · <kbd>H</kbd> dicas · <kbd>X</kbd> raio-X · <kbd>C</kbd> visão limpa · <kbd>R</kbd> reenquadrar"
 	},
 	"units": {
 		"frontal": [

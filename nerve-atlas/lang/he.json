@@ -1,0 +1,1058 @@
+{
+	"ui": {
+		"canvas_aria": "עצבים בתלת־ממד. גררו כדי לסובב, גללו או צבטו כדי להגדיל, לחצו על עצב כדי לבחור בו.",
+		"loading_name": "עצבים",
+		"sub": "למדו כל עצב בגוף",
+		"review_hint": "לחצו על עצב כלשהו כדי לראות את שמו.",
+		"voice_title": "פקודות קוליות (V), באנגלית בלבד. אמרו אזור, כמו „left arm”,‏ „head”,‏ „spine” או „whole body”.",
+		"layer_2": "הכול",
+		"layer_3": "הכול",
+		"layer_1_title": "",
+		"layer_2_title": "",
+		"xray_title": "לראות דרך הכול וללחוץ על העצב שמתחת (X)",
+		"peel_title": "לחצו על עצב כדי להסתיר אותו ולראות מה עובר מתחתיו. Shift עם לחיצה עושה אותו דבר.",
+		"bones_title": "הצגה או הסתרה של השלד, המוח והאיברים שהעצבים עוברים דרכם (B)",
+		"view_hint_narrow": "הזום מזיז רק את המצלמה; החידון ממשיך. רנטגן מאפשר לגעת בעצב דרך כל מה שלפניו. מצב קילוף מסתיר את העצב שנוגעים בו.",
+		"bones": "עצבים",
+		"set_names": "עיקריים 50",
+		"set_all": "הכול 127",
+		"set_hint_names": "50 העצבים שקורסי אנטומיה מלמדים בשמם: 12 עצבי הגולגולת, המקלעות והעצבים הגדולים של הגפיים. כל ענף של עצב נחשב לעצב עצמו.",
+		"set_hint_all": "כל העצבים והענפים במודל, 127 בסך הכול, נשאלים אחד אחד.",
+		"find_bone": "חיפוש עצב",
+		"search_ph": "למשל vagus, sciatic, median",
+		"what_all": "מעבר לכל 127",
+		"what_names": "מעבר ל־50 העיקריים",
+		"ctx_cns": "זה ה־{name}. ב־Brain Atlas יש את חלקיו.",
+		"ctx_organ": "זה ה־{name}. הוא לא אחד מהעצבים.",
+		"ctx_other": "זה לא אחד מהעצבים.",
+		"thats_the_reveal": "זה ה־{name}. לחצו על העצב המואר.",
+		"zoom_spine": "עמוד השדרה",
+		"zoom_trunk": "גו",
+		"zoom_plexus": "מקלעת",
+		"zoom_thigh": "ירך ומפרק הירך",
+		"zoom_face": "פנים ולסת",
+		"one_plexus": [
+			"מקלעת שמאל",
+			"מקלעת ימין"
+		],
+		"voice_listening": "מקשיב… אמרו „left arm”,‏ „head”,‏ „spine”,‏ „whole body” (באנגלית)",
+		"study_meta": "{i} מתוך {n} · ← → למעבר, לחצו על עצב כלשהו, Esc לביטול",
+		"peek_meta": "לא בסט העיקריים: העבירו את „עצבים” להכול 127 כדי להישאל עליו · ← → חזרה לרשימה",
+		"no_bones": "אין עצבים בבחירה הזו",
+		"reveal_eyebrow": "הנה הוא. לחצו על העצב המואר",
+		"rail_title": "למדו אזור אחד בכל פעם",
+		"hint_study": "עברו על כל עצב עם החיצים, או לחצו על עצב כדי לראות את שמו, מאין הוא יוצא ומה הוא מעצבב. Esc מבטל את הבחירה. בלי נקודות.",
+		"hint_practice": "מצאו כל עצב. טעויות חוזרות אחרי כמה שאלות עד שתצליחו. העצבים דקים: אפשר ללחוץ מעט לצד עצב ועדיין לפגוע בו.",
+		"hint_test": "כל עצב פעם אחת, מול השעון, בלי עזרה. השיא שלכם נשמר בדפדפן הזה.",
+		"hints_hint_on": "השמות אומרים למה העצב משמש, כמו „Ulnar nerve (העצב של „המכה החשמלית” במרפק)” ו„Trochlear nerve (IV, מפנה את המבט למטה ופנימה)”.",
+		"hints_hint_off": "שמות אנטומיים בלבד, כמו „Ulnar nerve” ו„Trochlear nerve (IV)”.",
+		"keys_common": "<kbd>1</kbd>–<kbd>0</kbd> זום (שוב לשמאל, ואז לימין) · <kbd>Esc</kbd> ביטול הבחירה, ואז התרחקות · <kbd>V</kbd> פקודות קוליות · <kbd>H</kbd> רמזים · <kbd>X</kbd> רנטגן · <kbd>B</kbd> עצמות · <kbd>C</kbd> תצוגה נקייה · <kbd>R</kbd> איפוס התצוגה",
+		"peel_on": "מצב קילוף פועל: לחיצה על עצב מסתירה אותו.",
+		"layer_toast": [
+			"",
+			"",
+			""
+		],
+		"injury": "פגיעה:"
+	},
+	"units": {
+		"cn1": [
+			"Olfactory nerve (I, ריח)",
+			"Olfactory nerve (I)"
+		],
+		"cn2": [
+			"Optic nerve (II, ראייה)",
+			"Optic nerve (II)"
+		],
+		"cn3": [
+			"Oculomotor nerve (III, רוב תנועות העין)",
+			"Oculomotor nerve (III)"
+		],
+		"cn4": [
+			"Trochlear nerve (IV, מפנה את המבט למטה ופנימה)",
+			"Trochlear nerve (IV)"
+		],
+		"cn5": [
+			"Trigeminal nerve (V, גזע)",
+			"Trigeminal nerve (V)"
+		],
+		"cn5_sensory_root": [
+			"Sensory root of the trigeminal nerve",
+			"Sensory root of trigeminal nerve"
+		],
+		"cn5_motor_root": [
+			"Motor root of the trigeminal nerve",
+			"Motor root of trigeminal nerve"
+		],
+		"cn6": [
+			"Abducens nerve (VI, מפנה את המבט החוצה)",
+			"Abducens nerve (VI)"
+		],
+		"cn7": [
+			"Facial nerve (VII, גזע)",
+			"Facial nerve (VII)"
+		],
+		"chorda_tympani": [
+			"Chorda tympani (ענף הטעם של עצב הפנים)",
+			"Chorda tympani"
+		],
+		"cn8": [
+			"Vestibulocochlear nerve (VIII, גזע)",
+			"Vestibulocochlear nerve (VIII)"
+		],
+		"vestibular_n": [
+			"Vestibular nerve (שיווי משקל)",
+			"Vestibular nerve"
+		],
+		"cochlear_n": [
+			"Cochlear nerve (שמיעה)",
+			"Cochlear nerve"
+		],
+		"cn9": [
+			"Glossopharyngeal nerve (IX, הלוע והטעם בחלק האחורי של הלשון)",
+			"Glossopharyngeal nerve (IX)"
+		],
+		"cn10": [
+			"Vagus nerve (X, „העצב הנודד” אל הלב והמעיים)",
+			"Vagus nerve (X)"
+		],
+		"cn11": [
+			"Accessory nerve (XI, מרים את הכתפיים ומסובב את הראש)",
+			"Accessory nerve (XI)"
+		],
+		"cn12": [
+			"Hypoglossal nerve (XII, מניע את הלשון)",
+			"Hypoglossal nerve (XII)"
+		],
+		"ophthalmic_n": [
+			"Ophthalmic nerve (V1)",
+			"Ophthalmic nerve"
+		],
+		"maxillary_n": [
+			"Maxillary nerve (V2)",
+			"Maxillary nerve"
+		],
+		"meningeal_maxillary": [
+			"Meningeal branch of the maxillary nerve",
+			"Meningeal branch of maxillary nerve"
+		],
+		"mandibular_ant_div": [
+			"Anterior division of the mandibular nerve (אל שרירי הלעיסה)",
+			"Anterior division of mandibular nerve"
+		],
+		"mandibular_post_div": [
+			"Posterior division of the mandibular nerve (אל הלשון, השיניים והסנטר)",
+			"Posterior division of mandibular nerve"
+		],
+		"buccal_n": [
+			"Buccal nerve (לחי)",
+			"Buccal nerve"
+		],
+		"lingual_n": [
+			"Lingual nerve (תחושה בלשון)",
+			"Lingual nerve"
+		],
+		"inferior_alveolar": [
+			"Inferior alveolar nerve (השיניים התחתונות, „העצב של רופא השיניים”)",
+			"Inferior alveolar nerve"
+		],
+		"mental_n": [
+			"Mental nerve (הסנטר והשפה התחתונה)",
+			"Mental nerve"
+		],
+		"n_mylohyoid": [
+			"Nerve to the mylohyoid (רצפת הפה)",
+			"Nerve to mylohyoid"
+		],
+		"anterior_root": [
+			"Anterior roots of the spinal nerves (תנועה, יוצאים מחוט השדרה)",
+			"Anterior roots of spinal nerves"
+		],
+		"posterior_root": [
+			"Posterior roots of the spinal nerves (תחושה, נכנסים לחוט השדרה)",
+			"Posterior roots of spinal nerves"
+		],
+		"cauda_equina": [
+			"Cauda equina („זנב הסוס” של שורשים מתחת לחוט השדרה)",
+			"Cauda equina"
+		],
+		"intercostal_nn": [
+			"Intercostal nerves (בין הצלעות)",
+			"Intercostal nerves"
+		],
+		"sympathetic_trunk": [
+			"Sympathetic trunk"
+		],
+		"sympathetic_ganglia": [
+			"Ganglia of the sympathetic trunk (החרוזים שעל השרשרת)",
+			"Ganglia of sympathetic trunk"
+		],
+		"sympathetic_nn": [
+			"Sympathetic nerves (ענפים מהגזע)",
+			"Sympathetic nerves"
+		],
+		"iliohypogastric": [
+			"Iliohypogastric nerve (דופן הבטן התחתונה)",
+			"Iliohypogastric nerve"
+		],
+		"ilioinguinal": [
+			"Ilioinguinal nerve (מפשעה)",
+			"Ilioinguinal nerve"
+		],
+		"genitofemoral_n": [
+			"Genitofemoral nerve (גזע)",
+			"Genitofemoral nerve"
+		],
+		"genital_br": [
+			"Genital branch of the genitofemoral nerve",
+			"Genital branch of genitofemoral nerve"
+		],
+		"femoral_br_gf": [
+			"Femoral branch of the genitofemoral nerve (העור שמתחת לקפל המפשעה)",
+			"Femoral branch of genitofemoral nerve"
+		],
+		"pudendal": [
+			"Pudendal nerve (החיץ)",
+			"Pudendal nerve"
+		],
+		"bp_roots": [
+			"Roots of the brachial plexus (C5–T1)",
+			"Roots of brachial plexus"
+		],
+		"bp_sup_trunk": [
+			"Superior trunk of the brachial plexus (C5–C6)",
+			"Superior trunk of brachial plexus"
+		],
+		"bp_mid_trunk": [
+			"Middle trunk of the brachial plexus (C7)",
+			"Middle trunk of brachial plexus"
+		],
+		"bp_inf_trunk": [
+			"Inferior trunk of the brachial plexus (C8–T1)",
+			"Inferior trunk of brachial plexus"
+		],
+		"bp_sup_ant": [
+			"Anterior division of the superior trunk",
+			"Anterior division of superior trunk"
+		],
+		"bp_sup_post": [
+			"Posterior division of the superior trunk",
+			"Posterior division of superior trunk"
+		],
+		"bp_mid_ant": [
+			"Anterior division of the middle trunk",
+			"Anterior division of middle trunk"
+		],
+		"bp_mid_post": [
+			"Posterior division of the middle trunk",
+			"Posterior division of middle trunk"
+		],
+		"bp_inf_ant": [
+			"Anterior division of the inferior trunk",
+			"Anterior division of inferior trunk"
+		],
+		"bp_inf_post": [
+			"Posterior division of the inferior trunk",
+			"Posterior division of inferior trunk"
+		],
+		"posterior_cord": [
+			"Posterior cord of the brachial plexus (ממנו יוצאים העצב הרדיאלי ועצב בית השחי)",
+			"Posterior cord of brachial plexus"
+		],
+		"dorsal_scapular": [
+			"Dorsal scapular nerve (המעוינים)",
+			"Dorsal scapular nerve"
+		],
+		"long_thoracic": [
+			"Long thoracic nerve (serratus anterior, שכמה מכונפת)",
+			"Long thoracic nerve"
+		],
+		"suprascapular": [
+			"Suprascapular nerve (supraspinatus ו־infraspinatus)",
+			"Suprascapular nerve"
+		],
+		"subclavian_n": [
+			"Subclavian nerve (שריר ה־subclavius)",
+			"Subclavian nerve"
+		],
+		"lateral_pectoral": [
+			"Lateral pectoral nerve (חזה גדול)",
+			"Lateral pectoral nerve"
+		],
+		"medial_pectoral": [
+			"Medial pectoral nerve (חזה קטן וגדול)",
+			"Medial pectoral nerve"
+		],
+		"sup_subscapular": [
+			"Superior subscapular nerve (subscapularis)",
+			"Superior subscapular nerve"
+		],
+		"inf_subscapular": [
+			"Inferior subscapular nerve (subscapularis ו־teres major)",
+			"Inferior subscapular nerve"
+		],
+		"thoracodorsal": [
+			"Thoracodorsal nerve (גב רחב)",
+			"Thoracodorsal nerve"
+		],
+		"axillary_n": [
+			"Axillary nerve (גזע)",
+			"Axillary nerve"
+		],
+		"axillary_muscular": [
+			"Muscular branches of the axillary nerve (הדלתא, teres minor)",
+			"Muscular branches of axillary nerve"
+		],
+		"sup_lat_brachial_cut": [
+			"Superior lateral brachial cutaneous nerve (העור שמעל הדלתא)",
+			"Superior lateral brachial cutaneous nerve"
+		],
+		"musculocutaneous_n": [
+			"Musculocutaneous nerve (גזע)",
+			"Musculocutaneous nerve"
+		],
+		"lat_antebrachial_cut": [
+			"Lateral antebrachial cutaneous nerve (עור הצד החיצוני של האמה)",
+			"Lateral antebrachial cutaneous nerve"
+		],
+		"median_n": [
+			"Median nerve (גזע)",
+			"Median nerve"
+		],
+		"ulnar_n": [
+			"Ulnar nerve (גזע)",
+			"Ulnar nerve"
+		],
+		"radial_n": [
+			"Radial nerve (גזע)",
+			"Radial nerve"
+		],
+		"radial_muscular": [
+			"Muscular branches of the radial nerve (התלת־ראשי)",
+			"Muscular branches of radial nerve"
+		],
+		"inf_lat_brachial_cut": [
+			"Inferior lateral brachial cutaneous nerve (עור הצד החיצוני של החלק התחתון של הזרוע)",
+			"Inferior lateral brachial cutaneous nerve"
+		],
+		"post_antebrachial_cut": [
+			"Posterior antebrachial cutaneous nerve (עור גב האמה)",
+			"Posterior antebrachial cutaneous nerve"
+		],
+		"medial_brachial_cut": [
+			"Medial brachial cutaneous nerve (עור הצד הפנימי של הזרוע)",
+			"Medial brachial cutaneous nerve"
+		],
+		"med_antebrachial_cut_n": [
+			"Medial antebrachial cutaneous nerve (גזע)",
+			"Medial antebrachial cutaneous nerve"
+		],
+		"med_antebrachial_ant": [
+			"Anterior branch of the medial antebrachial cutaneous nerve",
+			"Anterior branch of medial antebrachial cutaneous nerve"
+		],
+		"med_antebrachial_post": [
+			"Posterior branch of the medial antebrachial cutaneous nerve",
+			"Posterior branch of medial antebrachial cutaneous nerve"
+		],
+		"ant_interosseous": [
+			"Anterior interosseous nerve (המכופפים העמוקים של האמה)",
+			"Anterior interosseous nerve"
+		],
+		"median_muscular": [
+			"Muscular branches of the median nerve (מכופפי האמה, שרירי האגודל)",
+			"Muscular branches of median nerve"
+		],
+		"palmar_br_median": [
+			"Palmar branch of the median nerve (עור כף היד)",
+			"Palmar branch of median nerve"
+		],
+		"common_palmar_median": [
+			"Common palmar digital branches of the median nerve",
+			"Common palmar digital branches of median nerve"
+		],
+		"proper_palmar_median": [
+			"Proper palmar digital branches of the median nerve (מהאגודל עד חצי הקמיצה)",
+			"Proper palmar digital branches of median nerve"
+		],
+		"median_ulnar_comm": [
+			"Communicating branch between the median and ulnar nerves",
+			"Communicating branch of median nerve with ulnar nerve"
+		],
+		"ulnar_muscular": [
+			"Muscular branches of the ulnar nerve (flexor carpi ulnaris)",
+			"Muscular branches of ulnar nerve"
+		],
+		"palmar_br_ulnar": [
+			"Palmar branch of the ulnar nerve",
+			"Palmar branch of ulnar nerve"
+		],
+		"dorsal_br_ulnar": [
+			"Dorsal branch of the ulnar nerve (גב כף היד)",
+			"Dorsal branch of ulnar nerve"
+		],
+		"dorsal_digital_ulnar": [
+			"Dorsal digital branches of the ulnar nerve",
+			"Dorsal digital branches of ulnar nerve"
+		],
+		"superficial_br_ulnar": [
+			"Superficial branch of the ulnar nerve (העור בצד הזרת)",
+			"Superficial branch of ulnar nerve"
+		],
+		"deep_br_ulnar": [
+			"Deep branch of the ulnar nerve (השרירים הקטנים של כף היד)",
+			"Deep branch of ulnar nerve"
+		],
+		"common_palmar_ulnar": [
+			"Common palmar digital branches of the ulnar nerve",
+			"Common palmar digital branches of ulnar nerve"
+		],
+		"proper_palmar_ulnar": [
+			"Proper palmar digital branches of the ulnar nerve (הזרת וחצי הקמיצה)",
+			"Proper palmar digital branches of ulnar nerve"
+		],
+		"deep_br_radial": [
+			"Deep branch of the radial nerve (אל תוך ה־supinator)",
+			"Deep branch of radial nerve"
+		],
+		"post_interosseous": [
+			"Posterior interosseous nerve (פושטי האמה)",
+			"Posterior interosseous nerve"
+		],
+		"superficial_br_radial": [
+			"Superficial branch of the radial nerve (גב צד האגודל)",
+			"Superficial branch of radial nerve"
+		],
+		"dorsal_digital_radial": [
+			"Dorsal digital branches of the radial nerve",
+			"Dorsal digital branches of radial nerve"
+		],
+		"femoral_n": [
+			"Femoral nerve (גזע)",
+			"Femoral nerve"
+		],
+		"ant_cut_femoral": [
+			"Anterior cutaneous branches of the femoral nerve (עור קדמת הירך)",
+			"Anterior cutaneous branches of femoral nerve"
+		],
+		"lat_fem_cut": [
+			"Lateral femoral cutaneous nerve (עור הצד החיצוני של הירך)",
+			"Lateral femoral cutaneous nerve"
+		],
+		"obturator_n": [
+			"Obturator nerve (גזע)",
+			"Obturator nerve"
+		],
+		"obturator_ant": [
+			"Anterior branch of the obturator nerve",
+			"Anterior branch of obturator nerve"
+		],
+		"obturator_post": [
+			"Posterior branch of the obturator nerve",
+			"Posterior branch of obturator nerve"
+		],
+		"sciatic": [
+			"Sciatic nerve (העצב הגדול שיורד לאורך גב הירך)",
+			"Sciatic nerve"
+		],
+		"post_fem_cut_n": [
+			"Posterior femoral cutaneous nerve (גזע)",
+			"Posterior femoral cutaneous nerve"
+		],
+		"post_fem_cut_ant_root": [
+			"Anterior root of the posterior femoral cutaneous nerve",
+			"Anterior root of posterior femoral cutaneous nerve"
+		],
+		"post_fem_cut_post_root": [
+			"Posterior root of the posterior femoral cutaneous nerve",
+			"Posterior root of posterior femoral cutaneous nerve"
+		],
+		"superior_gluteal": [
+			"Superior gluteal nerve (glute med ו־min, עצב „האגן הנופל”)",
+			"Superior gluteal nerve"
+		],
+		"n_piriformis": [
+			"Nerve to the piriformis",
+			"Nerve to piriformis"
+		],
+		"n_quadratus_femoris": [
+			"Nerve to the quadratus femoris",
+			"Nerve to quadratus femoris"
+		],
+		"saphenous_n": [
+			"Saphenous nerve (גזע)",
+			"Saphenous nerve"
+		],
+		"infrapatellar_saph": [
+			"Infrapatellar branch of the saphenous nerve (העור שמתחת לפיקה)",
+			"Infrapatellar branch of saphenous nerve"
+		],
+		"medial_crural_cut": [
+			"Medial crural cutaneous branches of the saphenous nerve (עור הצד הפנימי של השוק)",
+			"Medial crural cutaneous branches of saphenous nerve"
+		],
+		"tibial_n": [
+			"Tibial nerve (גזע)",
+			"Tibial nerve"
+		],
+		"medial_sural_cut": [
+			"Medial sural cutaneous nerve (יוצא מהעצב הטיביאלי ומצטרף לעצב הסוראלי)",
+			"Medial sural cutaneous nerve"
+		],
+		"common_fibular_n": [
+			"Common fibular nerve (גזע, סביב צוואר השוקית)",
+			"Common fibular nerve"
+		],
+		"sural_comm": [
+			"Sural communicating branch of the common fibular nerve",
+			"Sural communicating branch of common fibular nerve"
+		],
+		"sural_n": [
+			"Sural nerve (גזע)",
+			"Sural nerve"
+		],
+		"superficial_fibular_n": [
+			"Superficial fibular nerve (גזע)",
+			"Superficial fibular nerve"
+		],
+		"deep_fibular_n": [
+			"Deep fibular nerve (גזע)",
+			"Deep fibular nerve"
+		],
+		"deep_fibular_muscular": [
+			"Muscular branches of the deep fibular nerve (tibialis anterior, פושטי האצבעות)",
+			"Muscular branches of deep fibular nerve"
+		],
+		"medial_dorsal_cut_foot": [
+			"Medial dorsal cutaneous nerve of the foot",
+			"Medial dorsal cutaneous nerve of foot"
+		],
+		"intermediate_dorsal_cut_foot": [
+			"Intermediate dorsal cutaneous nerve of the foot",
+			"Intermediate dorsal cutaneous nerve of foot"
+		],
+		"dorsal_digital_sup_fib": [
+			"Dorsal digital branches of the superficial fibular nerve",
+			"Dorsal digital branches of superficial fibular nerve"
+		],
+		"dorsal_digital_deep_fib": [
+			"Dorsal digital branches of the deep fibular nerve (הקרום שבין הבוהן לאצבע השנייה)",
+			"Dorsal digital branches of deep fibular nerve"
+		],
+		"medial_plantar_n": [
+			"Medial plantar nerve (גזע)",
+			"Medial plantar nerve"
+		],
+		"common_plantar_medial": [
+			"Common plantar digital branches of the medial plantar nerve",
+			"Common plantar digital branches of medial plantar nerve"
+		],
+		"proper_plantar_medial": [
+			"Proper plantar digital branches of the medial plantar nerve (מהבוהן עד חצי האצבע הרביעית)",
+			"Proper plantar digital branches of medial plantar nerve"
+		],
+		"lateral_plantar_n": [
+			"Lateral plantar nerve (גזע)",
+			"Lateral plantar nerve"
+		],
+		"common_plantar_lateral": [
+			"Common plantar digital branches of the lateral plantar nerve",
+			"Common plantar digital branches of lateral plantar nerve"
+		],
+		"proper_plantar_lateral": [
+			"Proper plantar digital branches of the lateral plantar nerve (הזרת וחצי האצבע הרביעית)",
+			"Proper plantar digital branches of lateral plantar nerve"
+		]
+	},
+	"groups": {
+		"cn1": [
+			"Olfactory nerve (I, ריח)",
+			"Olfactory nerve (I)"
+		],
+		"cn2": [
+			"Optic nerve (II, ראייה)",
+			"Optic nerve (II)"
+		],
+		"cn3": [
+			"Oculomotor nerve (III, רוב תנועות העין)",
+			"Oculomotor nerve (III)"
+		],
+		"cn4": [
+			"Trochlear nerve (IV, מפנה את המבט למטה ופנימה)",
+			"Trochlear nerve (IV)"
+		],
+		"trigeminal": [
+			"Trigeminal nerve (V, תחושה בפנים, לעיסה)",
+			"Trigeminal nerve (V)"
+		],
+		"cn6": [
+			"Abducens nerve (VI, מפנה את המבט החוצה)",
+			"Abducens nerve (VI)"
+		],
+		"facial": [
+			"Facial nerve (VII, הבעות הפנים, טעם)",
+			"Facial nerve (VII)"
+		],
+		"vestibulocochlear": [
+			"Vestibulocochlear nerve (VIII, שמיעה ושיווי משקל)",
+			"Vestibulocochlear nerve (VIII)"
+		],
+		"cn9": [
+			"Glossopharyngeal nerve (IX, הלוע והטעם בחלק האחורי של הלשון)",
+			"Glossopharyngeal nerve (IX)"
+		],
+		"cn10": [
+			"Vagus nerve (X, „העצב הנודד” אל הלב והמעיים)",
+			"Vagus nerve (X)"
+		],
+		"cn11": [
+			"Accessory nerve (XI, מרים את הכתפיים ומסובב את הראש)",
+			"Accessory nerve (XI)"
+		],
+		"cn12": [
+			"Hypoglossal nerve (XII, מניע את הלשון)",
+			"Hypoglossal nerve (XII)"
+		],
+		"ophthalmic": [
+			"Ophthalmic nerve (V1, המצח והעין)",
+			"Ophthalmic nerve"
+		],
+		"maxillary": [
+			"Maxillary nerve (V2, הלחי והשיניים העליונות)",
+			"Maxillary nerve"
+		],
+		"mandibular": [
+			"Mandibular nerve (V3, הלסת, השיניים התחתונות, שרירי הלעיסה)",
+			"Mandibular nerve"
+		],
+		"spinal_roots": [
+			"Roots of the spinal nerves",
+			"Roots of spinal nerves"
+		],
+		"cauda_equina": [
+			"Cauda equina („זנב הסוס” של שורשים מתחת לחוט השדרה)",
+			"Cauda equina"
+		],
+		"intercostal_nn": [
+			"Intercostal nerves (בין הצלעות)",
+			"Intercostal nerves"
+		],
+		"sympathetic": [
+			"Sympathetic trunk (שרשרת ה„הילחם או ברח”)",
+			"Sympathetic trunk"
+		],
+		"iliohypogastric": [
+			"Iliohypogastric nerve (דופן הבטן התחתונה)",
+			"Iliohypogastric nerve"
+		],
+		"ilioinguinal": [
+			"Ilioinguinal nerve (מפשעה)",
+			"Ilioinguinal nerve"
+		],
+		"genitofemoral": [
+			"Genitofemoral nerve"
+		],
+		"pudendal": [
+			"Pudendal nerve (החיץ)",
+			"Pudendal nerve"
+		],
+		"bp_roots": [
+			"Roots of the brachial plexus (C5–T1)",
+			"Roots of brachial plexus"
+		],
+		"bp_trunks": [
+			"Trunks of the brachial plexus (עליון, אמצעי, תחתון)",
+			"Trunks of brachial plexus"
+		],
+		"posterior_cord": [
+			"Posterior cord of the brachial plexus (ממנו יוצאים העצב הרדיאלי ועצב בית השחי)",
+			"Posterior cord of brachial plexus"
+		],
+		"dorsal_scapular": [
+			"Dorsal scapular nerve (המעוינים)",
+			"Dorsal scapular nerve"
+		],
+		"long_thoracic": [
+			"Long thoracic nerve (serratus anterior, שכמה מכונפת)",
+			"Long thoracic nerve"
+		],
+		"suprascapular": [
+			"Suprascapular nerve (supraspinatus ו־infraspinatus)",
+			"Suprascapular nerve"
+		],
+		"subclavian_n": [
+			"Subclavian nerve (שריר ה־subclavius)",
+			"Subclavian nerve"
+		],
+		"pectoral_nn": [
+			"Pectoral nerves (פנימי וחיצוני)",
+			"Pectoral nerves"
+		],
+		"subscapular_nn": [
+			"Subscapular and thoracodorsal nerves",
+			"Subscapular nerves"
+		],
+		"axillary": [
+			"Axillary nerve (הדלתא ועור הכתף)",
+			"Axillary nerve"
+		],
+		"musculocutaneous": [
+			"Musculocutaneous nerve (עצב הדו־ראשי)",
+			"Musculocutaneous nerve"
+		],
+		"median": [
+			"Median nerve (עצב התעלה הקרפלית)",
+			"Median nerve"
+		],
+		"ulnar": [
+			"Ulnar nerve (העצב של „המכה החשמלית” במרפק)",
+			"Ulnar nerve"
+		],
+		"radial": [
+			"Radial nerve (עצב „שורש כף היד הנופל”)",
+			"Radial nerve"
+		],
+		"medial_brachial_cut": [
+			"Medial brachial cutaneous nerve (עור הצד הפנימי של הזרוע)",
+			"Medial brachial cutaneous nerve"
+		],
+		"med_antebrachial_cut": [
+			"Medial antebrachial cutaneous nerve (עור הצד הפנימי של האמה)",
+			"Medial antebrachial cutaneous nerve"
+		],
+		"femoral": [
+			"Femoral nerve (עצב הארבע־ראשי)",
+			"Femoral nerve"
+		],
+		"lat_fem_cut": [
+			"Lateral femoral cutaneous nerve (עור הצד החיצוני של הירך)",
+			"Lateral femoral cutaneous nerve"
+		],
+		"obturator": [
+			"Obturator nerve (עצב הירך הפנימית)",
+			"Obturator nerve"
+		],
+		"sciatic": [
+			"Sciatic nerve (העצב הגדול שיורד לאורך גב הירך)",
+			"Sciatic nerve"
+		],
+		"post_fem_cut": [
+			"Posterior femoral cutaneous nerve (עור גב הירך)",
+			"Posterior femoral cutaneous nerve"
+		],
+		"superior_gluteal": [
+			"Superior gluteal nerve (glute med ו־min, עצב „האגן הנופל”)",
+			"Superior gluteal nerve"
+		],
+		"n_piriformis": [
+			"Nerve to the piriformis",
+			"Nerve to piriformis"
+		],
+		"n_quadratus_femoris": [
+			"Nerve to the quadratus femoris",
+			"Nerve to quadratus femoris"
+		],
+		"saphenous": [
+			"Saphenous nerve (עור הצד הפנימי של השוק)",
+			"Saphenous nerve"
+		],
+		"tibial": [
+			"Tibial nerve (השוק האחורית וכף הרגל)",
+			"Tibial nerve"
+		],
+		"common_fibular": [
+			"Common fibular nerve (עצב „כף הרגל הנופלת”)",
+			"Common fibular nerve"
+		],
+		"sural": [
+			"Sural nerve (עור הצד החיצוני של הקרסול)",
+			"Sural nerve"
+		],
+		"superficial_fibular": [
+			"Superficial fibular nerve (עור גב כף הרגל)",
+			"Superficial fibular nerve"
+		],
+		"deep_fibular": [
+			"Deep fibular nerve (מרים את כף הרגל)",
+			"Deep fibular nerve"
+		],
+		"medial_plantar": [
+			"Medial plantar nerve (הצד הפנימי של כף הרגל)",
+			"Medial plantar nerve"
+		],
+		"lateral_plantar": [
+			"Lateral plantar nerve (הצד החיצוני של כף הרגל)",
+			"Lateral plantar nerve"
+		]
+	},
+	"regions": {
+		"head": "ראש וצוואר",
+		"torso": "גו",
+		"arm": "יד",
+		"leg": "רגל"
+	},
+	"subs": {
+		"cranial": "עצבי הגולגולת",
+		"face": "פנים ולסת",
+		"spine": "חוט השדרה ושורשיו",
+		"chest": "חזה",
+		"pelvis": "בטן ואגן",
+		"plexus": "Brachial plexus",
+		"upperarm": "כתף וזרוע",
+		"hand": "אמה וכף יד",
+		"thigh": "ירך ומפרק הירך",
+		"lowerleg": "שוק",
+		"foot": "כף הרגל"
+	},
+	"tips": {},
+	"context": {
+		"b_parietal_bone_r": "right parietal bone",
+		"b_parietal_bone_l": "left parietal bone",
+		"b_frontal_bone": "frontal bone",
+		"b_occipital_bone": "occipital bone",
+		"b_sphenoid_bone": "sphenoid bone",
+		"b_temporal_bone_r": "right temporal bone",
+		"b_ethmoid_bone": "ethmoid bone",
+		"b_inferior_nasal_concha_bone_r": "right inferior nasal concha bone",
+		"b_lacrimal_bone_r": "right lacrimal bone",
+		"b_nasal_bone_r": "right nasal bone",
+		"b_maxilla_r": "right maxilla",
+		"b_palatine_bone_r": "right palatine bone",
+		"b_zygomatic_bone_r": "right zygomatic bone",
+		"b_mandible": "mandible",
+		"b_hyoid_bone": "hyoid bone",
+		"b_malleus_r": "right malleus",
+		"b_incus_r": "right incus",
+		"b_stapes_r": "right stapes",
+		"b_atlas_c1": "atlas (C1)",
+		"b_vertebra_c6": "C6 vertebra",
+		"b_vertebra_c3": "C3 vertebra",
+		"b_vertebra_c5": "C5 vertebra",
+		"b_vertebra_c7": "C7 vertebra",
+		"b_vertebra_c4": "C4 vertebra",
+		"b_vertebra_t2": "T2 vertebra",
+		"b_vertebra_t3": "T3 vertebra",
+		"b_vertebra_t4": "T4 vertebra",
+		"b_vertebra_t5": "T5 vertebra",
+		"b_vertebra_t6": "T6 vertebra",
+		"b_vertebra_t7": "T7 vertebra",
+		"b_vertebra_t9": "T9 vertebra",
+		"b_vertebra_t10": "T10 vertebra",
+		"b_vertebra_t11": "T11 vertebra",
+		"b_vertebra_t12": "T12 vertebra",
+		"b_vertebra_t8": "T8 vertebra",
+		"b_vertebra_t1": "T1 vertebra",
+		"b_vertebra_l1": "L1 vertebra",
+		"b_vertebra_l2": "L2 vertebra",
+		"b_vertebra_l4": "L4 vertebra",
+		"b_vertebra_l5": "L5 vertebra",
+		"b_vertebra_l3": "L3 vertebra",
+		"b_coccyx": "coccyx",
+		"b_fifth_rib_r": "right fifth rib",
+		"b_first_rib_r": "right first rib",
+		"b_fourth_rib_r": "right fourth rib",
+		"b_second_rib_r": "right second rib",
+		"b_seventh_rib_r": "right seventh rib",
+		"b_sixth_rib_r": "right sixth rib",
+		"b_third_rib_r": "right third rib",
+		"b_eleventh_rib_r": "right eleventh rib",
+		"b_twelfth_rib_r": "right twelfth rib",
+		"b_eighth_rib_r": "right eighth rib",
+		"b_ninth_rib_r": "right ninth rib",
+		"b_tenth_rib_r": "right tenth rib",
+		"b_manubrium_of_sternum": "manubrium of sternum",
+		"b_xiphoid_process": "xiphoid process",
+		"b_body_of_sternum": "body of sternum",
+		"b_clavicle_r": "right clavicle",
+		"b_humerus_r": "right humerus",
+		"b_patella_r": "right patella",
+		"b_talus_r": "right talus",
+		"b_calcaneus_r": "right calcaneus",
+		"b_navicular_bone_r": "right navicular bone",
+		"b_cuboid_bone_r": "right cuboid bone",
+		"b_intermediate_cuneiform_bone_r": "right intermediate cuneiform bone",
+		"b_lateral_cuneiform_bone_r": "right lateral cuneiform bone",
+		"b_medial_cuneiform_bone_r": "right medial cuneiform bone",
+		"b_first_metatarsal_bone_r": "right first metatarsal bone",
+		"b_fifth_metatarsal_bone_r": "right fifth metatarsal bone",
+		"b_second_metatarsal_bone_r": "right second metatarsal bone",
+		"b_third_metatarsal_bone_r": "right third metatarsal bone",
+		"b_fourth_metatarsal_bone_r": "right fourth metatarsal bone",
+		"b_distal_phalanx_of_fifth_finger_of_foot_r": "right distal phalanx of little toe",
+		"b_distal_phalanx_of_first_finger_of_foot_r": "right distal phalanx of big toe",
+		"b_distal_phalanx_of_fourth_finger_of_foot_r": "right distal phalanx of 4th toe",
+		"b_distal_phalanx_of_second_finger_of_foot_r": "right distal phalanx of 2nd toe",
+		"b_distal_phalanx_of_third_finger_of_foot_r": "right distal phalanx of 3rd toe",
+		"b_middle_phalanx_of_second_finger_of_foot_r": "right middle phalanx of 2nd toe",
+		"b_middle_phalanx_of_third_finger_of_foot_r": "right middle phalanx of 3rd toe",
+		"b_middle_phalanx_of_fourth_finger_of_foot_r": "right middle phalanx of 4th toe",
+		"b_middle_phalanx_of_fifth_finger_of_foot_r": "right middle phalanx of little toe",
+		"b_proximal_phalanx_of_first_finger_of_foot_r": "right proximal phalanx of big toe",
+		"b_proximal_phalanx_of_second_finger_of_foot_r": "right proximal phalanx of 2nd toe",
+		"b_proximal_phalanx_of_third_finger_of_foot_r": "right proximal phalanx of 3rd toe",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_r": "right proximal phalanx of 4th toe",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_r": "right proximal phalanx of little toe",
+		"b_sesamoid_bones_of_foot_r": "right sesamoid bones of foot",
+		"b_distal_phalanx_of_first_finger_of_hand_r": "right distal phalanx of thumb",
+		"b_distal_phalanx_of_second_finger_of_hand_r": "right distal phalanx of index finger",
+		"b_distal_phalanx_of_third_finger_of_hand_r": "right distal phalanx of middle finger",
+		"b_distal_phalanx_of_fourth_finger_of_hand_r": "right distal phalanx of ring finger",
+		"b_distal_phalanx_of_fifth_finger_of_hand_r": "right distal phalanx of little finger",
+		"b_middle_phalanx_of_second_finger_of_hand_r": "right middle phalanx of index finger",
+		"b_middle_phalanx_of_third_finger_of_hand_r": "right middle phalanx of middle finger",
+		"b_middle_phalanx_of_fourth_finger_of_hand_r": "right middle phalanx of ring finger",
+		"b_middle_phalanx_of_fifth_finger_of_hand_r": "right middle phalanx of little finger",
+		"b_proximal_phalanx_of_first_finger_of_hand_r": "right proximal phalanx of thumb",
+		"b_proximal_phalanx_of_second_finger_of_hand_r": "right proximal phalanx of index finger",
+		"b_proximal_phalanx_of_third_finger_of_hand_r": "right proximal phalanx of middle finger",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_r": "right proximal phalanx of ring finger",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_r": "right proximal phalanx of little finger",
+		"b_first_metacarpal_bone_r": "right first metacarpal bone",
+		"b_second_metacarpal_bone_r": "right second metacarpal bone",
+		"b_third_metacarpal_bone_r": "right third metacarpal bone",
+		"b_fourth_metacarpal_bone_r": "right fourth metacarpal bone",
+		"b_fifth_metacarpal_bone_r": "right fifth metacarpal bone",
+		"b_capitate_bone_r": "right capitate bone",
+		"b_hamate_bone_r": "right hamate bone",
+		"b_lunate_bone_r": "right lunate bone",
+		"b_pisiform_bone_r": "right pisiform bone",
+		"b_scaphoid_bone_r": "right scaphoid bone",
+		"b_trapezium_bone_r": "right trapezium bone",
+		"b_trapezoid_bone_r": "right trapezoid bone",
+		"b_triquetrum_bone_r": "right triquetrum bone",
+		"b_axis_c2": "axis (C2)",
+		"b_scapula_r": "right scapula",
+		"b_radius_r": "right radius",
+		"b_ulna_r": "right ulna",
+		"b_femur_r": "right femur",
+		"b_hip_bone_r": "right hip bone",
+		"b_tibia_r": "right tibia",
+		"b_fibula_r": "right fibula",
+		"b_sacrum": "sacrum",
+		"b_temporal_bone_l": "left temporal bone",
+		"b_inferior_nasal_concha_bone_l": "left inferior nasal concha bone",
+		"b_lacrimal_bone_l": "left lacrimal bone",
+		"b_nasal_bone_l": "left nasal bone",
+		"b_vomer": "vomer",
+		"b_maxilla_l": "left maxilla",
+		"b_palatine_bone_l": "left palatine bone",
+		"b_zygomatic_bone_l": "left zygomatic bone",
+		"b_malleus_l": "left malleus",
+		"b_incus_l": "left incus",
+		"b_stapes_l": "left stapes",
+		"b_fifth_rib_l": "left fifth rib",
+		"b_first_rib_l": "left first rib",
+		"b_fourth_rib_l": "left fourth rib",
+		"b_second_rib_l": "left second rib",
+		"b_seventh_rib_l": "left seventh rib",
+		"b_sixth_rib_l": "left sixth rib",
+		"b_third_rib_l": "left third rib",
+		"b_eleventh_rib_l": "left eleventh rib",
+		"b_twelfth_rib_l": "left twelfth rib",
+		"b_ninth_rib_l": "left ninth rib",
+		"b_tenth_rib_l": "left tenth rib",
+		"b_clavicle_l": "left clavicle",
+		"b_humerus_l": "left humerus",
+		"b_patella_l": "left patella",
+		"b_talus_l": "left talus",
+		"b_calcaneus_l": "left calcaneus",
+		"b_navicular_bone_l": "left navicular bone",
+		"b_cuboid_bone_l": "left cuboid bone",
+		"b_intermediate_cuneiform_bone_l": "left intermediate cuneiform bone",
+		"b_lateral_cuneiform_bone_l": "left lateral cuneiform bone",
+		"b_medial_cuneiform_bone_l": "left medial cuneiform bone",
+		"b_first_metatarsal_bone_l": "left first metatarsal bone",
+		"b_fifth_metatarsal_bone_l": "left fifth metatarsal bone",
+		"b_second_metatarsal_bone_l": "left second metatarsal bone",
+		"b_third_metatarsal_bone_l": "left third metatarsal bone",
+		"b_fourth_metatarsal_bone_l": "left fourth metatarsal bone",
+		"b_distal_phalanx_of_fifth_finger_of_foot_l": "left distal phalanx of little toe",
+		"b_distal_phalanx_of_first_finger_of_foot_l": "left distal phalanx of big toe",
+		"b_distal_phalanx_of_fourth_finger_of_foot_l": "left distal phalanx of 4th toe",
+		"b_distal_phalanx_of_second_finger_of_foot_l": "left distal phalanx of 2nd toe",
+		"b_distal_phalanx_of_third_finger_of_foot_l": "left distal phalanx of 3rd toe",
+		"b_middle_phalanx_of_second_finger_of_foot_l": "left middle phalanx of 2nd toe",
+		"b_middle_phalanx_of_third_finger_of_foot_l": "left middle phalanx of 3rd toe",
+		"b_middle_phalanx_of_fourth_finger_of_foot_l": "left middle phalanx of 4th toe",
+		"b_middle_phalanx_of_fifth_finger_of_foot_l": "left middle phalanx of little toe",
+		"b_proximal_phalanx_of_first_finger_of_foot_l": "left proximal phalanx of big toe",
+		"b_proximal_phalanx_of_second_finger_of_foot_l": "left proximal phalanx of 2nd toe",
+		"b_proximal_phalanx_of_third_finger_of_foot_l": "left proximal phalanx of 3rd toe",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_l": "left proximal phalanx of 4th toe",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_l": "left proximal phalanx of little toe",
+		"b_sesamoid_bones_of_foot_l": "left sesamoid bones of foot",
+		"b_distal_phalanx_of_first_finger_of_hand_l": "left distal phalanx of thumb",
+		"b_distal_phalanx_of_second_finger_of_hand_l": "left distal phalanx of index finger",
+		"b_distal_phalanx_of_third_finger_of_hand_l": "left distal phalanx of middle finger",
+		"b_distal_phalanx_of_fourth_finger_of_hand_l": "left distal phalanx of ring finger",
+		"b_distal_phalanx_of_fifth_finger_of_hand_l": "left distal phalanx of little finger",
+		"b_middle_phalanx_of_second_finger_of_hand_l": "left middle phalanx of index finger",
+		"b_middle_phalanx_of_third_finger_of_hand_l": "left middle phalanx of middle finger",
+		"b_middle_phalanx_of_fourth_finger_of_hand_l": "left middle phalanx of ring finger",
+		"b_middle_phalanx_of_fifth_finger_of_hand_l": "left middle phalanx of little finger",
+		"b_proximal_phalanx_of_first_finger_of_hand_l": "left proximal phalanx of thumb",
+		"b_proximal_phalanx_of_second_finger_of_hand_l": "left proximal phalanx of index finger",
+		"b_proximal_phalanx_of_third_finger_of_hand_l": "left proximal phalanx of middle finger",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_l": "left proximal phalanx of ring finger",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_l": "left proximal phalanx of little finger",
+		"b_first_metacarpal_bone_l": "left first metacarpal bone",
+		"b_second_metacarpal_bone_l": "left second metacarpal bone",
+		"b_third_metacarpal_bone_l": "left third metacarpal bone",
+		"b_fourth_metacarpal_bone_l": "left fourth metacarpal bone",
+		"b_fifth_metacarpal_bone_l": "left fifth metacarpal bone",
+		"b_capitate_bone_l": "left capitate bone",
+		"b_hamate_bone_l": "left hamate bone",
+		"b_lunate_bone_l": "left lunate bone",
+		"b_pisiform_bone_l": "left pisiform bone",
+		"b_scaphoid_bone_l": "left scaphoid bone",
+		"b_trapezium_bone_l": "left trapezium bone",
+		"b_trapezoid_bone_l": "left trapezoid bone",
+		"b_triquetrum_bone_l": "left triquetrum bone",
+		"b_scapula_l": "left scapula",
+		"b_radius_l": "left radius",
+		"b_ulna_l": "left ulna",
+		"b_femur_l": "left femur",
+		"b_hip_bone_l": "left hip bone",
+		"b_tibia_l": "left tibia",
+		"b_fibula_l": "left fibula",
+		"b_eighth_rib_l": "left eighth rib",
+		"spinal_dura": "dural sac around the spinal cord",
+		"eyeball_l": "left eyeball",
+		"eyeball_r": "right eyeball",
+		"cornea_l": "left cornea",
+		"cornea_r": "right cornea",
+		"cochlea_l": "left cochlea (inner ear)",
+		"cochlea_r": "right cochlea (inner ear)",
+		"vestibule_l": "left vestibule (inner ear)",
+		"vestibule_r": "right vestibule (inner ear)",
+		"brain": "brain",
+		"t_lower_canine_l": "left lower canine",
+		"t_lower_canine_r": "right lower canine",
+		"t_lower_first_molar_tooth_l": "left lower first molar tooth",
+		"t_lower_first_molar_tooth_r": "right lower first molar tooth",
+		"t_lower_first_premolar_l": "left lower first premolar",
+		"t_lower_first_premolar_r": "right lower first premolar",
+		"t_lower_lateral_incisor_l": "left lower lateral incisor",
+		"t_lower_lateral_incisor_r": "right lower lateral incisor",
+		"t_lower_medial_incisor_l": "left lower medial incisor",
+		"t_lower_medial_incisor_r": "right lower medial incisor",
+		"t_lower_second_molar_tooth_l": "left lower second molar tooth",
+		"t_lower_second_molar_tooth_r": "right lower second molar tooth",
+		"t_lower_second_premolar_l": "left lower second premolar",
+		"t_lower_second_premolar_r": "right lower second premolar",
+		"t_upper_canine_l": "left upper canine",
+		"t_upper_canine_r": "right upper canine",
+		"t_upper_first_molar_tooth_l": "left upper first molar tooth",
+		"t_upper_first_molar_tooth_r": "right upper first molar tooth",
+		"t_upper_first_premolar_l": "left upper first premolar",
+		"t_upper_first_premolar_r": "right upper first premolar",
+		"t_upper_lateral_incisor_l": "left upper lateral incisor",
+		"t_upper_lateral_incisor_r": "right upper lateral incisor",
+		"t_upper_medial_incisor_l": "left upper medial incisor",
+		"t_upper_medial_incisor_r": "right upper medial incisor",
+		"t_upper_second_molar_tooth_l": "left upper second molar tooth",
+		"t_upper_second_molar_tooth_r": "right upper second molar tooth",
+		"t_upper_second_premolar_l": "left upper second premolar",
+		"t_upper_second_premolar_r": "right upper second premolar"
+	}
+}

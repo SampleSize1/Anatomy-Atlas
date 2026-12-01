@@ -11,13 +11,15 @@ Learn the parts of the human brain on an interactive 3D model.
 - The 46 parts of the brain an intro anatomy course asks you to know (lobes, landmark gyri and sulci, basal nuclei, limbic structures, thalamus, hypothalamus, ventricles, brainstem, cerebellum), or all 114 in the model (every gyrus and sulcus, the lobules of the cerebellum and more)
 - One region at a time, divided the way textbooks divide it: cerebral cortex, subcortical structures, diencephalon, brainstem, cerebellum and ventricles. The whole brain stays on screen, with the rest in grey, so you always see where a region sits
 - Colour-coded like a textbook diagram: each lobe its own colour
-- **Study** each part's name and what it does
-- **Practice**: find each part; misses come back a few questions later until you get them right
+- **Explore** each part's name and what it does
+- **Learn**: find each part; a miss comes back a few questions later, and once more after that
 - **Test**: every part once, timed, no help, with your best score saved
-- **Name it**: Practice and Test can also ask the other way round. One piece is shown on its own and you type its name: clues in Practice (its length, its first letter, then the name), close spellings count. Wide screens start on it, phones on Find it; the Questions switch in Settings changes it
+- **Name it**: Learn and Test can also ask the other way round. One piece is shown on its own and you type its name: in Learn a name that is new to you is shown to copy and comes back with less help each time (its first letter and length, then its length, then nothing), and close spellings count. Wide screens start on it, phones on Find it; the Questions switch in Settings changes it
 - Eight views, one per region (cortex, subcortical structures, diencephalon, brainstem, cerebellum, ventricles) plus the whole brain and the deep structures together: each shows its own parts solid inside a see-through outline of the brain, the way textbooks draw them
-- Every part has a home view (its region on its own, from the side it is best seen from, or its half of the brain seen from the midline) that Study goes to when it shows the part; a practice question opens no more than is needed to click the answer
+- Every part has a home view (its region on its own, from the side it is best seen from, or its half of the brain seen from the midline) that Explore goes to when it shows the part; a practice question opens no more than is needed to click the answer
 - Hints on or off: names with what a part does or is known as, like "Precentral gyrus (primary motor cortex)", or anatomical names only
+- In Spanish, French, Portuguese, German, Italian, Dutch, Polish, Russian and Ukrainian (the language menu): the interface, the names, hints and regions (the study notes stay English). Typed answers count in the language in use or in English
+- The names in Latin too, as in Terminologia Anatomica, with the English name as the hint and the rest of the page in English
 - X-ray and peel modes to reach parts underneath others
 - Voice commands ("cerebellum", "deep structures", "ventricles", "whole brain") in Chrome, Edge and Safari
 - Progress and best scores stay in your browser: no account, nothing is sent anywhere
@@ -31,6 +33,7 @@ This atlas is one folder of [Anatomy Atlas](../README.md) and runs on the engine
 | `index.html` | The page, and the settings that make it this atlas (zoom areas, where to look from, voice words) |
 | `views.js` | What only this atlas does: looking inside the brain, and each part's home view |
 | `data.js` | Everything the atlas teaches: regions, names, notes, translations |
+| `lang/<code>.json` | The atlas in 25 other languages, its words and names (in Hindi, Bengali, Urdu, Arabic, Persian and Hebrew the names stay English, with hints in the language; Arabic, Persian, Hebrew and Urdu laid out right to left), and its names in Latin (`la.json`) |
 | `brain.glb` | The 3D brain model |
 
 ## Licences and credits

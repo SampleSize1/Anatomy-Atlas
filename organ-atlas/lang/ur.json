@@ -1,0 +1,540 @@
+{
+	"ui": {
+		"canvas_aria": "3D اعضا۔ گھمانے کے لیے کھینچیں، زوم کے لیے اسکرول یا پنچ کریں، منتخب کرنے کے لیے کسی عضو پر کلک کریں۔",
+		"rail_aria": "اعضا کے نظام",
+		"loading_name": "اعضا",
+		"sub": "جسم کا ہر عضو سیکھیں",
+		"review_hint": "نام دیکھنے کے لیے کسی بھی عضو پر کلک کریں۔",
+		"voice_title": "صوتی احکام (V)، صرف انگریزی میں۔ کسی حصے کا نام لیں، جیسے “head”، “chest”، “abdomen”، “pelvis” یا “whole body”۔",
+		"body": "جسم",
+		"body_m": "مرد",
+		"body_f": "عورت",
+		"body_m_title": "مرد کے تولیدی اعضا اور urethra (G)",
+		"body_f_title": "عورت کے تولیدی اعضا (G)",
+		"layer_2": "گہرے",
+		"layer_1_title": "ہر عضو (L)",
+		"layer_2_title": "باہر کے اعضا (پھیپھڑے، جگر، معدہ، چھوٹی آنت، colon) چھپا کر دیکھیں کہ ان کے پیچھے کیا ہے (L)",
+		"xray_title": "اعضا کے آر پار دیکھیں اور پیچھے والوں پر کلک کریں (X)",
+		"peel_title": "کسی عضو کو چھپا کر اس کے پیچھے دیکھنے کے لیے اس پر کلک کریں۔ Shift-کلک بھی یہی کرتا ہے۔",
+		"bones_title": "اعضا کے گرد ڈھانچا دکھائیں یا چھپائیں (B)",
+		"view_hint_narrow": "زوم صرف کیمرا ہلاتا ہے؛ کوئز جاری رہتا ہے۔ گہرے باہر کے اعضا چھپاتا ہے۔ ایکسرے سے دوسروں کے پیچھے والے اعضا کو چھو سکتے ہیں۔ پرت ہٹانے کا موڈ چھوئے ہوئے عضو کو چھپا دیتا ہے۔",
+		"bones": "اعضا",
+		"set_names": "اہم {n}",
+		"set_all": "تمام {n}",
+		"set_hint_names": "پانچ نظاموں میں وہ {n} اعضا جو اناٹومی کے ابتدائی کورس میں جاننے ہوتے ہیں۔",
+		"set_hint_all": "ماڈل کا ہر حصہ، کل {n}: پھیپھڑوں اور جگر کے lobes، pharynx، pituitary اور penis کے حصے، cervix، اور بہت کچھ۔",
+		"find_bone": "عضو تلاش کریں",
+		"search_ph": "مثلاً liver، windpipe، adrenal",
+		"credit": "3D ماڈلز: {za}، {bp} پر مبنی © The Database Center for Life Science، {cc}؛ عورت کے پیڑو کے اعضا {hra} سے، {ccby}۔ بنانے والے @samplesize_1۔",
+		"what_all": "تمام والے سیٹ پر جانے",
+		"what_names": "اہم سیٹ پر جانے",
+		"what_body": "{body} جسم پر جانے",
+		"ctx_bone": "یہ ڈھانچے کا حصہ ہے، عضو نہیں۔ Bone Atlas میں تمام 206 ہڈیاں ہیں۔",
+		"ctx_heart": "یہ دل ہے۔ یہ اس اٹلس میں نہیں؛ Heart Atlas میں ہے۔",
+		"ctx_muscle": "یہ diaphragm ہے، سینے اور پیٹ کے درمیان سانس لینے والا پٹھا۔ Muscle Atlas میں یہ ہے۔",
+		"ctx_other": "یہ اعضا میں سے نہیں۔",
+		"thats_the_reveal": "یہ {name} ہے۔ چمکتے عضو پر کلک کریں۔",
+		"show_hidden": {
+			"one": "{n} چھپا عضو دکھائیں",
+			"other": "{n} چھپے اعضا دکھائیں"
+		},
+		"voice_listening": "سن رہا ہوں… کہیں “head”، “chest”، “abdomen”، “pelvis”، “whole body”",
+		"study_meta": "{n} میں سے {i} · آگے بڑھنے کو ← →، یا کسی بھی عضو پر کلک کریں",
+		"no_bones": "اس انتخاب میں کوئی عضو نہیں",
+		"reveal_eyebrow": "یہ رہا۔ چمکتے عضو پر کلک کریں",
+		"rail_title": "ایک وقت میں ایک نظام پڑھیں",
+		"whole_body": "تمام نظام",
+		"hint_study": "تیروں سے ہر عضو پر جائیں یا نام اور کام دیکھنے کے لیے کسی بھی عضو پر کلک کریں۔ کوئی اسکور نہیں۔",
+		"hint_practice": "ہر عضو تلاش کریں۔ غلطیاں چند سوالوں بعد واپس آتی ہیں جب تک درست نہ ہوں۔",
+		"hint_test": "ہر عضو ایک بار، وقت کے ساتھ، بغیر مدد۔ آپ کا بہترین اسکور اس براؤزر میں محفوظ ہوتا ہے۔",
+		"hints_hint_on": "ناموں کے ساتھ عام نام بھی، جیسے “Trachea (سانس کی نالی)” اور “Uterus (رحم)”۔",
+		"hints_hint_off": "صرف تشریحی نام، جیسے “Trachea” اور “Uterus”۔",
+		"keys_common": "<kbd>1</kbd>–<kbd>5</kbd> زوم (بائیں کے لیے دوبارہ، پھر دائیں) · <kbd>Esc</kbd> انتخاب ہٹائیں، پھر زوم آؤٹ · <kbd>L</kbd> گہرے اعضا · <kbd>G</kbd> مرد / عورت · <kbd>V</kbd> آواز · <kbd>H</kbd> اشارے · <kbd>X</kbd> ایکسرے · <kbd>B</kbd> ہڈیاں · <kbd>C</kbd> صاف منظر · <kbd>R</kbd> منظر ری سیٹ",
+		"peel_on": "پرت ہٹانے کا موڈ آن: عضو پر کلک کرنے سے وہ چھپ جاتا ہے۔",
+		"layer_toast": [
+			"پرتیں: تمام اعضا",
+			"پرتیں: صرف گہرے اعضا"
+		],
+		"body_toast": [
+			"مرد کا جسم",
+			"عورت کا جسم"
+		]
+	},
+	"units": {
+		"nasal_cavity": [
+			"Nasal cavity"
+		],
+		"nasal_septum": [
+			"Nasal septum (نتھنوں کے درمیان کی دیوار)",
+			"Nasal septum"
+		],
+		"conchae": [
+			"Inferior nasal conchae (turbinates)",
+			"Inferior nasal conchae"
+		],
+		"frontal_sinus": [
+			"Frontal sinus"
+		],
+		"sphenoid_sinus": [
+			"Sphenoid sinus"
+		],
+		"ethmoid_cells": [
+			"Ethmoid sinuses (ethmoid air cells)",
+			"Ethmoid cells"
+		],
+		"nasopharynx": [
+			"Nasopharynx"
+		],
+		"oropharynx": [
+			"Oropharynx"
+		],
+		"laryngopharynx": [
+			"Laryngopharynx (hypopharynx)",
+			"Laryngopharynx"
+		],
+		"epiglottis": [
+			"Epiglottis"
+		],
+		"thyroid_cartilage": [
+			"Thyroid cartilage (گلے کا ابھار)",
+			"Thyroid cartilage"
+		],
+		"cricoid_cartilage": [
+			"Cricoid cartilage"
+		],
+		"arytenoid_cartilages": [
+			"Arytenoid cartilages"
+		],
+		"trachea": [
+			"Trachea (سانس کی نالی)",
+			"Trachea"
+		],
+		"main_bronchus_r": [
+			"Right main bronchus"
+		],
+		"main_bronchus_l": [
+			"Left main bronchus"
+		],
+		"lobar_bronchi": [
+			"Lobar bronchi (secondary bronchi)",
+			"Lobar bronchi"
+		],
+		"segmental_bronchi": [
+			"Segmental bronchi (tertiary bronchi)",
+			"Segmental bronchi"
+		],
+		"lung_r_sup": [
+			"Superior lobe of right lung"
+		],
+		"lung_r_mid": [
+			"Middle lobe of right lung"
+		],
+		"lung_r_inf": [
+			"Inferior lobe of right lung"
+		],
+		"lung_l_sup": [
+			"Superior lobe of left lung"
+		],
+		"lung_l_inf": [
+			"Inferior lobe of left lung"
+		],
+		"tongue": [
+			"Tongue"
+		],
+		"soft_palate": [
+			"Soft palate"
+		],
+		"uvula": [
+			"Uvula"
+		],
+		"oesophagus": [
+			"Esophagus (خوراک کی نالی)",
+			"Esophagus"
+		],
+		"stomach": [
+			"Stomach"
+		],
+		"duodenum": [
+			"Duodenum"
+		],
+		"jejunum": [
+			"Jejunum"
+		],
+		"ileum": [
+			"Ileum"
+		],
+		"appendix": [
+			"Appendix (vermiform appendix)",
+			"Vermiform appendix"
+		],
+		"ascending_colon": [
+			"Ascending colon (سیکم کے ساتھ)",
+			"Ascending colon"
+		],
+		"transverse_colon": [
+			"Transverse colon"
+		],
+		"descending_colon": [
+			"Descending colon"
+		],
+		"sigmoid_colon": [
+			"Sigmoid colon"
+		],
+		"rectum": [
+			"Rectum"
+		],
+		"parotid": [
+			"Parotid glands"
+		],
+		"submandibular": [
+			"Submandibular glands"
+		],
+		"sublingual": [
+			"Sublingual glands"
+		],
+		"liver_right": [
+			"Right lobe of liver"
+		],
+		"liver_left": [
+			"Left lobe of liver"
+		],
+		"liver_quadrate": [
+			"Quadrate lobe of liver"
+		],
+		"liver_caudate": [
+			"Caudate lobe of liver"
+		],
+		"gallbladder": [
+			"Gallbladder"
+		],
+		"bile_duct": [
+			"Bile duct (common bile duct)",
+			"Bile duct"
+		],
+		"pancreas": [
+			"Pancreas"
+		],
+		"kidney_r": [
+			"Right kidney"
+		],
+		"renal_pelvis_r": [
+			"Right renal pelvis"
+		],
+		"kidney_l": [
+			"Left kidney"
+		],
+		"renal_pelvis_l": [
+			"Left renal pelvis"
+		],
+		"ureters": [
+			"Ureters"
+		],
+		"bladder": [
+			"Urinary bladder"
+		],
+		"urethra": [
+			"Urethra"
+		],
+		"testes": [
+			"Testes (خصیے)",
+			"Testes"
+		],
+		"epididymis": [
+			"Epididymis"
+		],
+		"ductus_deferens": [
+			"Ductus deferens (vas deferens)",
+			"Ductus deferens"
+		],
+		"seminal_vesicles": [
+			"Seminal vesicles (منی کی تھیلیاں)",
+			"Seminal glands"
+		],
+		"prostate": [
+			"Prostate"
+		],
+		"corpus_cavernosum": [
+			"Corpus cavernosum"
+		],
+		"corpus_spongiosum": [
+			"Corpus spongiosum"
+		],
+		"glans": [
+			"Glans penis"
+		],
+		"ovaries": [
+			"Ovaries"
+		],
+		"uterine_tubes": [
+			"Uterine tubes (فیلوپین نالیاں)",
+			"Uterine tubes"
+		],
+		"uterus_body": [
+			"Body of uterus"
+		],
+		"cervix": [
+			"Cervix (رحم کا منہ)",
+			"Cervix of uterus"
+		],
+		"vagina": [
+			"Vagina"
+		],
+		"hypothalamus": [
+			"Hypothalamus"
+		],
+		"adenohypophysis": [
+			"Anterior pituitary (adenohypophysis)",
+			"Adenohypophysis"
+		],
+		"neurohypophysis": [
+			"Posterior pituitary (neurohypophysis)",
+			"Neurohypophysis"
+		],
+		"pineal": [
+			"Pineal gland"
+		],
+		"thyroid": [
+			"Thyroid gland"
+		],
+		"parathyroid_sup": [
+			"Superior parathyroid glands"
+		],
+		"parathyroid_inf": [
+			"Inferior parathyroid glands"
+		],
+		"thymus": [
+			"Thymus"
+		],
+		"adrenals": [
+			"Adrenal glands (suprarenal glands)",
+			"Suprarenal glands"
+		]
+	},
+	"groups": {
+		"nasal_cavity": [
+			"Nasal cavity"
+		],
+		"nasal_septum": [
+			"Nasal septum (نتھنوں کے درمیان کی دیوار)",
+			"Nasal septum"
+		],
+		"conchae": [
+			"Inferior nasal conchae (turbinates)",
+			"Inferior nasal conchae"
+		],
+		"frontal_sinus": [
+			"Frontal sinus"
+		],
+		"sphenoid_sinus": [
+			"Sphenoid sinus"
+		],
+		"ethmoid_cells": [
+			"Ethmoid sinuses (ethmoid air cells)",
+			"Ethmoid cells"
+		],
+		"pharynx": [
+			"Pharynx (حلق)",
+			"Pharynx"
+		],
+		"epiglottis": [
+			"Epiglottis"
+		],
+		"thyroid_cartilage": [
+			"Thyroid cartilage (گلے کا ابھار)",
+			"Thyroid cartilage"
+		],
+		"cricoid_cartilage": [
+			"Cricoid cartilage"
+		],
+		"arytenoid_cartilages": [
+			"Arytenoid cartilages"
+		],
+		"trachea": [
+			"Trachea (سانس کی نالی)",
+			"Trachea"
+		],
+		"bronchi": [
+			"Bronchi (سانس کی نالی کی شاخیں)",
+			"Bronchi"
+		],
+		"lung_r": [
+			"Right lung"
+		],
+		"lung_l": [
+			"Left lung"
+		],
+		"tongue": [
+			"Tongue"
+		],
+		"soft_palate": [
+			"Soft palate"
+		],
+		"uvula": [
+			"Uvula"
+		],
+		"oesophagus": [
+			"Esophagus (خوراک کی نالی)",
+			"Esophagus"
+		],
+		"stomach": [
+			"Stomach"
+		],
+		"duodenum": [
+			"Duodenum"
+		],
+		"jejunum": [
+			"Jejunum"
+		],
+		"ileum": [
+			"Ileum"
+		],
+		"appendix": [
+			"Appendix (vermiform appendix)",
+			"Vermiform appendix"
+		],
+		"ascending_colon": [
+			"Ascending colon (سیکم کے ساتھ)",
+			"Ascending colon"
+		],
+		"transverse_colon": [
+			"Transverse colon"
+		],
+		"descending_colon": [
+			"Descending colon"
+		],
+		"sigmoid_colon": [
+			"Sigmoid colon"
+		],
+		"rectum": [
+			"Rectum"
+		],
+		"parotid": [
+			"Parotid glands"
+		],
+		"submandibular": [
+			"Submandibular glands"
+		],
+		"sublingual": [
+			"Sublingual glands"
+		],
+		"liver": [
+			"Liver"
+		],
+		"gallbladder": [
+			"Gallbladder"
+		],
+		"bile_duct": [
+			"Bile duct (common bile duct)",
+			"Bile duct"
+		],
+		"pancreas": [
+			"Pancreas"
+		],
+		"kidney_r": [
+			"Right kidney"
+		],
+		"kidney_l": [
+			"Left kidney"
+		],
+		"ureters": [
+			"Ureters"
+		],
+		"bladder": [
+			"Urinary bladder"
+		],
+		"urethra": [
+			"Urethra"
+		],
+		"testes": [
+			"Testes (خصیے)",
+			"Testes"
+		],
+		"epididymis": [
+			"Epididymis"
+		],
+		"ductus_deferens": [
+			"Ductus deferens (vas deferens)",
+			"Ductus deferens"
+		],
+		"seminal_vesicles": [
+			"Seminal vesicles (منی کی تھیلیاں)",
+			"Seminal glands"
+		],
+		"prostate": [
+			"Prostate"
+		],
+		"penis": [
+			"Penis"
+		],
+		"ovaries": [
+			"Ovaries"
+		],
+		"uterine_tubes": [
+			"Uterine tubes (فیلوپین نالیاں)",
+			"Uterine tubes"
+		],
+		"uterus": [
+			"Uterus (رحم)",
+			"Uterus"
+		],
+		"vagina": [
+			"Vagina"
+		],
+		"hypothalamus": [
+			"Hypothalamus"
+		],
+		"pituitary": [
+			"Pituitary gland (hypophysis)",
+			"Pituitary gland"
+		],
+		"pineal": [
+			"Pineal gland"
+		],
+		"thyroid": [
+			"Thyroid gland"
+		],
+		"parathyroids": [
+			"Parathyroid glands"
+		],
+		"thymus": [
+			"Thymus"
+		],
+		"adrenals": [
+			"Adrenal glands (suprarenal glands)",
+			"Suprarenal glands"
+		]
+	},
+	"regions": {
+		"respiratory": "نظامِ تنفس",
+		"digestive": "نظامِ ہضم",
+		"urinary": "نظامِ بول",
+		"reproductive": "تولیدی نظام",
+		"endocrine": "غدودی نظام"
+	},
+	"subs": {
+		"nose": "ناک اور سائنس",
+		"pharynx": "Pharynx",
+		"larynx": "Larynx",
+		"airways": "Trachea اور bronchi",
+		"lungs": "پھیپھڑے",
+		"mouth": "منہ",
+		"oesophagus": "Pharynx اور esophagus",
+		"stomach": "معدہ",
+		"small": "چھوٹی آنت",
+		"large": "بڑی آنت",
+		"accessory": "معاون اعضا",
+		"kidneys": "گردے",
+		"ureters": "Ureters",
+		"bladder": "مثانہ اور urethra",
+		"testes": "Testes اور نالیاں",
+		"male_glands": "Prostate اور seminal vesicles",
+		"penis": "Penis",
+		"ovaries": "Ovaries اور uterine tubes",
+		"uterus": "رحم اور vagina",
+		"brain_glands": "دماغ",
+		"neck_glands": "گردن اور سینہ",
+		"abdominal_glands": "پیٹ اور پیڑو"
+	},
+	"tips": {},
+	"context": {}
+}

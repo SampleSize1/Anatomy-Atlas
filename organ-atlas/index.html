@@ -1,10 +1,9 @@
 <!doctype html>
-<html lang="en" data-atlas="organ" data-short="840">
+<html lang="en" data-atlas="organ">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0a0f14">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<link rel="canonical" href="https://samplesize1.com/tools/organ-atlas/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Organ Atlas">
 <meta property="og:description" content="Learn the organs of the respiratory, digestive, urinary, reproductive and endocrine systems on a 3D model. Study, practice and timed tests by system. Free, by SampleSize_1.">
@@ -16,6 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500;600&family=JetBrains+Mono:wght@400;700&display=swap">
+<link rel="stylesheet" href="../shell/shell.css">
 <link rel="stylesheet" href="../atlas-engine/atlas.css">
 <!-- Languages for the tools on this site (picking one, the menu, saving the choice) -->
 <script src="../js/language.js"></script>
@@ -49,9 +49,12 @@
       </a>
       <div class="mark" id="toolName">ORGAN <span>ATLAS</span></div>
     </div>
+    <div class="sub" data-i18n="sub">Learn every organ in the body</div>
   </div>
 
   <div class="prompt" id="prompt" aria-live="polite">
+    <button class="flank prev" id="prevBtn" type="button" aria-label="Previous" data-i18n-aria="prev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
+    <button class="flank next" id="nextBtn" type="button" aria-label="Next" data-i18n-aria="next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
     <div class="eyebrow" id="pEyebrow" data-i18n="loading_eyebrow">Loading</div>
     <div class="pname" id="pName" data-i18n="loading_name">Organs</div>
     <!-- Name it questions: the answer is typed here, in the name's place -->
@@ -65,15 +68,25 @@
     <div class="pmeta" id="pMeta">&nbsp;</div>
     <div class="ptip" id="pTip" hidden></div>
     <div class="pbar" id="pBarWrap"><i id="pBar"></i></div>
+    <!-- The result of a round, in the name's place (the engine fills it in): the model stays in view, coloured by how it went -->
+    <span class="pill" id="rBest" data-i18n="result_best" hidden>New best</span>
     <div class="review" id="review" hidden>
-      <div class="legend">
-        <span class="key ok"><i></i><b id="rOk">0</b> <span id="rOkLabel">correct</span></span>
-        <span class="key bad"><i></i><b id="rBad">0</b> <span id="rBadLabel">missed</span></span>
+      <div class="res-main">
+        <div class="res-score"><b id="rScore">0</b><span id="rTotal">/ 0</span></div>
+        <div class="res-tiles">
+          <div><b id="rTime">0:00</b><span data-i18n="stat_time">Time</span></div>
+          <div><b id="rAcc">0%</b><span data-i18n="stat_acc">Accuracy</span></div>
+          <div><b id="rStreak">0</b><span data-i18n="stat_streak">Streak</span></div>
+        </div>
       </div>
-      <p class="rhint" data-i18n="review_hint">Click any organ to see its name.</p>
-      <div class="row ractions">
+      <div class="res-actions">
         <button class="btn primary" id="rAgain" type="button" data-i18n="go_again">Go again</button>
         <button class="btn" id="rPractice" type="button" data-i18n="practise_misses">Practise the misses</button>
+      </div>
+      <div class="res-foot">
+        <span class="key ok"><i></i><b id="rOk">0</b> <span id="rOkLabel">correct</span></span>
+        <span class="key bad"><i></i><b id="rBad">0</b> <span id="rBadLabel">missed</span></span>
+        <span class="rhint" data-i18n="review_hint">Click any organ to see its name.</span>
       </div>
     </div>
   </div>
@@ -87,8 +100,8 @@
   <div class="leftcol">
     <nav class="rail" id="rail" aria-label="Organ systems" data-i18n-aria="rail_aria"></nav>
 
-    <!-- One place for everything that changes the viewpoint. Always open on desktop so the 1–0 keys are visible;
-         on phones it is a sheet opened from the View button. -->
+    <!-- One place for everything that changes the viewpoint, and for finding a piece by name. Always open on a
+         desktop, so the 1–0 keys are in view; on phones it is a sheet opened from the View button. -->
     <section class="viewcard" id="viewCard" aria-label="View" data-i18n-aria="view">
       <div class="vc-head">
         <h3 data-i18n="view">View</h3>
@@ -124,21 +137,18 @@
           <button type="button" data-v="right" title="The body’s own right" data-i18n="right" data-i18n-title="right_title">Right</button>
         </div>
       </div>
-      <div class="vc-sec">
-        <h4 data-i18n="look_from">Look from</h4>
-        <div class="views">
-          <button class="btn" type="button" data-view="front" data-i18n="front">Front</button>
-          <button class="btn" type="button" data-view="back" data-i18n="back">Back</button>
-          <button class="btn" type="button" data-view="left" title="Look at the body’s left side" data-i18n="look_left" data-i18n-title="look_left_title">Left</button>
-          <button class="btn" type="button" data-view="right" title="Look at the body’s right side" data-i18n="look_right" data-i18n-title="look_right_title">Right</button>
-        </div>
-      </div>
       <div class="vc-tools">
         <button class="btn" id="xrayBtn" type="button" aria-pressed="false" title="See through organs and click ones behind them (X)" data-i18n="xray" data-i18n-title="xray_title">X-ray</button>
         <button class="btn" id="peelBtn" type="button" aria-pressed="false" title="Click an organ to hide it and see what is behind it. Shift-click does the same." data-i18n="peel" data-i18n-title="peel_title">Peel mode</button>
         <button class="btn" id="bonesBtn" type="button" aria-pressed="true" title="Show or hide the skeleton around the organs (B)" data-i18n="bones_btn" data-i18n-title="bones_title">Bones</button>
-        <button class="btn" id="resetBtn" type="button" title="Re-frame the current zoom (R)" data-i18n="reset" data-i18n-title="reset_title">Reset view</button>
+        <button class="btn" id="resetBtn" type="button" data-i18n="reset" title="Re-frame the current zoom (R)" data-i18n-title="reset_title">Reset view</button>
         <button class="btn" id="unhideBtn" type="button" hidden>Show hidden</button>
+      </div>
+      <!-- Finding a piece by name (Explore) -->
+      <div class="vc-sec" id="searchBox">
+        <h4 data-i18n="find_bone">Find an organ</h4>
+        <input id="search" type="search" placeholder="e.g. liver, windpipe, adrenal" data-i18n-ph="search_ph" autocomplete="off">
+        <ul class="results-list" id="searchList"></ul>
       </div>
       <p class="hint narrow-only" data-i18n="view_hint_narrow">Zoom only moves the camera; the quiz carries on. Deep hides the outer organs. X-ray lets you tap organs behind others. Peel mode hides the organ you tap.</p>
     </section>
@@ -146,8 +156,10 @@
 
   <aside class="panel" id="panel" aria-label="Settings" data-i18n-aria="panel_aria">
     <button class="btn close-sheet" id="closeSheet" type="button" data-i18n="done">Done</button>
+    <!-- The same rows in the same order in every mode, so nothing moves: a row that doesn't apply is greyed out.
+         What each row does is behind its "?" (the engine fills it in). -->
     <section id="langBox">
-      <h3><label for="langSel" data-i18n="lang_title">Language</label></h3>
+      <div class="sec-h"><h3><label for="langSel" data-i18n="lang_title">Language</label></h3></div>
       <span class="lang-pick">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.7 2.6 15.3 0 18M12 3c-2.6 2.7-2.6 15.3 0 18"/></svg>
         <select id="langSel"></select>
@@ -155,56 +167,49 @@
       <p class="hint" id="langNote" style="margin-top:7px" hidden></p>
     </section>
     <section>
-      <h3 data-i18n="mode">Mode</h3>
+      <div class="sec-h"><h3 data-i18n="mode">Mode</h3><button class="help" type="button" data-help="mode" aria-label="What this does" data-i18n-aria="help_aria">i</button></div>
       <div class="seg" id="modeSeg">
-        <button type="button" data-v="study" data-i18n="mode_study">Study</button>
-        <button type="button" data-v="practice" data-i18n="mode_practice">Practice</button>
+        <button type="button" data-v="study" data-i18n="mode_study">Explore</button>
+        <button type="button" data-v="practice" data-i18n="mode_practice">Learn</button>
         <button type="button" data-v="test" data-i18n="mode_test">Test</button>
       </div>
-      <p class="hint" id="modeHint" style="margin-top:7px"></p>
     </section>
-    <section id="quizBox" hidden>
-      <h3 data-i18n="quiz">Questions</h3>
+    <section id="quizBox">
+      <div class="sec-h"><h3 data-i18n="quiz">Questions</h3><button class="help" type="button" data-help="quiz" aria-label="What this does" data-i18n-aria="help_aria">i</button></div>
       <div class="seg" id="quizSeg">
         <button type="button" data-v="find" data-i18n="quiz_find">Find it</button>
         <button type="button" data-v="name" data-i18n="quiz_name">Name it</button>
       </div>
     </section>
     <section>
-      <h3 data-i18n="bones">Organs</h3>
+      <div class="sec-h"><h3 data-i18n="bones">Organs</h3><button class="help" type="button" data-help="set" aria-label="What this does" data-i18n-aria="help_aria">i</button></div>
       <div class="seg" id="setSeg">
         <button type="button" data-v="names" data-i18n="set_names">Main</button>
         <button type="button" data-v="all" data-i18n="set_all">All</button>
       </div>
-      <p class="hint" id="setHint" style="margin-top:7px"></p>
     </section>
-    <section>
-      <h3 data-i18n="hints">Hints</h3>
-      <div class="seg" id="hintSeg">
-        <button type="button" data-v="on" data-i18n="hints_on">Hints on</button>
-        <button type="button" data-v="off" data-i18n="hints_off">Hints off</button>
-      </div>
-      <p class="hint" style="margin-top:7px" id="hintHint"></p>
-    </section>
-    <section id="notesBox">
-      <div class="seg" id="notesSeg">
-        <button type="button" data-v="on" data-i18n="notes_on">Notes on</button>
-        <button type="button" data-v="off" data-i18n="notes_off">Notes off</button>
+    <section class="sw">
+      <div class="sec-h"><h3 data-i18n="hints">Hints</h3><button class="help" type="button" data-help="hints" aria-label="What this does" data-i18n-aria="help_aria">i</button>
+        <div class="seg" id="hintSeg"><button type="button" data-v="on" data-i18n="on">On</button><button type="button" data-v="off" data-i18n="off">Off</button></div>
       </div>
     </section>
-    <section id="searchBox" hidden>
-      <h3 data-i18n="find_bone">Find an organ</h3>
-      <input id="search" type="search" placeholder="e.g. liver, windpipe, adrenal" data-i18n-ph="search_ph" autocomplete="off">
-      <ul class="results-list" id="searchList"></ul>
+    <section class="sw" id="notesBox">
+      <div class="sec-h"><h3 data-i18n="notes_title">Notes</h3><button class="help" type="button" data-help="notes" aria-label="What this does" data-i18n-aria="help_aria">i</button>
+        <div class="seg" id="notesSeg"><button type="button" data-v="on" data-i18n="on">On</button><button type="button" data-v="off" data-i18n="off">Off</button></div>
+      </div>
     </section>
     <section>
-      <div class="best" id="best"></div>
-      <div class="row" style="margin-top:8px">
+      <div class="row">
         <button class="btn primary" id="restartBtn" type="button" data-i18n="restart">Restart</button>
         <button class="btn" id="cleanBtn" type="button" data-i18n="clean">Clean view</button>
       </div>
-      <p class="hint" id="keysHint" style="margin-top:8px"></p>
+      <div class="best" id="best"></div>
+      <div class="know" id="know"></div>
     </section>
+    <div class="panel-foot">
+      <button class="linkbtn" id="prefsBtn" type="button" data-i18n="prefs">Preferences</button>
+      <button class="linkbtn wide-only" id="keysBtn" type="button" data-i18n="keys_title">Keys</button>
+    </div>
     <p class="credit" id="credit" data-i18n-html="credit">
       3D models: <a data-i18n-link="za" href="https://github.com/Z-Anatomy/The-blend" target="_blank" rel="noopener">Z-Anatomy</a>, based on
       <a data-i18n-link="bp" href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/desc.html" target="_blank" rel="noopener">BodyParts3D</a> © The Database Center for Life Science,
@@ -215,12 +220,12 @@
   </aside>
 
   <div class="dock">
-    <button class="btn" id="prevBtn" type="button" data-i18n="prev">← Previous</button>
-    <button class="btn" id="nextBtn" type="button" data-i18n="next">Next →</button>
-    <button class="btn" id="skipBtn" type="button">Show me</button>
-    <button class="btn" id="viewBtn" type="button" aria-controls="viewCard">View</button>
-    <button class="btn" id="settingsBtn" type="button" data-i18n="settings">Settings</button>
-    <button class="btn" id="cleanExit" type="button" data-i18n="exit_clean">Exit clean view</button>
+    <div class="dock-row">
+      <button class="btn" id="skipBtn" type="button">Show me</button>
+      <button class="btn" id="viewBtn" type="button" aria-controls="viewCard" data-i18n="view">View</button>
+      <button class="btn" id="settingsBtn" type="button" aria-controls="panel" data-i18n="settings">Settings</button>
+      <button class="btn" id="cleanExit" type="button" data-i18n="exit_clean">Exit clean view</button>
+    </div>
   </div>
 </div>
 
@@ -237,6 +242,46 @@
   </div>
 </div>
 
+<!-- Preferences: set once, kept in this browser. The name card's size and place hold for every atlas, the sound
+     for every tool on the site. -->
+<div class="overlay" id="prefs" hidden role="dialog" aria-modal="true" aria-labelledby="prefsTitle">
+  <div class="card dlg">
+    <div class="dlg-head"><h2 id="prefsTitle" data-i18n="prefs">Preferences</h2><button class="card-x" id="prefsClose" type="button" aria-label="Close" data-i18n-aria="card_close">×</button></div>
+    <section>
+      <h3 data-i18n="card_title">Name card</h3>
+      <label class="card-row"><span data-i18n="card_size">Size</span><input id="cardSize" type="range" min="60" max="200" step="5" value="100"><output id="cardSizeOut">100%</output></label>
+      <div class="card-row wide-only" id="placeRow"><span data-i18n="card_place">Place</span><div class="seg" id="placeSeg"><button type="button" data-v="top" data-i18n="card_top">Top</button><button type="button" data-v="bottom" data-i18n="card_bottom">Bottom</button></div></div>
+      <div class="card-row" id="styleRow"><span data-i18n="card_style">Style</span><div class="seg" id="styleSeg"><button type="button" data-v="card" data-i18n="card_card">Card</button><button type="button" data-v="flat" data-i18n="card_flat">Gradient</button></div></div>
+    </section>
+    <section id="soundBox">
+      <div class="card-row"><span data-i18n="sound_title">Sound</span><div class="seg" id="soundSeg"><button type="button" data-v="on" data-i18n="on">On</button><button type="button" data-v="off" data-i18n="off">Off</button></div></div>
+    </section>
+  </div>
+</div>
+
+<!-- The keys, for the mode in use (the engine fills the list in) -->
+<div class="overlay" id="keys" hidden role="dialog" aria-modal="true" aria-labelledby="keysTitle">
+  <div class="card dlg">
+    <div class="dlg-head"><h2 id="keysTitle" data-i18n="keys_title">Keys</h2><button class="card-x" id="keysClose" type="button" aria-label="Close" data-i18n-aria="card_close">×</button></div>
+    <ul class="keys-list" id="keysList"></ul>
+  </div>
+</div>
+
+<!-- First visit: the three modes, one line each (the engine fills the lines in and shows it once) -->
+<div class="overlay" id="start" hidden role="dialog" aria-modal="true" aria-labelledby="startTitle">
+  <div class="card dlg start">
+    <div class="dlg-head"><div class="eyebrow" id="startName"></div><button class="card-x" id="startClose" type="button" aria-label="Close" data-i18n-aria="card_close">×</button></div>
+    <h2 id="startTitle" data-i18n="start_q">What would you like to do?</h2>
+    <div class="start-modes" id="startModes">
+      <button type="button" data-mode="study"><b data-i18n="mode_study">Explore</b><span></span></button>
+      <button type="button" data-mode="practice"><b data-i18n="mode_practice">Learn</b><span></span></button>
+      <button type="button" data-mode="test"><b data-i18n="mode_test">Test</b><span></span></button>
+    </div>
+    <p class="hint" data-i18n="start_foot">You can switch at any time.</p>
+  </div>
+</div>
+
+
 <div class="overlay" id="loading">
   <div class="card">
     <h2>Organ Atlas</h2>
@@ -247,6 +292,8 @@
 
 <!-- Saved progress (scores, settings) for the tools on this site: stays in this browser -->
 <script src="../js/progress.js"></script>
+<!-- The site's sounds, made in the browser: on or off for every tool (the Sound switch, or M) -->
+<script src="../js/sound.js"></script>
 
 <script type="importmap">
 { "imports": {
@@ -260,10 +307,36 @@
    on the site, then the browser's, then English. Picked before the app runs, so the loading card is in it too. */
 SiteLanguage.start({
   tool: 'organ-atlas',
-  langs: ['en'],
+  langs: ['en', 'ar', 'bn', 'de', 'el', 'es', 'fa', 'fr', 'he', 'hi', 'hu', 'id', 'it', 'ja', 'ko', 'la', 'nl', 'pl', 'pt', 'ru', 'sv', 'tr', 'uk', 'ur', 'vi', 'zh', 'zht'],
+  namesOnly: ['la'],   // names in that language, the rest of the page in English
   legacy: ['organatlas.lang'],   // where the choice was saved before the site-wide helper
   // start-up text, shown before the atlas's code runs ({err} is filled in)
-  boot: {"en": {"loading": "Loading the 3D organs…", "start_fail": "Organ Atlas couldn’t start ({err}). Try reloading. If it keeps happening in this browser only, an extension or privacy setting is probably blocking part of the page.", "engine_fail": "The 3D engine didn’t load. A content blocker, DNS filter or strict privacy setting may be blocking this page’s scripts.", "webgl_fail": "This browser has 3D graphics (WebGL) switched off or unavailable, so the organs can’t be drawn. In Firefox, check that webgl.disabled is false in about:config and that hardware acceleration is on.", "model_fail": "The organ model didn’t load. Check your connection and reload the page.", "unknown": "unknown error"}},
+  boot: {"en": {"loading": "Loading the 3D organs…", "start_fail": "Organ Atlas couldn’t start ({err}). Try reloading. If it keeps happening in this browser only, an extension or privacy setting is probably blocking part of the page.", "engine_fail": "The 3D engine didn’t load. A content blocker, DNS filter or strict privacy setting may be blocking this page’s scripts.", "webgl_fail": "This browser has 3D graphics (WebGL) switched off or unavailable, so the organs can’t be drawn. In Firefox, check that webgl.disabled is false in about:config and that hardware acceleration is on.", "model_fail": "The organ model didn’t load. Check your connection and reload the page.", "unknown": "unknown error"},
+    "ar": {"loading": "جارٍ تحميل الأعضاء ثلاثية الأبعاد…", "start_fail": "تعذّر تشغيل Organ Atlas ({err}). أعد تحميل الصفحة. إن حدث هذا في هذا المتصفح وحده، فربما تحجب إضافة أو إعداد خصوصية جزءًا من الصفحة.", "engine_fail": "لم يُحمَّل محرك الرسوم ثلاثية الأبعاد. قد يحجب مانع محتوى أو مرشّح DNS أو إعداد خصوصية صارم نصوص هذه الصفحة البرمجية.", "webgl_fail": "الرسوم ثلاثية الأبعاد (WebGL) معطّلة أو غير متاحة في هذا المتصفح، فلا يمكن رسم النموذج. في Firefox، تحقق من أن webgl.disabled في about:config قيمته false وأن تسريع العتاد مفعّل.", "model_fail": "لم يُحمَّل نموذج الأعضاء. تحقق من اتصالك وأعد تحميل الصفحة.", "unknown": "خطأ غير معروف"},
+    "bn": {"loading": "অঙ্গ 3D-তে লোড হচ্ছে…", "start_fail": "Organ Atlas চালু করা যায়নি ({err})। পাতাটি রিলোড করে দেখুন। শুধু এই ব্রাউজারেই বারবার এমন হলে সম্ভবত কোনো এক্সটেনশন বা গোপনীয়তার সেটিং পাতার একটি অংশ আটকে দিচ্ছে।", "engine_fail": "3D ইঞ্জিন লোড হয়নি। কোনো কনটেন্ট ব্লকার, DNS ফিল্টার বা কড়া গোপনীয়তার সেটিং পাতার স্ক্রিপ্ট আটকে দিতে পারে।", "webgl_fail": "এই ব্রাউজারে 3D গ্রাফিক্স (WebGL) বন্ধ বা পাওয়া যাচ্ছে না, তাই মডেলটি আঁকা যাচ্ছে না। Firefox-এ: about:config-এ দেখুন webgl.disabled false আছে আর হার্ডওয়্যার অ্যাক্সিলারেশন চালু আছে।", "model_fail": "অঙ্গের মডেল লোড হয়নি। সংযোগ দেখে পাতাটি রিলোড করুন।", "unknown": "অজানা ত্রুটি"},
+    "de": {"loading": "Die 3D-Organe werden geladen …", "start_fail": "Organ Atlas konnte nicht starten ({err}). Lade die Seite neu. Wenn das nur in diesem Browser passiert, blockiert wahrscheinlich eine Erweiterung oder Datenschutzeinstellung einen Teil der Seite.", "engine_fail": "Die 3D-Engine wurde nicht geladen. Ein Inhaltsblocker, DNS-Filter oder eine strenge Datenschutzeinstellung blockiert möglicherweise die Skripte dieser Seite.", "webgl_fail": "In diesem Browser ist 3D-Grafik (WebGL) ausgeschaltet oder nicht verfügbar, daher kann das Modell nicht gezeichnet werden. Prüfe in Firefox, ob webgl.disabled in about:config auf false steht und die Hardwarebeschleunigung aktiv ist.", "model_fail": "Das Organmodell wurde nicht geladen. Prüfe deine Verbindung und lade die Seite neu.", "unknown": "unbekannter Fehler"},
+    "el": {"loading": "Φόρτωση των οργάνων σε 3D…", "start_fail": "Το Organ Atlas δεν μπόρεσε να ξεκινήσει ({err}). Δοκιμάστε να φορτώσετε ξανά τη σελίδα. Αν συμβαίνει μόνο σε αυτόν τον φυλλομετρητή, μάλλον κάποια επέκταση ή ρύθμιση απορρήτου μπλοκάρει μέρος της σελίδας.", "engine_fail": "Η μηχανή 3D δεν φορτώθηκε. Κάποιο πρόγραμμα αποκλεισμού περιεχομένου, φίλτρο DNS ή αυστηρή ρύθμιση απορρήτου ίσως μπλοκάρει τα σενάρια της σελίδας.", "webgl_fail": "Σε αυτόν τον φυλλομετρητή τα γραφικά 3D (WebGL) είναι απενεργοποιημένα ή μη διαθέσιμα, οπότε το μοντέλο δεν μπορεί να σχεδιαστεί. Στον Firefox: ελέγξτε ότι στο about:config το webgl.disabled είναι false και ότι η επιτάχυνση υλικού είναι ενεργή.", "model_fail": "Το μοντέλο των οργάνων δεν φορτώθηκε. Ελέγξτε τη σύνδεσή σας και φορτώστε ξανά τη σελίδα.", "unknown": "άγνωστο σφάλμα"},
+    "es": {"loading": "Cargando los órganos en 3D…", "start_fail": "Organ Atlas no pudo iniciarse ({err}). Prueba a recargar. Si solo ocurre en este navegador, probablemente una extensión o un ajuste de privacidad esté bloqueando parte de la página.", "engine_fail": "El motor 3D no se cargó. Puede que un bloqueador de contenido, un filtro DNS o un ajuste de privacidad estricto esté bloqueando los scripts de esta página.", "webgl_fail": "Este navegador tiene los gráficos 3D (WebGL) desactivados o no disponibles, así que no se puede dibujar el modelo. En Firefox, comprueba que webgl.disabled sea false en about:config y que la aceleración por hardware esté activada.", "model_fail": "El modelo de los órganos no se cargó. Comprueba tu conexión y recarga la página.", "unknown": "error desconocido"},
+    "fa": {"loading": "در حال بارگذاری اندام‌ها سه‌بعدی…", "start_fail": "Organ Atlas راه‌اندازی نشد ({err}). صفحه را دوباره بارگذاری کنید. اگر فقط در این مرورگر رخ می‌دهد، احتمالاً یک افزونه یا تنظیم حریم خصوصی بخشی از صفحه را مسدود کرده است.", "engine_fail": "موتور سه‌بعدی بارگذاری نشد. ممکن است یک مسدودکنندهٔ محتوا، فیلتر DNS یا تنظیم سخت‌گیرانهٔ حریم خصوصی اسکریپت‌های این صفحه را مسدود کرده باشد.", "webgl_fail": "گرافیک سه‌بعدی (WebGL) در این مرورگر خاموش یا در دسترس نیست، پس مدل کشیده نمی‌شود. در Firefox بررسی کنید که webgl.disabled در about:config برابر false باشد و شتاب‌دهی سخت‌افزاری روشن باشد.", "model_fail": "مدل اندام‌ها بارگذاری نشد. اتصالتان را بررسی کنید و صفحه را دوباره بارگذاری کنید.", "unknown": "خطای ناشناخته"},
+    "fr": {"loading": "Chargement des organes en 3D…", "start_fail": "Organ Atlas n’a pas pu démarrer ({err}). Rechargez la page. Si cela ne se produit que dans ce navigateur, une extension ou un paramètre de confidentialité bloque probablement une partie de la page.", "engine_fail": "Le moteur 3D ne s’est pas chargé. Un bloqueur de contenu, un filtre DNS ou un paramètre de confidentialité strict bloque peut-être les scripts de cette page.", "webgl_fail": "Les graphismes 3D (WebGL) sont désactivés ou indisponibles dans ce navigateur : le modèle ne peut donc pas s’afficher. Dans Firefox, vérifiez que webgl.disabled vaut false dans about:config et que l’accélération matérielle est activée.", "model_fail": "Le modèle des organes ne s’est pas chargé. Vérifiez votre connexion et rechargez la page.", "unknown": "erreur inconnue"},
+    "he": {"loading": "טוען את האיברים בתלת־ממד…", "start_fail": "לא ניתן היה להפעיל את Organ Atlas ({err}). טענו מחדש את הדף. אם זה קורה רק בדפדפן הזה, כנראה שתוסף או הגדרת פרטיות חוסמים חלק מהדף.", "engine_fail": "מנוע התלת־ממד לא נטען. ייתכן שחוסם תוכן, מסנן DNS או הגדרת פרטיות מחמירה חוסמים את הסקריפטים של הדף.", "webgl_fail": "גרפיקת תלת־ממד (WebGL) כבויה או לא זמינה בדפדפן הזה, ולכן אי אפשר לצייר את המודל. ב־Firefox, בדקו ש־webgl.disabled ב־about:config מוגדר ל־false ושהאצת החומרה פועלת.", "model_fail": "מודל האיברים לא נטען. בדקו את החיבור וטענו מחדש את הדף.", "unknown": "שגיאה לא ידועה"},
+    "hi": {"loading": "अंग 3D में लोड हो रहे हैं…", "start_fail": "Organ Atlas शुरू नहीं हो सका ({err})। पेज फिर से लोड करके देखें। अगर यह सिर्फ़ इसी ब्राउज़र में होता रहे, तो शायद कोई एक्सटेंशन या प्राइवेसी सेटिंग पेज का कोई हिस्सा रोक रही है।", "engine_fail": "3D इंजन लोड नहीं हुआ। कोई कंटेंट ब्लॉकर, DNS फ़िल्टर या सख़्त प्राइवेसी सेटिंग पेज की स्क्रिप्ट रोक रही हो सकती है।", "webgl_fail": "इस ब्राउज़र में 3D ग्राफ़िक्स (WebGL) बंद हैं या उपलब्ध नहीं हैं, इसलिए मॉडल नहीं बन सकता। Firefox में: about:config में देखें कि webgl.disabled false है और हार्डवेयर एक्सेलरेशन चालू है।", "model_fail": "अंगों का मॉडल लोड नहीं हुआ। अपना कनेक्शन जाँचें और पेज फिर से लोड करें।", "unknown": "अज्ञात त्रुटि"},
+    "hu": {"loading": "A szervek betöltése 3D-ben…", "start_fail": "Nem sikerült elindítani: Organ Atlas ({err}). Próbáld újratölteni. Ha csak ebben a böngészőben fordul elő, valószínűleg egy bővítmény vagy egy adatvédelmi beállítás blokkolja az oldal egy részét.", "engine_fail": "A 3D-motor nem töltődött be. Egy tartalomblokkoló, DNS-szűrő vagy szigorú adatvédelmi beállítás blokkolhatja az oldal szkriptjeit.", "webgl_fail": "Ebben a böngészőben a 3D-grafika (WebGL) ki van kapcsolva vagy nem érhető el, így a modell nem rajzolható ki. Firefoxban: az about:config oldalon a webgl.disabled legyen false, és legyen bekapcsolva a hardveres gyorsítás.", "model_fail": "A szervmodell nem töltődött be. Ellenőrizd a kapcsolatot, és töltsd újra az oldalt.", "unknown": "ismeretlen hiba"},
+    "id": {"loading": "Memuat organ 3D…", "start_fail": "Organ Atlas gagal dimulai ({err}). Coba muat ulang. Kalau terus terjadi hanya di browser ini, kemungkinan ekstensi atau pengaturan privasi memblokir sebagian halaman.", "engine_fail": "Mesin 3D tidak termuat. Pemblokir konten, filter DNS, atau pengaturan privasi yang ketat mungkin memblokir skrip halaman ini.", "webgl_fail": "Browser ini mematikan grafis 3D (WebGL) atau tidak mendukungnya, jadi modelnya tidak bisa digambar. Di Firefox, pastikan webgl.disabled di about:config bernilai false dan akselerasi perangkat keras menyala.", "model_fail": "Model organ tidak termuat. Periksa koneksimu lalu muat ulang halaman.", "unknown": "galat tidak diketahui"},
+    "it": {"loading": "Caricamento degli organi in 3D…", "start_fail": "Organ Atlas non è riuscito ad avviarsi ({err}). Prova a ricaricare. Se succede solo in questo browser, probabilmente un’estensione o un’impostazione della privacy blocca parte della pagina.", "engine_fail": "Il motore 3D non si è caricato. Un blocco dei contenuti, un filtro DNS o un’impostazione della privacy severa potrebbe bloccare gli script di questa pagina.", "webgl_fail": "In questo browser la grafica 3D (WebGL) è disattivata o non disponibile, quindi il modello non può essere disegnato. In Firefox, controlla che webgl.disabled sia false in about:config e che l’accelerazione hardware sia attiva.", "model_fail": "Il modello degli organi non si è caricato. Controlla la connessione e ricarica la pagina.", "unknown": "errore sconosciuto"},
+    "ja": {"loading": "3D の臓器を読み込んでいます…", "start_fail": "Organ Atlas を起動できませんでした（{err}）。再読み込みしてみてください。このブラウザでだけ繰り返し起きる場合は、拡張機能かプライバシー設定がページの一部をブロックしている可能性があります。", "engine_fail": "3D エンジンが読み込まれませんでした。コンテンツブロッカー、DNS フィルター、または厳しいプライバシー設定がこのページのスクリプトをブロックしている可能性があります。", "webgl_fail": "このブラウザでは 3D グラフィック（WebGL）がオフか使えないため、モデルを描けません。Firefox では about:config の webgl.disabled が false で、ハードウェアアクセラレーションがオンになっているか確認してください。", "model_fail": "臓器のモデルが読み込まれませんでした。接続を確認して、ページを再読み込みしてください。", "unknown": "不明なエラー"},
+    "ko": {"loading": "3D 장기를 불러오는 중…", "start_fail": "Organ Atlas를 시작하지 못했어요({err}). 새로고침해 보세요. 이 브라우저에서만 계속 그렇다면 확장 프로그램이나 개인 정보 보호 설정이 페이지 일부를 막고 있을 가능성이 커요.", "engine_fail": "3D 엔진이 로드되지 않았어요. 콘텐츠 차단기, DNS 필터, 엄격한 개인 정보 보호 설정이 이 페이지의 스크립트를 막고 있을 수 있어요.", "webgl_fail": "이 브라우저는 3D 그래픽(WebGL)이 꺼져 있거나 쓸 수 없어서 모델을 그릴 수 없어요. Firefox라면 about:config에서 webgl.disabled가 false이고 하드웨어 가속이 켜져 있는지 확인하세요.", "model_fail": "장기 모델이 로드되지 않았어요. 연결을 확인하고 페이지를 새로고침하세요.", "unknown": "알 수 없는 오류"},
+    "nl": {"loading": "De 3D-organen worden geladen…", "start_fail": "Organ Atlas kon niet starten ({err}). Laad de pagina opnieuw. Gebeurt het alleen in deze browser, dan blokkeert waarschijnlijk een extensie of privacyinstelling een deel van de pagina.", "engine_fail": "De 3D-engine is niet geladen. Een contentblocker, DNS-filter of strenge privacyinstelling blokkeert misschien de scripts van deze pagina.", "webgl_fail": "In deze browser staat 3D-graphics (WebGL) uit of is het niet beschikbaar, dus het model kan niet getekend worden. Controleer in Firefox of webgl.disabled op false staat in about:config en of hardwareversnelling aan staat.", "model_fail": "Het orgaanmodel is niet geladen. Controleer je verbinding en laad de pagina opnieuw.", "unknown": "onbekende fout"},
+    "pl": {"loading": "Wczytywanie narządów 3D…", "start_fail": "Organ Atlas nie mógł się uruchomić ({err}). Odśwież stronę. Jeśli dzieje się tak tylko w tej przeglądarce, część strony blokuje pewnie rozszerzenie lub ustawienie prywatności.", "engine_fail": "Silnik 3D się nie wczytał. Skrypty tej strony może blokować bloker treści, filtr DNS lub surowe ustawienie prywatności.", "webgl_fail": "Ta przeglądarka ma wyłączoną lub niedostępną grafikę 3D (WebGL), więc modelu nie da się narysować. W Firefoksie sprawdź, czy webgl.disabled ma wartość false w about:config i czy przyspieszanie sprzętowe jest włączone.", "model_fail": "Model narządów się nie wczytał. Sprawdź połączenie i odśwież stronę.", "unknown": "nieznany błąd"},
+    "pt": {"loading": "Carregando os órgãos em 3D…", "start_fail": "O Organ Atlas não conseguiu iniciar ({err}). Tente recarregar. Se isso só acontece neste navegador, provavelmente uma extensão ou configuração de privacidade está bloqueando parte da página.", "engine_fail": "O motor 3D não carregou. Um bloqueador de conteúdo, filtro de DNS ou configuração de privacidade rígida pode estar bloqueando os scripts desta página.", "webgl_fail": "Este navegador está com os gráficos 3D (WebGL) desativados ou indisponíveis, então o modelo não pode ser desenhado. No Firefox, verifique se webgl.disabled está como false em about:config e se a aceleração de hardware está ativada.", "model_fail": "O modelo dos órgãos não carregou. Verifique sua conexão e recarregue a página.", "unknown": "erro desconhecido"},
+    "ru": {"loading": "Загружаются 3D-органы…", "start_fail": "Organ Atlas не удалось запустить ({err}). Обновите страницу. Если это происходит только в этом браузере, часть страницы, вероятно, блокирует расширение или настройка конфиденциальности.", "engine_fail": "3D-движок не загрузился. Скрипты этой страницы может блокировать блокировщик контента, DNS-фильтр или строгая настройка конфиденциальности.", "webgl_fail": "В этом браузере 3D-графика (WebGL) выключена или недоступна, поэтому модель не может отобразиться. В Firefox проверьте, что webgl.disabled имеет значение false в about:config и что аппаратное ускорение включено.", "model_fail": "Модель органов не загрузилась. Проверьте подключение и обновите страницу.", "unknown": "неизвестная ошибка"},
+    "sv": {"loading": "Laddar organen i 3D…", "start_fail": "Organ Atlas kunde inte starta ({err}). Prova att ladda om. Om det fortsätter bara i den här webbläsaren blockerar troligen ett tillägg eller en sekretessinställning en del av sidan.", "engine_fail": "3D-motorn laddades inte. En innehållsblockerare, ett DNS-filter eller en sträng sekretessinställning kan blockera sidans skript.", "webgl_fail": "Den här webbläsaren har 3D-grafik (WebGL) avstängd eller otillgänglig, så modellen kan inte ritas. I Firefox: kontrollera att webgl.disabled är false i about:config och att hårdvaruacceleration är på.", "model_fail": "Organmodellen laddades inte. Kontrollera anslutningen och ladda om sidan.", "unknown": "okänt fel"},
+    "tr": {"loading": "3D organlar yükleniyor…", "start_fail": "Organ Atlas başlatılamadı ({err}). Sayfayı yeniden yüklemeyi deneyin. Bu yalnızca bu tarayıcıda tekrarlanıyorsa, büyük olasılıkla bir uzantı ya da gizlilik ayarı sayfanın bir kısmını engelliyordur.", "engine_fail": "3D motoru yüklenmedi. Bir içerik engelleyici, DNS filtresi ya da katı bir gizlilik ayarı bu sayfanın betiklerini engelliyor olabilir.", "webgl_fail": "Bu tarayıcıda 3D grafikler (WebGL) kapalı ya da kullanılamıyor, bu yüzden model çizilemiyor. Firefox'ta about:config içinde webgl.disabled değerinin false olduğunu ve donanım hızlandırmanın açık olduğunu kontrol edin.", "model_fail": "Organ modeli yüklenmedi. Bağlantınızı kontrol edip sayfayı yeniden yükleyin.", "unknown": "bilinmeyen hata"},
+    "uk": {"loading": "Завантажуються 3D-органи…", "start_fail": "Organ Atlas не вдалося запустити ({err}). Оновіть сторінку. Якщо це стається лише в цьому браузері, частину сторінки, імовірно, блокує розширення або налаштування приватності.", "engine_fail": "3D-рушій не завантажився. Скрипти цієї сторінки може блокувати блокувальник вмісту, DNS-фільтр або суворе налаштування приватності.", "webgl_fail": "У цьому браузері 3D-графіку (WebGL) вимкнено або вона недоступна, тож модель не може відобразитися. У Firefox перевірте, що webgl.disabled має значення false в about:config і що апаратне прискорення ввімкнено.", "model_fail": "Модель органів не завантажилася. Перевірте з’єднання й оновіть сторінку.", "unknown": "невідома помилка"},
+    "ur": {"loading": "اعضا 3D میں لوڈ ہو رہے ہیں…", "start_fail": "Organ Atlas شروع نہیں ہو سکا ({err})۔ صفحہ دوبارہ لوڈ کر کے دیکھیں۔ اگر یہ صرف اسی براؤزر میں بار بار ہو تو شاید کوئی ایکسٹینشن یا رازداری کی ترتیب صفحے کا کچھ حصہ روک رہی ہے۔", "engine_fail": "3D انجن لوڈ نہیں ہوا۔ کوئی کنٹینٹ بلاکر، DNS فلٹر یا سخت رازداری کی ترتیب صفحے کی اسکرپٹس روک سکتی ہے۔", "webgl_fail": "اس براؤزر میں 3D گرافکس (WebGL) بند یا دستیاب نہیں، اس لیے ماڈل نہیں بن سکتا۔ Firefox میں: about:config میں دیکھیں کہ webgl.disabled کی قدر false ہو اور ہارڈویئر ایکسیلیریشن آن ہو۔", "model_fail": "اعضا کا ماڈل لوڈ نہیں ہوا۔ اپنا کنکشن دیکھ کر صفحہ دوبارہ لوڈ کریں۔", "unknown": "نامعلوم خرابی"},
+    "vi": {"loading": "Đang tải cơ quan 3D…", "start_fail": "Organ Atlas không khởi động được ({err}). Hãy thử tải lại trang. Nếu chuyện này cứ lặp lại chỉ trong trình duyệt này, có lẽ một tiện ích mở rộng hoặc cài đặt quyền riêng tư đang chặn một phần trang.", "engine_fail": "Công cụ 3D không tải được. Có thể trình chặn nội dung, bộ lọc DNS hoặc cài đặt quyền riêng tư nghiêm ngặt đang chặn các tập lệnh của trang này.", "webgl_fail": "Trình duyệt này đã tắt hoặc không có đồ họa 3D (WebGL), nên không vẽ được mô hình. Trong Firefox, hãy kiểm tra webgl.disabled trong about:config là false và tăng tốc phần cứng đang bật.", "model_fail": "Mô hình cơ quan không tải được. Hãy kiểm tra kết nối rồi tải lại trang.", "unknown": "lỗi không xác định"},
+    "zh": {"loading": "正在加载 3D 器官…", "start_fail": "Organ Atlas 无法启动（{err}）。请尝试重新加载。如果只在这个浏览器里反复出现，可能是某个扩展或隐私设置拦截了页面的一部分。", "engine_fail": "3D 引擎没有加载。可能是内容拦截器、DNS 过滤器或严格的隐私设置拦截了本页的脚本。", "webgl_fail": "这个浏览器关闭了 3D 图形（WebGL）或无法使用，因此无法绘制模型。在 Firefox 中，请检查 about:config 里的 webgl.disabled 是否为 false，并确认硬件加速已开启。", "model_fail": "器官模型没有加载。请检查网络连接后重新加载页面。", "unknown": "未知错误"},
+    "zht": {"loading": "正在載入 3D 器官…", "start_fail": "Organ Atlas 無法啟動（{err}）。請嘗試重新載入。如果只在這個瀏覽器裡反覆出現，可能是某個擴充功能或隱私設定攔截了頁面的一部分。", "engine_fail": "3D 引擎沒有載入。可能是內容攔截器、DNS 過濾器或嚴格的隱私設定攔截了本頁的指令碼。", "webgl_fail": "這個瀏覽器關閉了 3D 圖形（WebGL）或無法使用，因此無法繪製模型。在 Firefox 中，請檢查 about:config 裡的 webgl.disabled 是否為 false，並確認硬體加速已開啟。", "model_fail": "器官模型沒有載入。請檢查網路連線後重新載入頁面。", "unknown": "未知錯誤"}},
 });
 </script>
 
@@ -329,7 +402,6 @@ await startAtlas({
   // A click counts only where it lands, and the heart blocks it
   clicks: 'exact',
   clickableContext: { bone: false, heart: true, muscle: false },
-  escClearsSelection: false,
   peekOutsideList: false,    // in Study, a click on an organ that isn't in the current list does nothing
   calloutNearSide: false,
 
@@ -358,7 +430,7 @@ await startAtlas({
 
   // Practice and Test can ask for the name to be typed: the organ solid in the ghost skeleton, the other organs (of
   // every system) all but gone, the heart faint
-  nameIt: { rest: 0.03, faint: { heart: 0.12 }, filler: ['the', 'gland', 'glands'] },
+  nameIt: { rest: 0.03, faint: { heart: 0.12 }, filler: ['the', 'gland', 'glands', 'glandula', 'glandulae', 'druse', 'drusen', 'glandulas', 'glande', 'glandes', 'ghiandola', 'ghiandole', 'klier', 'klieren', 'gruczol', 'gruczoly', 'железа', 'железы', 'залоза', 'залози', 'kelenjar', 'bez', 'bezi', 'bezleri', 'tuyen', 'mirigy', 'mirigyek', 'αδενας', 'αδενες'] },
 
   noteRows: ['does', 'trained'],
   noteBreaks: false,

@@ -1,0 +1,2848 @@
+{
+	"ui": {
+		"canvas_aria": "3D কঙ্কাল। ঘোরাতে টানুন, জুম করতে স্ক্রল বা পিঞ্চ করুন, বেছে নিতে হাড়ের কোনো অংশে ক্লিক করুন।",
+		"rail_aria": "হাড়",
+		"loading_name": "হাড়ের চিহ্ন",
+		"sub": "প্রতিটি হাড়ের চিহ্ন শিখুন",
+		"review_hint": "নাম দেখতে যেকোনো চিহ্নে ক্লিক করুন।",
+		"voice_title": "ভয়েস কমান্ড (V), শুধু ইংরেজিতে। একটি হাড়ের নাম বলুন, যেমন “left femur”, “scapula”, “sphenoid” বা “whole skeleton”।",
+		"layer_2": "",
+		"layer_3": "",
+		"layer_1_title": "সবকিছু",
+		"layer_2_title": "",
+		"xray_title": "হাড়ের ভেতর দিয়ে দেখুন আর তার উল্টো দিকের চিহ্নে ক্লিক করুন (X)",
+		"peel_title": "কোনো চিহ্ন লুকিয়ে তার পেছনে কী আছে দেখতে তাতে ক্লিক করুন। Shift-ক্লিকেও একই হয়।",
+		"bones_btn": "কঙ্কাল",
+		"bones_title": "যে হাড় নিয়ে কাজ করছেন না সেগুলো দেখান বা লুকান (B)",
+		"view_hint_narrow": "জুম শুধু ক্যামেরা সরায়; কুইজ চলতে থাকে। এক্স-রে দিয়ে হাড়ের উল্টো দিকের চিহ্নে চাপ দিতে পারেন। লুকানোর মোড যে চিহ্নে চাপ দেন সেটি লুকায়।",
+		"bones": "চিহ্ন",
+		"set_names": "প্রধান 218",
+		"set_all": "সব 350",
+		"set_hint_names": "যে 218টি হাড়ের চিহ্ন শারীরস্থানের প্রথম কোর্সের ল্যাব পরীক্ষায় চাওয়া হয়।",
+		"set_hint_all": "সব 350টি: আঞ্চলিক শারীরস্থান কোর্সের সূক্ষ্ম চিহ্ন যোগ করে, আর প্রতিটি সাধারণ কশেরুকার অংশ আলাদা করে জিজ্ঞাসা করে।",
+		"find_bone": "চিহ্ন খুঁজুন",
+		"search_ph": "যেমন trochanter, acromion",
+		"what_all": "সব 350-এ যাওয়া",
+		"what_names": "প্রধান 218-এ যাওয়া",
+		"ctx_organ": "এটি {name}।",
+		"ctx_bone": "এটি {name}। এখানে এতে কোনো চিহ্ন দেওয়া নেই।",
+		"ctx_other": "এটি চিহ্নগুলোর একটি নয়।",
+		"thats_the_reveal": "এটি {name}। জ্বলজ্বলে চিহ্নে ক্লিক করুন।",
+		"voice_listening": "শুনছি… বলুন “left femur”, “scapula”, “sphenoid”, “whole skeleton”",
+		"study_meta": "{n}-এর মধ্যে {i} · এগোতে ← →, বা যেকোনো চিহ্নে ক্লিক করুন",
+		"peek_meta": "প্রধান সেটে নেই: এটি নিয়ে প্রশ্ন পেতে চিহ্ন সব 350-এ বদলান · তালিকায় ফিরতে ← →",
+		"no_bones": "এই বাছাইয়ে কোনো চিহ্ন নেই",
+		"reveal_eyebrow": "এই যে। জ্বলজ্বলে চিহ্নে ক্লিক করুন",
+		"rail_title": "একবারে একটি হাড় পড়ুন",
+		"whole_body": "পুরো কঙ্কাল",
+		"hint_study": "তীর দিয়ে প্রতিটি চিহ্ন পার হন, বা হাড়ের যেকোনো অংশে ক্লিক করে তার নাম, সেটি কী আর সেখানে কী লাগে বা কী যায় দেখুন। কোনো স্কোর নেই।",
+		"hint_practice": "প্রতিটি চিহ্ন খুঁজুন। ভুলগুলো কয়েকটি প্রশ্ন পরে ফিরে আসে যতক্ষণ না ঠিক হয়। হাড়টি ঘোরান: অনেক চিহ্ন তার পেছনে বা নিচে।",
+		"hint_test": "প্রতিটি চিহ্ন একবার, সময় ধরে, সাহায্য ছাড়া। আপনার সেরা স্কোর এই ব্রাউজারে রাখা হয়।",
+		"hints_hint_on": "যেখানে আছে, নামের সঙ্গে প্রচলিত পরিচয়ও থাকে, যেমন “Olecranon (কনুইয়ের সূঁচালো অংশ)”।",
+		"hints_hint_off": "শুধু শারীরস্থানিক নাম, যেমন “Olecranon” আর “Medial epicondyle of the humerus”।",
+		"keys_common": "<kbd>1</kbd>–<kbd>5</kbd> জুম · <kbd>Esc</kbd> বাছাই মুছুন, তারপর জুম আউট · <kbd>V</kbd> ভয়েস কমান্ড · <kbd>H</kbd> ইঙ্গিত · <kbd>X</kbd> এক্স-রে · <kbd>B</kbd> কঙ্কাল · <kbd>C</kbd> পরিষ্কার দৃশ্য · <kbd>R</kbd> দৃশ্য রিসেট",
+		"peel_on": "লুকানোর মোড চালু: চিহ্নে ক্লিক করলে সেটি লুকায়।",
+		"layer_toast": [
+			"সব",
+			"",
+			""
+		],
+		"ctx_tooth": "এটি একটি দাঁত। Tooth Atlas-এ সবগুলো আছে।",
+		"ctx_cartilage": "এটি {name}: তরুণাস্থি, হাড় নয়।",
+		"ctx_rest": "এটি {name}, তার নামযুক্ত চিহ্নগুলোর মাঝের অংশ।",
+		"what": "এটি কী:",
+		"clinic": "চিকিৎসায়:",
+		"zoom_all": "কঙ্কাল",
+		"zoom_skull": "খুলি",
+		"zoom_spine": "মেরুদণ্ড ও পাঁজর",
+		"zoom_leg": "পা",
+		"zoom_frontal": "Frontal bone",
+		"zoom_parietal": "Parietal bone ও sutures",
+		"one_parietal": [
+			"বাম দিকের Parietal bone ও sutures",
+			"ডান দিকের Parietal bone ও sutures"
+		],
+		"zoom_occipital": "Occipital bone",
+		"zoom_temporal": "Temporal bone",
+		"one_temporal": [
+			"বাম দিকের Temporal bone",
+			"ডান দিকের Temporal bone"
+		],
+		"zoom_sphenoid": "Sphenoid bone",
+		"zoom_ethmoid": "Ethmoid bone",
+		"zoom_face": "Maxilla, zygomatic ও palatine",
+		"one_face": [
+			"বাম দিকের Maxilla, zygomatic ও palatine",
+			"ডান দিকের Maxilla, zygomatic ও palatine"
+		],
+		"zoom_mandible": "Mandible ও hyoid",
+		"zoom_atlas": "Atlas (C1)",
+		"zoom_axis": "Axis (C2)",
+		"zoom_vertebrae": "Typical vertebrae",
+		"zoom_sacrum": "Sacrum",
+		"zoom_sternum": "Sternum",
+		"one_ribs": [
+			"বাম দিকের পাঁজর",
+			"ডান দিকের পাঁজর"
+		],
+		"zoom_clavicle": "Clavicle",
+		"one_clavicle": [
+			"বাম দিকের Clavicle",
+			"ডান দিকের Clavicle"
+		],
+		"zoom_scapula": "Scapula",
+		"one_scapula": [
+			"বাম দিকের Scapula",
+			"ডান দিকের Scapula"
+		],
+		"zoom_humerus": "Humerus",
+		"one_humerus": [
+			"বাম দিকের Humerus",
+			"ডান দিকের Humerus"
+		],
+		"zoom_radius": "Radius",
+		"one_radius": [
+			"বাম দিকের Radius",
+			"ডান দিকের Radius"
+		],
+		"zoom_ulna": "Ulna",
+		"one_ulna": [
+			"বাম দিকের Ulna",
+			"ডান দিকের Ulna"
+		],
+		"zoom_hip": "Hip bone",
+		"one_hip": [
+			"বাম দিকের Hip bone",
+			"ডান দিকের Hip bone"
+		],
+		"zoom_femur": "Femur",
+		"one_femur": [
+			"বাম দিকের Femur",
+			"ডান দিকের Femur"
+		],
+		"zoom_patella": "Patella",
+		"one_patella": [
+			"বাম দিকের Patella",
+			"ডান দিকের Patella"
+		],
+		"zoom_tibia": "Tibia",
+		"one_tibia": [
+			"বাম দিকের Tibia",
+			"ডান দিকের Tibia"
+		],
+		"zoom_fibula": "Fibula",
+		"one_fibula": [
+			"বাম দিকের Fibula",
+			"ডান দিকের Fibula"
+		],
+		"zoom_talus": "Talus",
+		"one_talus": [
+			"বাম দিকের Talus",
+			"ডান দিকের Talus"
+		],
+		"zoom_calcaneus": "Calcaneus",
+		"one_calcaneus": [
+			"বাম দিকের Calcaneus",
+			"ডান দিকের Calcaneus"
+		],
+		"zoom_b_navicular_bone": "Navicular",
+		"one_b_navicular_bone": [
+			"বাম দিকের Navicular",
+			"ডান দিকের Navicular"
+		],
+		"zoom_b_cuboid_bone": "Cuboid",
+		"one_b_cuboid_bone": [
+			"বাম দিকের Cuboid",
+			"ডান দিকের Cuboid"
+		],
+		"zoom_b_fifth_metatarsal_bone": "পঞ্চম metatarsal",
+		"one_b_fifth_metatarsal_bone": [
+			"বাম দিকের পঞ্চম metatarsal",
+			"ডান দিকের পঞ্চম metatarsal"
+		],
+		"zoom_b_first_metatarsal_bone": "প্রথম metatarsal",
+		"one_b_first_metatarsal_bone": [
+			"বাম দিকের প্রথম metatarsal",
+			"ডান দিকের প্রথম metatarsal"
+		],
+		"zoom_b_hamate_bone": "Hamate",
+		"one_b_hamate_bone": [
+			"বাম দিকের Hamate",
+			"ডান দিকের Hamate"
+		],
+		"zoom_b_scaphoid_bone": "Scaphoid",
+		"one_b_scaphoid_bone": [
+			"বাম দিকের Scaphoid",
+			"ডান দিকের Scaphoid"
+		],
+		"zoom_b_trapezium_bone": "Trapezium",
+		"one_b_trapezium_bone": [
+			"বাম দিকের Trapezium",
+			"ডান দিকের Trapezium"
+		],
+		"zoom_b_third_metacarpal_bone": "তৃতীয় metacarpal",
+		"one_b_third_metacarpal_bone": [
+			"বাম দিকের তৃতীয় metacarpal",
+			"ডান দিকের তৃতীয় metacarpal"
+		],
+		"zoom_b_proximal_phalanx_of_third_finger_of_hand": "মধ্যমার proximal phalanx",
+		"one_b_proximal_phalanx_of_third_finger_of_hand": [
+			"বাম দিকের মধ্যমার proximal phalanx",
+			"ডান দিকের মধ্যমার proximal phalanx"
+		],
+		"zoom_b_vertebra_c4": "Cervical vertebra (C4)",
+		"zoom_b_vertebra_t8": "Thoracic vertebra (T8)",
+		"zoom_b_vertebra_l3": "Lumbar vertebra (L3)",
+		"zoom_b_manubrium_of_sternum": "Manubrium",
+		"zoom_b_body_of_sternum": "Sternum-এর body",
+		"zoom_b_xiphoid_process": "Xiphoid process",
+		"zoom_b_sixth_rib": "একটি সাধারণ পাঁজর (ষষ্ঠ)",
+		"one_b_sixth_rib": [
+			"বাম দিকের একটি সাধারণ পাঁজর (ষষ্ঠ)",
+			"ডান দিকের একটি সাধারণ পাঁজর (ষষ্ঠ)"
+		],
+		"zoom_b_first_rib": "প্রথম পাঁজর",
+		"one_b_first_rib": [
+			"বাম দিকের প্রথম পাঁজর",
+			"ডান দিকের প্রথম পাঁজর"
+		],
+		"zoom_b_maxilla": "Maxilla",
+		"one_b_maxilla": [
+			"বাম দিকের Maxilla",
+			"ডান দিকের Maxilla"
+		],
+		"zoom_b_zygomatic_bone": "Zygomatic bone",
+		"one_b_zygomatic_bone": [
+			"বাম দিকের Zygomatic bone",
+			"ডান দিকের Zygomatic bone"
+		],
+		"zoom_b_palatine_bone": "Palatine bone",
+		"one_b_palatine_bone": [
+			"বাম দিকের Palatine bone",
+			"ডান দিকের Palatine bone"
+		],
+		"zoom_b_mandible": "Mandible",
+		"zoom_b_hyoid_bone": "Hyoid bone"
+	},
+	"units": {
+		"hip_bone_asis": [
+			"Anterior superior iliac spine (নিতম্বের সামনের সূঁচালো অংশ)",
+			"Anterior superior iliac spine"
+		],
+		"hip_bone_psis": [
+			"Posterior superior iliac spine (শ্রোণির পেছনের টোলের নিচে)",
+			"Posterior superior iliac spine"
+		],
+		"hip_bone_aiis": [
+			"Anterior inferior iliac spine"
+		],
+		"hip_bone_piis": [
+			"Posterior inferior iliac spine"
+		],
+		"hip_bone_tubercle_of_iliac_crest": [
+			"Tubercle of the iliac crest"
+		],
+		"hip_bone_pubic_tubercle": [
+			"Pubic tubercle"
+		],
+		"hip_bone_iliopubic_eminence": [
+			"Iliopubic eminence"
+		],
+		"hip_bone_ischial_spine": [
+			"Ischial spine"
+		],
+		"hip_bone_lunate_surface": [
+			"Lunate surface of the acetabulum"
+		],
+		"hip_bone_auricular_surface": [
+			"Auricular surface of the ilium"
+		],
+		"hip_bone_symphysial_surface": [
+			"Symphysial surface of the pubis"
+		],
+		"hip_bone_acetabular_notch": [
+			"Acetabular notch"
+		],
+		"hip_bone_acetabular_fossa": [
+			"Acetabular fossa"
+		],
+		"hip_bone_obturator_groove": [
+			"Obturator groove"
+		],
+		"hip_bone_anterior_gluteal_line": [
+			"Anterior gluteal line"
+		],
+		"hip_bone_posterior_gluteal_line": [
+			"Posterior gluteal line"
+		],
+		"hip_bone_inferior_gluteal_line": [
+			"Inferior gluteal line"
+		],
+		"hip_bone_arcuate_line": [
+			"Arcuate line"
+		],
+		"hip_bone_pecten_pubis": [
+			"Pecten pubis (pectineal line)"
+		],
+		"hip_bone_pubic_crest": [
+			"Pubic crest"
+		],
+		"hip_bone_greater_sciatic_notch": [
+			"Greater sciatic notch"
+		],
+		"hip_bone_lesser_sciatic_notch": [
+			"Lesser sciatic notch"
+		],
+		"hip_bone_obturator_foramen": [
+			"Obturator foramen"
+		],
+		"hip_bone_iliac_crest": [
+			"Iliac crest (নিতম্বের কিনারা, যেখানে হাত রাখেন)",
+			"Iliac crest"
+		],
+		"hip_bone_iliac_tuberosity": [
+			"Iliac tuberosity"
+		],
+		"hip_bone_ischial_tuberosity": [
+			"Ischial tuberosity (বসার হাড়)",
+			"Ischial tuberosity"
+		],
+		"hip_bone_iliac_fossa": [
+			"Iliac fossa"
+		],
+		"hip_bone_gluteal_surface": [
+			"Gluteal surface of the ilium"
+		],
+		"hip_bone_superior_pubic_ramus": [
+			"Superior pubic ramus"
+		],
+		"hip_bone_inferior_pubic_ramus": [
+			"Inferior pubic ramus"
+		],
+		"hip_bone_ischial_ramus": [
+			"Ramus of the ischium"
+		],
+		"hip_bone_body_of_pubis": [
+			"Body of the pubis"
+		],
+		"hip_bone_body_of_ischium": [
+			"Body of the ischium"
+		],
+		"hip_bone_body_of_ilium": [
+			"Body of the ilium"
+		],
+		"femur_fovea_capitis": [
+			"Fovea capitis"
+		],
+		"femur_head": [
+			"Head of the femur (নিতম্বসন্ধির বল)",
+			"Head of the femur"
+		],
+		"femur_quadrate_tubercle": [
+			"Quadrate tubercle"
+		],
+		"femur_lesser_trochanter": [
+			"Lesser trochanter"
+		],
+		"femur_intertrochanteric_crest": [
+			"Intertrochanteric crest"
+		],
+		"femur_intertrochanteric_line": [
+			"Intertrochanteric line"
+		],
+		"femur_trochanteric_fossa": [
+			"Trochanteric fossa"
+		],
+		"femur_neck": [
+			"Neck of the femur"
+		],
+		"femur_greater_trochanter": [
+			"Greater trochanter (নিতম্বের পাশে যে উঁচু অংশ অনুভব করা যায়)",
+			"Greater trochanter"
+		],
+		"femur_adductor_tubercle": [
+			"Adductor tubercle"
+		],
+		"femur_medial_epicondyle": [
+			"Medial epicondyle of the femur (হাঁটুর ভেতরের দিকের হাড়ের উঁচু অংশ)",
+			"Medial epicondyle of the femur"
+		],
+		"femur_lateral_epicondyle": [
+			"Lateral epicondyle of the femur (হাঁটুর বাইরের দিকের হাড়ের উঁচু অংশ)",
+			"Lateral epicondyle of the femur"
+		],
+		"femur_patellar_surface": [
+			"Patellar surface (যে খাঁজে হাঁটুর বাটি পিছলে চলে)",
+			"Patellar surface"
+		],
+		"femur_intercondylar_fossa": [
+			"Intercondylar fossa"
+		],
+		"femur_medial_condyle": [
+			"Medial condyle of the femur"
+		],
+		"femur_lateral_condyle": [
+			"Lateral condyle of the femur"
+		],
+		"femur_gluteal_tuberosity": [
+			"Gluteal tuberosity"
+		],
+		"femur_pectineal_line": [
+			"Pectineal line of the femur"
+		],
+		"femur_linea_aspera": [
+			"Linea aspera (Latin-এ \"খসখসে রেখা\")",
+			"Linea aspera"
+		],
+		"femur_medial_supracondylar_line": [
+			"Medial supracondylar line"
+		],
+		"femur_lateral_supracondylar_line": [
+			"Lateral supracondylar line"
+		],
+		"femur_popliteal_surface": [
+			"Popliteal surface"
+		],
+		"femur_shaft": [
+			"Body (shaft) of the femur"
+		],
+		"patella_apex": [
+			"Apex of the patella"
+		],
+		"patella_base": [
+			"Base of the patella"
+		],
+		"patella_articular_surface": [
+			"Articular surface of the patella"
+		],
+		"patella_anterior_surface": [
+			"Anterior surface of the patella (হাঁটুর বাটির সামনের দিক)",
+			"Anterior surface of the patella"
+		],
+		"tibia_intercondylar_eminence": [
+			"Intercondylar eminence"
+		],
+		"tibia_gerdys_tubercle": [
+			"Tubercle of the iliotibial tract (Gerdy's tubercle)"
+		],
+		"tibia_fibular_facet": [
+			"Fibular articular facet of the tibia"
+		],
+		"tibia_tibial_tuberosity": [
+			"Tibial tuberosity (হাঁটুর বাটির নিচের উঁচু অংশ)",
+			"Tibial tuberosity"
+		],
+		"tibia_soleal_line": [
+			"Soleal line"
+		],
+		"tibia_anterior_border": [
+			"Anterior border of the tibia (নলা)",
+			"Anterior border of the tibia"
+		],
+		"tibia_interosseous_border": [
+			"Interosseous border of the tibia"
+		],
+		"tibia_fibular_notch": [
+			"Fibular notch"
+		],
+		"tibia_medial_malleolus": [
+			"Medial malleolus (গোড়ালির ভেতরের দিকের উঁচু অংশ)",
+			"Medial malleolus"
+		],
+		"tibia_inferior_articular_surface": [
+			"Inferior articular surface of the tibia"
+		],
+		"tibia_medial_condyle": [
+			"Medial condyle of the tibia"
+		],
+		"tibia_lateral_condyle": [
+			"Lateral condyle of the tibia"
+		],
+		"tibia_medial_surface": [
+			"Medial surface of the tibia (নলার সমতল অংশ)",
+			"Medial surface of the tibia"
+		],
+		"tibia_shaft": [
+			"Body (shaft) of the tibia"
+		],
+		"fibula_apex_of_head": [
+			"Apex (styloid process) of the head of the fibula"
+		],
+		"fibula_malleolar_fossa": [
+			"Malleolar fossa"
+		],
+		"fibula_interosseous_border": [
+			"Interosseous border of the fibula"
+		],
+		"fibula_head": [
+			"Head of the fibula (হাঁটুর ঠিক নিচে পায়ের বাইরের দিকে যে গাঁট অনুভব করা যায়)",
+			"Head of the fibula"
+		],
+		"fibula_neck": [
+			"Neck of the fibula"
+		],
+		"fibula_lateral_malleolus": [
+			"Lateral malleolus (গোড়ালির বাইরের দিকের উঁচু অংশ)",
+			"Lateral malleolus"
+		],
+		"fibula_shaft": [
+			"Body (shaft) of the fibula"
+		],
+		"calcaneus_fibular_trochlea": [
+			"Fibular trochlea (peroneal tubercle)",
+			"Fibular trochlea"
+		],
+		"calcaneus_posterior_talar_facet": [
+			"Posterior talar articular surface"
+		],
+		"calcaneus_cuboid_facet": [
+			"Articular surface for the cuboid"
+		],
+		"calcaneus_sustentaculum_tali": [
+			"Sustentaculum tali (talus-কে ধরে রাখা তাক)",
+			"Sustentaculum tali"
+		],
+		"calcaneus_calcaneal_tuberosity": [
+			"Calcaneal tuberosity (গোড়ালির পেছনের অংশ)",
+			"Calcaneal tuberosity"
+		],
+		"talus_lateral_process": [
+			"Lateral process of the talus"
+		],
+		"talus_trochlea": [
+			"Trochlea of the talus (গোড়ালিসন্ধির গম্বুজ)",
+			"Trochlea of the talus"
+		],
+		"talus_head": [
+			"Head of the talus"
+		],
+		"talus_posterior_process": [
+			"Posterior process of the talus"
+		],
+		"talus_neck": [
+			"Neck of the talus"
+		],
+		"navicular_bone_tuberosity": [
+			"Tuberosity of the navicular (পায়ের ভেতরের দিকে, গোড়ালির সামনের উঁচু অংশ)",
+			"Tuberosity of the navicular"
+		],
+		"cuboid_bone_groove": [
+			"Groove for the fibularis longus tendon (peroneal sulcus)",
+			"Groove for the fibularis longus tendon"
+		],
+		"fifth_metatarsal_bone_tuberosity": [
+			"Tuberosity of the fifth metatarsal (পায়ের বাইরের কিনারার মাঝামাঝি উঁচু অংশ)",
+			"Tuberosity of the fifth metatarsal"
+		],
+		"first_metatarsal_bone_head": [
+			"Head of a metatarsal (পায়ের পাতার সামনের গদি)",
+			"Head of a metatarsal"
+		],
+		"first_metatarsal_bone_base": [
+			"Base of a metatarsal"
+		],
+		"first_metatarsal_bone_shaft": [
+			"Body (shaft) of a metatarsal (body)",
+			"Body (shaft) of a metatarsal"
+		],
+		"clavicle_conoid_tubercle": [
+			"Conoid tubercle"
+		],
+		"clavicle_trapezoid_line": [
+			"Trapezoid line"
+		],
+		"clavicle_costoclavicular_impression": [
+			"Impression for the costoclavicular ligament (costal tuberosity)",
+			"Impression for the costoclavicular ligament"
+		],
+		"clavicle_subclavian_groove": [
+			"Subclavian groove"
+		],
+		"clavicle_sternal_end": [
+			"Sternal end of the clavicle"
+		],
+		"clavicle_acromial_end": [
+			"Acromial end of the clavicle"
+		],
+		"clavicle_shaft": [
+			"Body (shaft) of the clavicle"
+		],
+		"scapula_supraglenoid_tubercle": [
+			"Supraglenoid tubercle"
+		],
+		"scapula_infraglenoid_tubercle": [
+			"Infraglenoid tubercle"
+		],
+		"scapula_glenoid_cavity": [
+			"Glenoid cavity (কাঁধের সকেট)",
+			"Glenoid cavity"
+		],
+		"scapula_suprascapular_notch": [
+			"Suprascapular notch (scapular notch)",
+			"Suprascapular notch"
+		],
+		"scapula_spinoglenoid_notch": [
+			"Spinoglenoid notch (great scapular notch)",
+			"Spinoglenoid notch"
+		],
+		"scapula_superior_angle": [
+			"Superior angle of the scapula"
+		],
+		"scapula_inferior_angle": [
+			"Inferior angle of the scapula (কাঁধের ফলকের নিচের ডগা)",
+			"Inferior angle of the scapula"
+		],
+		"scapula_superior_border": [
+			"Superior border of the scapula"
+		],
+		"scapula_medial_border": [
+			"Medial border of the scapula (vertebral border: মেরুদণ্ডের সবচেয়ে কাছের কিনারা)",
+			"Medial border of the scapula"
+		],
+		"scapula_coracoid_process": [
+			"Coracoid process (কণ্ঠার হাড়ের বাইরের অংশের নিচে \"কাকের ঠোঁট\")",
+			"Coracoid process"
+		],
+		"scapula_acromion": [
+			"Acromion (কাঁধের হাড়ের সূঁচালো অংশ)",
+			"Acromion"
+		],
+		"scapula_neck": [
+			"Neck of the scapula"
+		],
+		"scapula_lateral_border": [
+			"Lateral border of the scapula (axillary border: বগলের সবচেয়ে কাছের কিনারা)",
+			"Lateral border of the scapula"
+		],
+		"scapula_spine": [
+			"Spine of the scapula (কাঁধের ফলকের পেছনে আড়াআড়ি যে উঁচু রেখা অনুভব করা যায়)",
+			"Spine of the scapula"
+		],
+		"scapula_supraspinous_fossa": [
+			"Supraspinous fossa"
+		],
+		"scapula_infraspinous_fossa": [
+			"Infraspinous fossa"
+		],
+		"scapula_subscapular_fossa": [
+			"Subscapular fossa"
+		],
+		"humerus_anatomical_neck": [
+			"Anatomical neck of the humerus"
+		],
+		"humerus_head": [
+			"Head of the humerus"
+		],
+		"humerus_crest_of_greater_tubercle": [
+			"Crest of the greater tubercle (lateral lip of the bicipital groove)",
+			"Crest of the greater tubercle"
+		],
+		"humerus_crest_of_lesser_tubercle": [
+			"Crest of the lesser tubercle (medial lip of the bicipital groove)",
+			"Crest of the lesser tubercle"
+		],
+		"humerus_intertubercular_sulcus": [
+			"Intertubercular sulcus (bicipital groove)",
+			"Intertubercular sulcus"
+		],
+		"humerus_lesser_tubercle": [
+			"Lesser tubercle"
+		],
+		"humerus_greater_tubercle": [
+			"Greater tubercle"
+		],
+		"humerus_surgical_neck": [
+			"Surgical neck of the humerus"
+		],
+		"humerus_capitulum": [
+			"Capitulum"
+		],
+		"humerus_trochlea": [
+			"Trochlea of the humerus"
+		],
+		"humerus_coronoid_fossa": [
+			"Coronoid fossa"
+		],
+		"humerus_radial_fossa": [
+			"Radial fossa"
+		],
+		"humerus_olecranon_fossa": [
+			"Olecranon fossa"
+		],
+		"humerus_groove_for_ulnar_nerve": [
+			"Groove for the ulnar nerve (যেখানে আঘাত লাগলে কনুই ঝিনঝিন করে)",
+			"Groove for the ulnar nerve"
+		],
+		"humerus_medial_epicondyle": [
+			"Medial epicondyle of the humerus (কনুইয়ের ভেতরের দিকের হাড়ের উঁচু অংশ)",
+			"Medial epicondyle of the humerus"
+		],
+		"humerus_lateral_epicondyle": [
+			"Lateral epicondyle of the humerus (কনুইয়ের বাইরের দিকের হাড়ের উঁচু অংশ)",
+			"Lateral epicondyle of the humerus"
+		],
+		"humerus_medial_supracondylar_ridge": [
+			"Medial supracondylar ridge"
+		],
+		"humerus_lateral_supracondylar_ridge": [
+			"Lateral supracondylar ridge"
+		],
+		"humerus_deltoid_tuberosity": [
+			"Deltoid tuberosity"
+		],
+		"humerus_radial_groove": [
+			"Radial groove (spiral groove)",
+			"Radial groove"
+		],
+		"humerus_shaft": [
+			"Body (shaft) of the humerus"
+		],
+		"radius_dorsal_tubercle": [
+			"Dorsal tubercle of the radius (Lister's tubercle)"
+		],
+		"radius_ulnar_notch": [
+			"Ulnar notch of the radius"
+		],
+		"radius_carpal_articular_surface": [
+			"Carpal articular surface of the radius"
+		],
+		"radius_styloid_process": [
+			"Styloid process of the radius (কবজির বুড়ো আঙুলের দিকের হাড়ের সূঁচালো অংশ)",
+			"Styloid process of the radius"
+		],
+		"radius_head": [
+			"Head of the radius"
+		],
+		"radius_neck": [
+			"Neck of the radius"
+		],
+		"radius_radial_tuberosity": [
+			"Radial tuberosity"
+		],
+		"radius_interosseous_border": [
+			"Interosseous border of the radius"
+		],
+		"radius_shaft": [
+			"Body (shaft) of the radius"
+		],
+		"ulna_radial_notch": [
+			"Radial notch of the ulna"
+		],
+		"ulna_trochlear_notch": [
+			"Trochlear notch"
+		],
+		"ulna_ulnar_tuberosity": [
+			"Tuberosity of the ulna"
+		],
+		"ulna_coronoid_process": [
+			"Coronoid process of the ulna"
+		],
+		"ulna_olecranon": [
+			"Olecranon (কনুইয়ের সূঁচালো অংশ)",
+			"Olecranon"
+		],
+		"ulna_styloid_process": [
+			"Styloid process of the ulna"
+		],
+		"ulna_head": [
+			"Head of the ulna"
+		],
+		"ulna_supinator_crest": [
+			"Supinator crest"
+		],
+		"ulna_interosseous_border": [
+			"Interosseous border of the ulna"
+		],
+		"ulna_shaft": [
+			"Body (shaft) of the ulna"
+		],
+		"hamate_bone_hook": [
+			"Hook of the hamate (hamulus)",
+			"Hook of the hamate"
+		],
+		"scaphoid_bone_tubercle": [
+			"Tubercle of the scaphoid"
+		],
+		"trapezium_bone_tubercle": [
+			"Tubercle of the trapezium (ridge of the trapezium)",
+			"Tubercle of the trapezium"
+		],
+		"third_metacarpal_bone_styloid_process": [
+			"Styloid process of the third metacarpal"
+		],
+		"third_metacarpal_bone_head": [
+			"Head of a metacarpal (আঙুলের গাঁট)",
+			"Head of a metacarpal"
+		],
+		"third_metacarpal_bone_base": [
+			"Base of a metacarpal"
+		],
+		"third_metacarpal_bone_shaft": [
+			"Body (shaft) of a metacarpal (body)",
+			"Body (shaft) of a metacarpal"
+		],
+		"proximal_phalanx_of_third_finger_of_hand_head": [
+			"Head of a phalanx"
+		],
+		"proximal_phalanx_of_third_finger_of_hand_base": [
+			"Base of a phalanx"
+		],
+		"proximal_phalanx_of_third_finger_of_hand_shaft": [
+			"Body (shaft) of a phalanx (body)",
+			"Body (shaft) of a phalanx"
+		],
+		"atlas_c1_facet_for_dens": [
+			"Facet for the dens"
+		],
+		"atlas_c1_anterior_tubercle": [
+			"Anterior tubercle of the atlas"
+		],
+		"atlas_c1_posterior_tubercle": [
+			"Posterior tubercle of the atlas"
+		],
+		"atlas_c1_groove_for_vertebral_artery": [
+			"Groove for the vertebral artery"
+		],
+		"atlas_c1_superior_articular_facet": [
+			"Superior articular surface of the atlas"
+		],
+		"atlas_c1_inferior_articular_facet": [
+			"Inferior articular surface of the atlas"
+		],
+		"atlas_c1_transverse_foramen": [
+			"Transverse foramen of the atlas"
+		],
+		"atlas_c1_transverse_process": [
+			"Transverse process of the atlas"
+		],
+		"atlas_c1_anterior_arch": [
+			"Anterior arch of the atlas"
+		],
+		"atlas_c1_posterior_arch": [
+			"Posterior arch of the atlas"
+		],
+		"atlas_c1_lateral_mass": [
+			"Lateral mass of the atlas"
+		],
+		"axis_c2_dens": [
+			"Dens (odontoid process) (odontoid process, যে খুঁটির ওপর atlas ঘোরে)",
+			"Dens (odontoid process)"
+		],
+		"axis_c2_superior_articular_facet": [
+			"Superior articular surface of the axis"
+		],
+		"axis_c2_transverse_foramen": [
+			"Transverse foramen of the axis"
+		],
+		"axis_c2_transverse_process": [
+			"Transverse process of the axis"
+		],
+		"axis_c2_spinous_process": [
+			"Spinous process of the axis (খুলির নিচে মাঝরেখায় প্রথম যে উঁচু অংশ অনুভব করা যায়)",
+			"Spinous process of the axis"
+		],
+		"axis_c2_lamina": [
+			"Lamina of the axis"
+		],
+		"axis_c2_body": [
+			"Body of the axis"
+		],
+		"vertebra_c4_transverse_foramen": [
+			"Transverse foramen"
+		],
+		"vertebra_c4_anterior_tubercle": [
+			"Anterior tubercle of a cervical transverse process"
+		],
+		"vertebra_c4_posterior_tubercle": [
+			"Posterior tubercle of a cervical transverse process"
+		],
+		"vertebra_c4_uncinate_process": [
+			"Uncinate process"
+		],
+		"vertebra_c4_pedicle": [
+			"Pedicle of a cervical vertebra"
+		],
+		"vertebra_c4_vertebral_foramen": [
+			"Vertebral foramen of a cervical vertebra"
+		],
+		"vertebra_c4_spinous_process": [
+			"Spinous process of a cervical vertebra"
+		],
+		"vertebra_c4_superior_articular_process": [
+			"Superior articular process of a cervical vertebra"
+		],
+		"vertebra_c4_inferior_articular_process": [
+			"Inferior articular process of a cervical vertebra"
+		],
+		"vertebra_c4_transverse_process": [
+			"Transverse process of a cervical vertebra"
+		],
+		"vertebra_c4_lamina": [
+			"Lamina of a cervical vertebra"
+		],
+		"vertebra_c4_body": [
+			"Body of a cervical vertebra"
+		],
+		"vertebra_t8_superior_costal_facet": [
+			"Superior costal facet"
+		],
+		"vertebra_t8_inferior_costal_facet": [
+			"Inferior costal facet"
+		],
+		"vertebra_t8_transverse_costal_facet": [
+			"Transverse costal facet"
+		],
+		"vertebra_t8_vertebral_foramen": [
+			"Vertebral foramen of a thoracic vertebra"
+		],
+		"vertebra_t8_transverse_process": [
+			"Transverse process of a thoracic vertebra"
+		],
+		"vertebra_t8_superior_articular_process": [
+			"Superior articular process of a thoracic vertebra"
+		],
+		"vertebra_t8_inferior_articular_process": [
+			"Inferior articular process of a thoracic vertebra"
+		],
+		"vertebra_t8_spinous_process": [
+			"Spinous process of a thoracic vertebra (পিঠের মাঝ বরাবর নিচে অনুভব করা উঁচু অংশগুলোর একটি)",
+			"Spinous process of a thoracic vertebra"
+		],
+		"vertebra_t8_pedicle": [
+			"Pedicle of a thoracic vertebra"
+		],
+		"vertebra_t8_lamina": [
+			"Lamina of a thoracic vertebra"
+		],
+		"vertebra_t8_body": [
+			"Body of a thoracic vertebra"
+		],
+		"vertebra_l3_vertebral_foramen": [
+			"Vertebral foramen of a lumbar vertebra"
+		],
+		"vertebra_l3_mammillary_process": [
+			"Mammillary process"
+		],
+		"vertebra_l3_spinous_process": [
+			"Spinous process of a lumbar vertebra (কোমরের মাঝখানে যে উঁচু অংশ অনুভব করা যায়)",
+			"Spinous process of a lumbar vertebra"
+		],
+		"vertebra_l3_transverse_process": [
+			"Transverse process of a lumbar vertebra"
+		],
+		"vertebra_l3_superior_articular_process": [
+			"Superior articular process of a lumbar vertebra"
+		],
+		"vertebra_l3_inferior_articular_process": [
+			"Inferior articular process of a lumbar vertebra"
+		],
+		"vertebra_l3_pedicle": [
+			"Pedicle of a lumbar vertebra"
+		],
+		"vertebra_l3_lamina": [
+			"Lamina of a lumbar vertebra"
+		],
+		"vertebra_l3_body": [
+			"Body of a lumbar vertebra"
+		],
+		"sacrum_anterior_sacral_foramina": [
+			"Anterior sacral foramina"
+		],
+		"sacrum_posterior_sacral_foramina": [
+			"Posterior sacral foramina"
+		],
+		"sacrum_sacral_hiatus": [
+			"Sacral hiatus"
+		],
+		"sacrum_sacral_canal": [
+			"Sacral canal"
+		],
+		"sacrum_sacral_cornu": [
+			"Sacral cornu (horn) (শিং)",
+			"Sacral cornu (horn)"
+		],
+		"sacrum_apex": [
+			"Apex of the sacrum"
+		],
+		"sacrum_auricular_surface": [
+			"Auricular surface of the sacrum (কানের আকারের পৃষ্ঠ)",
+			"Auricular surface of the sacrum"
+		],
+		"sacrum_promontory": [
+			"Sacral promontory"
+		],
+		"sacrum_base": [
+			"Base of the sacrum"
+		],
+		"sacrum_superior_articular_process": [
+			"Superior articular process of the sacrum"
+		],
+		"sacrum_sacral_tuberosity": [
+			"Sacral tuberosity"
+		],
+		"sacrum_lateral_sacral_crest": [
+			"Lateral sacral crest"
+		],
+		"sacrum_median_sacral_crest": [
+			"Median sacral crest"
+		],
+		"sacrum_transverse_ridges": [
+			"Transverse ridges of the sacrum"
+		],
+		"sacrum_ala": [
+			"Ala of the sacrum (ডানা)",
+			"Ala of the sacrum"
+		],
+		"manubrium_of_sternum_clavicular_notch": [
+			"Clavicular notch"
+		],
+		"manubrium_of_sternum_jugular_notch": [
+			"Jugular (suprasternal) notch (suprasternal notch: গলার গোড়ার খাঁজ)",
+			"Jugular (suprasternal) notch"
+		],
+		"manubrium_of_sternum_costal_notches": [
+			"Costal notches"
+		],
+		"manubrium_of_sternum_manubrium": [
+			"Manubrium of the sternum (হাতল)",
+			"Manubrium of the sternum"
+		],
+		"body_of_sternum_costal_notches": [
+			"Costal notches"
+		],
+		"body_of_sternum_sternal_angle": [
+			"Sternal angle (angle of Louis)",
+			"Sternal angle"
+		],
+		"body_of_sternum_body": [
+			"Body of the sternum"
+		],
+		"xiphoid_process_xiphoid_process": [
+			"Xiphoid process (বুকের হাড়ের নিচের ছোট ডগা)",
+			"Xiphoid process"
+		],
+		"sixth_rib_head": [
+			"Head of a rib"
+		],
+		"sixth_rib_tubercle": [
+			"Tubercle of a rib"
+		],
+		"sixth_rib_neck": [
+			"Neck of a rib"
+		],
+		"sixth_rib_costal_groove": [
+			"Costal groove"
+		],
+		"sixth_rib_angle": [
+			"Angle of a rib"
+		],
+		"sixth_rib_sternal_end": [
+			"Sternal (anterior) end of a rib"
+		],
+		"sixth_rib_shaft": [
+			"Body (shaft) of a rib (body)",
+			"Body (shaft) of a rib"
+		],
+		"first_rib_scalene_tubercle": [
+			"Scalene tubercle (প্রথম পাঁজরের ভেতরের কিনারায়, তার দুই খাঁজের মাঝের ছোট উঁচু অংশ)",
+			"Scalene tubercle"
+		],
+		"first_rib_groove_for_subclavian_artery": [
+			"Groove for the subclavian artery (scalene tubercle-এর ঠিক পেছনের খাঁজ)",
+			"Groove for the subclavian artery"
+		],
+		"first_rib_groove_for_subclavian_vein": [
+			"Groove for the subclavian vein (scalene tubercle-এর সামনের খাঁজ)",
+			"Groove for the subclavian vein"
+		],
+		"frontal_bone_supraorbital_foramen": [
+			"Supraorbital foramen (notch)"
+		],
+		"frontal_bone_supraorbital_margin": [
+			"Supraorbital margin (চোখের কোটরের হাড়ের ওপরের কিনারা)",
+			"Supraorbital margin"
+		],
+		"frontal_bone_zygomatic_process": [
+			"Zygomatic process of the frontal bone"
+		],
+		"frontal_bone_glabella": [
+			"Glabella (দুই ভ্রুর মাঝের মসৃণ জায়গা)",
+			"Glabella"
+		],
+		"frontal_bone_superciliary_arch": [
+			"Superciliary arch (ভ্রুর নিচের উঁচু রেখা)",
+			"Superciliary arch"
+		],
+		"frontal_bone_frontal_eminence": [
+			"Frontal eminence (কপালের গোলাকার উঁচু অংশ)",
+			"Frontal eminence"
+		],
+		"frontal_bone_frontal_crest": [
+			"Frontal crest"
+		],
+		"frontal_bone_orbital_part": [
+			"Orbital part of the frontal bone"
+		],
+		"frontal_bone_squamous_part": [
+			"Squamous part of the frontal bone (কপাল)",
+			"Squamous part of the frontal bone"
+		],
+		"parietal_bone_parietal_foramen": [
+			"Parietal foramen"
+		],
+		"parietal_bone_squamous_suture": [
+			"Squamous suture"
+		],
+		"parietal_bone_coronal_suture": [
+			"Coronal suture"
+		],
+		"parietal_bone_sagittal_suture": [
+			"Sagittal suture"
+		],
+		"parietal_bone_lambdoid_suture": [
+			"Lambdoid suture"
+		],
+		"parietal_bone_superior_temporal_line": [
+			"Superior temporal line"
+		],
+		"parietal_bone_inferior_temporal_line": [
+			"Inferior temporal line"
+		],
+		"parietal_bone_parietal_eminence": [
+			"Parietal eminence (মাথার সবচেয়ে চওড়া জায়গা)",
+			"Parietal eminence"
+		],
+		"occipital_bone_hypoglossal_canal": [
+			"Hypoglossal canal"
+		],
+		"occipital_bone_occipital_condyle": [
+			"Occipital condyle"
+		],
+		"occipital_bone_jugular_notch": [
+			"Jugular notch of the occipital bone"
+		],
+		"occipital_bone_foramen_magnum": [
+			"Foramen magnum (খুলির তলার বড় ছিদ্র)",
+			"Foramen magnum"
+		],
+		"occipital_bone_external_occipital_protuberance": [
+			"External occipital protuberance (মাথার পেছনের উঁচু অংশ)",
+			"External occipital protuberance"
+		],
+		"occipital_bone_internal_occipital_protuberance": [
+			"Internal occipital protuberance"
+		],
+		"occipital_bone_external_occipital_crest": [
+			"External occipital crest"
+		],
+		"occipital_bone_superior_nuchal_line": [
+			"Superior nuchal line"
+		],
+		"occipital_bone_inferior_nuchal_line": [
+			"Inferior nuchal line"
+		],
+		"occipital_bone_groove_for_transverse_sinus": [
+			"Groove for the transverse sinus"
+		],
+		"occipital_bone_basilar_part": [
+			"Basilar part of the occipital bone"
+		],
+		"occipital_bone_squamous_part": [
+			"Squamous part of the occipital bone (খুলির পেছন)",
+			"Squamous part of the occipital bone"
+		],
+		"temporal_bone_stylomastoid_foramen": [
+			"Stylomastoid foramen"
+		],
+		"temporal_bone_carotid_canal": [
+			"Carotid canal"
+		],
+		"temporal_bone_jugular_fossa": [
+			"Jugular fossa"
+		],
+		"temporal_bone_internal_acoustic_meatus": [
+			"Internal acoustic meatus"
+		],
+		"temporal_bone_external_acoustic_meatus": [
+			"External acoustic meatus (কানের নালি)",
+			"External acoustic meatus"
+		],
+		"temporal_bone_styloid_process": [
+			"Styloid process of the temporal bone"
+		],
+		"temporal_bone_mastoid_notch": [
+			"Mastoid notch"
+		],
+		"temporal_bone_mastoid_process": [
+			"Mastoid process (কানের লতির পেছনে যে উঁচু অংশ অনুভব করা যায়)",
+			"Mastoid process"
+		],
+		"temporal_bone_articular_tubercle": [
+			"Articular tubercle"
+		],
+		"temporal_bone_mandibular_fossa": [
+			"Mandibular fossa (চোয়ালসন্ধির সকেট)",
+			"Mandibular fossa"
+		],
+		"temporal_bone_zygomatic_process": [
+			"Zygomatic process of the temporal bone (গালের হাড়ের খিলানের পেছনের অর্ধেক)",
+			"Zygomatic process of the temporal bone"
+		],
+		"temporal_bone_tympanic_part": [
+			"Tympanic part of the temporal bone"
+		],
+		"temporal_bone_petrous_part": [
+			"Petrous part of the temporal bone"
+		],
+		"temporal_bone_squamous_part": [
+			"Squamous part of the temporal bone"
+		],
+		"sphenoid_bone_posterior_clinoid_process": [
+			"Posterior clinoid process"
+		],
+		"sphenoid_bone_anterior_clinoid_process": [
+			"Anterior clinoid process"
+		],
+		"sphenoid_bone_tuberculum_sellae": [
+			"Tuberculum sellae"
+		],
+		"sphenoid_bone_optic_canal": [
+			"Optic canal"
+		],
+		"sphenoid_bone_foramen_rotundum": [
+			"Foramen rotundum"
+		],
+		"sphenoid_bone_foramen_spinosum": [
+			"Foramen spinosum"
+		],
+		"sphenoid_bone_foramen_ovale": [
+			"Foramen ovale"
+		],
+		"sphenoid_bone_superior_orbital_fissure": [
+			"Superior orbital fissure"
+		],
+		"sphenoid_bone_dorsum_sellae": [
+			"Dorsum sellae"
+		],
+		"sphenoid_bone_sella_turcica": [
+			"Sella turcica (\"তুর্কি জিন\")",
+			"Sella turcica"
+		],
+		"sphenoid_bone_pterygoid_hamulus": [
+			"Pterygoid hamulus"
+		],
+		"sphenoid_bone_medial_pterygoid_plate": [
+			"Medial pterygoid plate"
+		],
+		"sphenoid_bone_lateral_pterygoid_plate": [
+			"Lateral pterygoid plate"
+		],
+		"sphenoid_bone_lesser_wing": [
+			"Lesser wing of the sphenoid"
+		],
+		"sphenoid_bone_greater_wing": [
+			"Greater wing of the sphenoid"
+		],
+		"sphenoid_bone_body": [
+			"Body of the sphenoid"
+		],
+		"ethmoid_bone_crista_galli": [
+			"Crista galli (Latin-এ 'মোরগের ঝুঁটি')",
+			"Crista galli"
+		],
+		"ethmoid_bone_cribriform_plate": [
+			"Cribriform plate (Latin-এ 'চালুনির মতো')",
+			"Cribriform plate"
+		],
+		"ethmoid_bone_perpendicular_plate": [
+			"Perpendicular plate of the ethmoid"
+		],
+		"ethmoid_bone_orbital_plate": [
+			"Orbital plate of the ethmoid (lamina papyracea-ও বলে, কাগজের মতো পাতলা পাত)",
+			"Orbital plate of the ethmoid"
+		],
+		"ethmoid_bone_superior_nasal_concha": [
+			"Superior nasal concha"
+		],
+		"ethmoid_bone_middle_nasal_concha": [
+			"Middle nasal concha"
+		],
+		"maxilla_infraorbital_foramen": [
+			"Infraorbital foramen"
+		],
+		"maxilla_anterior_nasal_spine": [
+			"Anterior nasal spine"
+		],
+		"maxilla_incisive_fossa": [
+			"Incisive fossa"
+		],
+		"maxilla_palatine_process": [
+			"Palatine process of the maxilla (মুখের তালুর সামনের অংশ)",
+			"Palatine process of the maxilla"
+		],
+		"maxilla_alveolar_process": [
+			"Alveolar process of the maxilla"
+		],
+		"maxilla_frontal_process": [
+			"Frontal process of the maxilla"
+		],
+		"maxilla_zygomatic_process": [
+			"Zygomatic process of the maxilla"
+		],
+		"maxilla_orbital_surface": [
+			"Orbital surface of the maxilla"
+		],
+		"maxilla_body": [
+			"Body of the maxilla"
+		],
+		"zygomatic_bone_frontal_process": [
+			"Frontal process of the zygomatic bone"
+		],
+		"zygomatic_bone_temporal_process": [
+			"Temporal process of the zygomatic bone"
+		],
+		"zygomatic_bone_body": [
+			"Body of the zygomatic bone (গালের হাড়)",
+			"Body of the zygomatic bone"
+		],
+		"palatine_bone_perpendicular_plate": [
+			"Perpendicular plate of the palatine bone"
+		],
+		"palatine_bone_horizontal_plate": [
+			"Horizontal plate of the palatine bone (মুখের তালুর পেছনের অংশ)",
+			"Horizontal plate of the palatine bone"
+		],
+		"mandible_lingula": [
+			"Lingula of the mandible"
+		],
+		"mandible_mandibular_foramen": [
+			"Mandibular foramen"
+		],
+		"mandible_mental_foramen": [
+			"Mental foramen"
+		],
+		"mandible_mandibular_notch": [
+			"Mandibular notch"
+		],
+		"mandible_mylohyoid_line": [
+			"Mylohyoid line"
+		],
+		"mandible_oblique_line": [
+			"Oblique line of the mandible"
+		],
+		"mandible_alveolar_process": [
+			"Alveolar process of the mandible"
+		],
+		"mandible_mental_protuberance": [
+			"Mental protuberance (থুতনির সূঁচালো অংশ)",
+			"Mental protuberance"
+		],
+		"mandible_condylar_process": [
+			"Condylar process of the mandible (যে গাঁট চোয়ালসন্ধি তৈরি করে)",
+			"Condylar process of the mandible"
+		],
+		"mandible_coronoid_process": [
+			"Coronoid process of the mandible"
+		],
+		"mandible_angle": [
+			"Angle of the mandible (কানের নিচে চোয়ালের কোণ)",
+			"Angle of the mandible"
+		],
+		"mandible_ramus": [
+			"Ramus of the mandible"
+		],
+		"mandible_body": [
+			"Body of the mandible"
+		],
+		"hyoid_bone_lesser_horn": [
+			"Lesser horn of the hyoid"
+		],
+		"hyoid_bone_greater_horn": [
+			"Greater horn of the hyoid"
+		],
+		"hyoid_bone_body": [
+			"Body of the hyoid"
+		]
+	},
+	"groups": {
+		"hip_bone_asis": [
+			"Anterior superior iliac spine (নিতম্বের সামনের সূঁচালো অংশ)",
+			"Anterior superior iliac spine"
+		],
+		"hip_bone_psis": [
+			"Posterior superior iliac spine (শ্রোণির পেছনের টোলের নিচে)",
+			"Posterior superior iliac spine"
+		],
+		"hip_bone_aiis": [
+			"Anterior inferior iliac spine"
+		],
+		"hip_bone_piis": [
+			"Posterior inferior iliac spine"
+		],
+		"hip_bone_tubercle_of_iliac_crest": [
+			"Tubercle of the iliac crest"
+		],
+		"hip_bone_pubic_tubercle": [
+			"Pubic tubercle"
+		],
+		"hip_bone_iliopubic_eminence": [
+			"Iliopubic eminence"
+		],
+		"hip_bone_ischial_spine": [
+			"Ischial spine"
+		],
+		"hip_bone_lunate_surface": [
+			"Lunate surface of the acetabulum"
+		],
+		"hip_bone_auricular_surface": [
+			"Auricular surface of the ilium"
+		],
+		"hip_bone_symphysial_surface": [
+			"Symphysial surface of the pubis"
+		],
+		"hip_bone_acetabular_notch": [
+			"Acetabular notch"
+		],
+		"hip_bone_acetabular_fossa": [
+			"Acetabular fossa"
+		],
+		"hip_bone_obturator_groove": [
+			"Obturator groove"
+		],
+		"hip_bone_anterior_gluteal_line": [
+			"Anterior gluteal line"
+		],
+		"hip_bone_posterior_gluteal_line": [
+			"Posterior gluteal line"
+		],
+		"hip_bone_inferior_gluteal_line": [
+			"Inferior gluteal line"
+		],
+		"hip_bone_arcuate_line": [
+			"Arcuate line"
+		],
+		"hip_bone_pecten_pubis": [
+			"Pecten pubis (pectineal line)"
+		],
+		"hip_bone_pubic_crest": [
+			"Pubic crest"
+		],
+		"hip_bone_greater_sciatic_notch": [
+			"Greater sciatic notch"
+		],
+		"hip_bone_lesser_sciatic_notch": [
+			"Lesser sciatic notch"
+		],
+		"hip_bone_obturator_foramen": [
+			"Obturator foramen"
+		],
+		"hip_bone_iliac_crest": [
+			"Iliac crest (নিতম্বের কিনারা, যেখানে হাত রাখেন)",
+			"Iliac crest"
+		],
+		"hip_bone_iliac_tuberosity": [
+			"Iliac tuberosity"
+		],
+		"hip_bone_ischial_tuberosity": [
+			"Ischial tuberosity (বসার হাড়)",
+			"Ischial tuberosity"
+		],
+		"hip_bone_iliac_fossa": [
+			"Iliac fossa"
+		],
+		"hip_bone_gluteal_surface": [
+			"Gluteal surface of the ilium"
+		],
+		"hip_bone_superior_pubic_ramus": [
+			"Superior pubic ramus"
+		],
+		"hip_bone_inferior_pubic_ramus": [
+			"Inferior pubic ramus"
+		],
+		"hip_bone_ischial_ramus": [
+			"Ramus of the ischium"
+		],
+		"hip_bone_body_of_pubis": [
+			"Body of the pubis"
+		],
+		"hip_bone_body_of_ischium": [
+			"Body of the ischium"
+		],
+		"hip_bone_body_of_ilium": [
+			"Body of the ilium"
+		],
+		"femur_fovea_capitis": [
+			"Fovea capitis"
+		],
+		"femur_head": [
+			"Head of the femur (নিতম্বসন্ধির বল)",
+			"Head of the femur"
+		],
+		"femur_quadrate_tubercle": [
+			"Quadrate tubercle"
+		],
+		"femur_lesser_trochanter": [
+			"Lesser trochanter"
+		],
+		"femur_intertrochanteric_crest": [
+			"Intertrochanteric crest"
+		],
+		"femur_intertrochanteric_line": [
+			"Intertrochanteric line"
+		],
+		"femur_trochanteric_fossa": [
+			"Trochanteric fossa"
+		],
+		"femur_neck": [
+			"Neck of the femur"
+		],
+		"femur_greater_trochanter": [
+			"Greater trochanter (নিতম্বের পাশে যে উঁচু অংশ অনুভব করা যায়)",
+			"Greater trochanter"
+		],
+		"femur_adductor_tubercle": [
+			"Adductor tubercle"
+		],
+		"femur_medial_epicondyle": [
+			"Medial epicondyle of the femur (হাঁটুর ভেতরের দিকের হাড়ের উঁচু অংশ)",
+			"Medial epicondyle of the femur"
+		],
+		"femur_lateral_epicondyle": [
+			"Lateral epicondyle of the femur (হাঁটুর বাইরের দিকের হাড়ের উঁচু অংশ)",
+			"Lateral epicondyle of the femur"
+		],
+		"femur_patellar_surface": [
+			"Patellar surface (যে খাঁজে হাঁটুর বাটি পিছলে চলে)",
+			"Patellar surface"
+		],
+		"femur_intercondylar_fossa": [
+			"Intercondylar fossa"
+		],
+		"femur_medial_condyle": [
+			"Medial condyle of the femur"
+		],
+		"femur_lateral_condyle": [
+			"Lateral condyle of the femur"
+		],
+		"femur_gluteal_tuberosity": [
+			"Gluteal tuberosity"
+		],
+		"femur_pectineal_line": [
+			"Pectineal line of the femur"
+		],
+		"femur_linea_aspera": [
+			"Linea aspera (Latin-এ \"খসখসে রেখা\")",
+			"Linea aspera"
+		],
+		"femur_medial_supracondylar_line": [
+			"Medial supracondylar line"
+		],
+		"femur_lateral_supracondylar_line": [
+			"Lateral supracondylar line"
+		],
+		"femur_popliteal_surface": [
+			"Popliteal surface"
+		],
+		"femur_shaft": [
+			"Body (shaft) of the femur"
+		],
+		"patella_apex": [
+			"Apex of the patella"
+		],
+		"patella_base": [
+			"Base of the patella"
+		],
+		"patella_articular_surface": [
+			"Articular surface of the patella"
+		],
+		"patella_anterior_surface": [
+			"Anterior surface of the patella (হাঁটুর বাটির সামনের দিক)",
+			"Anterior surface of the patella"
+		],
+		"tibia_intercondylar_eminence": [
+			"Intercondylar eminence"
+		],
+		"tibia_gerdys_tubercle": [
+			"Tubercle of the iliotibial tract (Gerdy's tubercle)"
+		],
+		"tibia_fibular_facet": [
+			"Fibular articular facet of the tibia"
+		],
+		"tibia_tibial_tuberosity": [
+			"Tibial tuberosity (হাঁটুর বাটির নিচের উঁচু অংশ)",
+			"Tibial tuberosity"
+		],
+		"tibia_soleal_line": [
+			"Soleal line"
+		],
+		"tibia_anterior_border": [
+			"Anterior border of the tibia (নলা)",
+			"Anterior border of the tibia"
+		],
+		"tibia_interosseous_border": [
+			"Interosseous border of the tibia"
+		],
+		"tibia_fibular_notch": [
+			"Fibular notch"
+		],
+		"tibia_medial_malleolus": [
+			"Medial malleolus (গোড়ালির ভেতরের দিকের উঁচু অংশ)",
+			"Medial malleolus"
+		],
+		"tibia_inferior_articular_surface": [
+			"Inferior articular surface of the tibia"
+		],
+		"tibia_medial_condyle": [
+			"Medial condyle of the tibia"
+		],
+		"tibia_lateral_condyle": [
+			"Lateral condyle of the tibia"
+		],
+		"tibia_medial_surface": [
+			"Medial surface of the tibia (নলার সমতল অংশ)",
+			"Medial surface of the tibia"
+		],
+		"tibia_shaft": [
+			"Body (shaft) of the tibia"
+		],
+		"fibula_apex_of_head": [
+			"Apex (styloid process) of the head of the fibula"
+		],
+		"fibula_malleolar_fossa": [
+			"Malleolar fossa"
+		],
+		"fibula_interosseous_border": [
+			"Interosseous border of the fibula"
+		],
+		"fibula_head": [
+			"Head of the fibula (হাঁটুর ঠিক নিচে পায়ের বাইরের দিকে যে গাঁট অনুভব করা যায়)",
+			"Head of the fibula"
+		],
+		"fibula_neck": [
+			"Neck of the fibula"
+		],
+		"fibula_lateral_malleolus": [
+			"Lateral malleolus (গোড়ালির বাইরের দিকের উঁচু অংশ)",
+			"Lateral malleolus"
+		],
+		"fibula_shaft": [
+			"Body (shaft) of the fibula"
+		],
+		"calcaneus_fibular_trochlea": [
+			"Fibular trochlea (peroneal tubercle)",
+			"Fibular trochlea"
+		],
+		"calcaneus_posterior_talar_facet": [
+			"Posterior talar articular surface"
+		],
+		"calcaneus_cuboid_facet": [
+			"Articular surface for the cuboid"
+		],
+		"calcaneus_sustentaculum_tali": [
+			"Sustentaculum tali (talus-কে ধরে রাখা তাক)",
+			"Sustentaculum tali"
+		],
+		"calcaneus_calcaneal_tuberosity": [
+			"Calcaneal tuberosity (গোড়ালির পেছনের অংশ)",
+			"Calcaneal tuberosity"
+		],
+		"talus_lateral_process": [
+			"Lateral process of the talus"
+		],
+		"talus_trochlea": [
+			"Trochlea of the talus (গোড়ালিসন্ধির গম্বুজ)",
+			"Trochlea of the talus"
+		],
+		"talus_head": [
+			"Head of the talus"
+		],
+		"talus_posterior_process": [
+			"Posterior process of the talus"
+		],
+		"talus_neck": [
+			"Neck of the talus"
+		],
+		"navicular_bone_tuberosity": [
+			"Tuberosity of the navicular (পায়ের ভেতরের দিকে, গোড়ালির সামনের উঁচু অংশ)",
+			"Tuberosity of the navicular"
+		],
+		"cuboid_bone_groove": [
+			"Groove for the fibularis longus tendon (peroneal sulcus)",
+			"Groove for the fibularis longus tendon"
+		],
+		"fifth_metatarsal_bone_tuberosity": [
+			"Tuberosity of the fifth metatarsal (পায়ের বাইরের কিনারার মাঝামাঝি উঁচু অংশ)",
+			"Tuberosity of the fifth metatarsal"
+		],
+		"first_metatarsal_bone_head": [
+			"Head of a metatarsal (পায়ের পাতার সামনের গদি)",
+			"Head of a metatarsal"
+		],
+		"first_metatarsal_bone_base": [
+			"Base of a metatarsal"
+		],
+		"first_metatarsal_bone_shaft": [
+			"Body (shaft) of a metatarsal (body)",
+			"Body (shaft) of a metatarsal"
+		],
+		"clavicle_conoid_tubercle": [
+			"Conoid tubercle"
+		],
+		"clavicle_trapezoid_line": [
+			"Trapezoid line"
+		],
+		"clavicle_costoclavicular_impression": [
+			"Impression for the costoclavicular ligament (costal tuberosity)",
+			"Impression for the costoclavicular ligament"
+		],
+		"clavicle_subclavian_groove": [
+			"Subclavian groove"
+		],
+		"clavicle_sternal_end": [
+			"Sternal end of the clavicle"
+		],
+		"clavicle_acromial_end": [
+			"Acromial end of the clavicle"
+		],
+		"clavicle_shaft": [
+			"Body (shaft) of the clavicle"
+		],
+		"scapula_supraglenoid_tubercle": [
+			"Supraglenoid tubercle"
+		],
+		"scapula_infraglenoid_tubercle": [
+			"Infraglenoid tubercle"
+		],
+		"scapula_glenoid_cavity": [
+			"Glenoid cavity (কাঁধের সকেট)",
+			"Glenoid cavity"
+		],
+		"scapula_suprascapular_notch": [
+			"Suprascapular notch (scapular notch)",
+			"Suprascapular notch"
+		],
+		"scapula_spinoglenoid_notch": [
+			"Spinoglenoid notch (great scapular notch)",
+			"Spinoglenoid notch"
+		],
+		"scapula_superior_angle": [
+			"Superior angle of the scapula"
+		],
+		"scapula_inferior_angle": [
+			"Inferior angle of the scapula (কাঁধের ফলকের নিচের ডগা)",
+			"Inferior angle of the scapula"
+		],
+		"scapula_superior_border": [
+			"Superior border of the scapula"
+		],
+		"scapula_medial_border": [
+			"Medial border of the scapula (vertebral border: মেরুদণ্ডের সবচেয়ে কাছের কিনারা)",
+			"Medial border of the scapula"
+		],
+		"scapula_coracoid_process": [
+			"Coracoid process (কণ্ঠার হাড়ের বাইরের অংশের নিচে \"কাকের ঠোঁট\")",
+			"Coracoid process"
+		],
+		"scapula_acromion": [
+			"Acromion (কাঁধের হাড়ের সূঁচালো অংশ)",
+			"Acromion"
+		],
+		"scapula_neck": [
+			"Neck of the scapula"
+		],
+		"scapula_lateral_border": [
+			"Lateral border of the scapula (axillary border: বগলের সবচেয়ে কাছের কিনারা)",
+			"Lateral border of the scapula"
+		],
+		"scapula_spine": [
+			"Spine of the scapula (কাঁধের ফলকের পেছনে আড়াআড়ি যে উঁচু রেখা অনুভব করা যায়)",
+			"Spine of the scapula"
+		],
+		"scapula_supraspinous_fossa": [
+			"Supraspinous fossa"
+		],
+		"scapula_infraspinous_fossa": [
+			"Infraspinous fossa"
+		],
+		"scapula_subscapular_fossa": [
+			"Subscapular fossa"
+		],
+		"humerus_anatomical_neck": [
+			"Anatomical neck of the humerus"
+		],
+		"humerus_head": [
+			"Head of the humerus"
+		],
+		"humerus_crest_of_greater_tubercle": [
+			"Crest of the greater tubercle (lateral lip of the bicipital groove)",
+			"Crest of the greater tubercle"
+		],
+		"humerus_crest_of_lesser_tubercle": [
+			"Crest of the lesser tubercle (medial lip of the bicipital groove)",
+			"Crest of the lesser tubercle"
+		],
+		"humerus_intertubercular_sulcus": [
+			"Intertubercular sulcus (bicipital groove)",
+			"Intertubercular sulcus"
+		],
+		"humerus_lesser_tubercle": [
+			"Lesser tubercle"
+		],
+		"humerus_greater_tubercle": [
+			"Greater tubercle"
+		],
+		"humerus_surgical_neck": [
+			"Surgical neck of the humerus"
+		],
+		"humerus_capitulum": [
+			"Capitulum"
+		],
+		"humerus_trochlea": [
+			"Trochlea of the humerus"
+		],
+		"humerus_coronoid_fossa": [
+			"Coronoid fossa"
+		],
+		"humerus_radial_fossa": [
+			"Radial fossa"
+		],
+		"humerus_olecranon_fossa": [
+			"Olecranon fossa"
+		],
+		"humerus_groove_for_ulnar_nerve": [
+			"Groove for the ulnar nerve (যেখানে আঘাত লাগলে কনুই ঝিনঝিন করে)",
+			"Groove for the ulnar nerve"
+		],
+		"humerus_medial_epicondyle": [
+			"Medial epicondyle of the humerus (কনুইয়ের ভেতরের দিকের হাড়ের উঁচু অংশ)",
+			"Medial epicondyle of the humerus"
+		],
+		"humerus_lateral_epicondyle": [
+			"Lateral epicondyle of the humerus (কনুইয়ের বাইরের দিকের হাড়ের উঁচু অংশ)",
+			"Lateral epicondyle of the humerus"
+		],
+		"humerus_medial_supracondylar_ridge": [
+			"Medial supracondylar ridge"
+		],
+		"humerus_lateral_supracondylar_ridge": [
+			"Lateral supracondylar ridge"
+		],
+		"humerus_deltoid_tuberosity": [
+			"Deltoid tuberosity"
+		],
+		"humerus_radial_groove": [
+			"Radial groove (spiral groove)",
+			"Radial groove"
+		],
+		"humerus_shaft": [
+			"Body (shaft) of the humerus"
+		],
+		"radius_dorsal_tubercle": [
+			"Dorsal tubercle of the radius (Lister's tubercle)"
+		],
+		"radius_ulnar_notch": [
+			"Ulnar notch of the radius"
+		],
+		"radius_carpal_articular_surface": [
+			"Carpal articular surface of the radius"
+		],
+		"radius_styloid_process": [
+			"Styloid process of the radius (কবজির বুড়ো আঙুলের দিকের হাড়ের সূঁচালো অংশ)",
+			"Styloid process of the radius"
+		],
+		"radius_head": [
+			"Head of the radius"
+		],
+		"radius_neck": [
+			"Neck of the radius"
+		],
+		"radius_radial_tuberosity": [
+			"Radial tuberosity"
+		],
+		"radius_interosseous_border": [
+			"Interosseous border of the radius"
+		],
+		"radius_shaft": [
+			"Body (shaft) of the radius"
+		],
+		"ulna_radial_notch": [
+			"Radial notch of the ulna"
+		],
+		"ulna_trochlear_notch": [
+			"Trochlear notch"
+		],
+		"ulna_ulnar_tuberosity": [
+			"Tuberosity of the ulna"
+		],
+		"ulna_coronoid_process": [
+			"Coronoid process of the ulna"
+		],
+		"ulna_olecranon": [
+			"Olecranon (কনুইয়ের সূঁচালো অংশ)",
+			"Olecranon"
+		],
+		"ulna_styloid_process": [
+			"Styloid process of the ulna"
+		],
+		"ulna_head": [
+			"Head of the ulna"
+		],
+		"ulna_supinator_crest": [
+			"Supinator crest"
+		],
+		"ulna_interosseous_border": [
+			"Interosseous border of the ulna"
+		],
+		"ulna_shaft": [
+			"Body (shaft) of the ulna"
+		],
+		"hamate_bone_hook": [
+			"Hook of the hamate (hamulus)",
+			"Hook of the hamate"
+		],
+		"scaphoid_bone_tubercle": [
+			"Tubercle of the scaphoid"
+		],
+		"trapezium_bone_tubercle": [
+			"Tubercle of the trapezium (ridge of the trapezium)",
+			"Tubercle of the trapezium"
+		],
+		"third_metacarpal_bone_styloid_process": [
+			"Styloid process of the third metacarpal"
+		],
+		"third_metacarpal_bone_head": [
+			"Head of a metacarpal (আঙুলের গাঁট)",
+			"Head of a metacarpal"
+		],
+		"third_metacarpal_bone_base": [
+			"Base of a metacarpal"
+		],
+		"third_metacarpal_bone_shaft": [
+			"Body (shaft) of a metacarpal (body)",
+			"Body (shaft) of a metacarpal"
+		],
+		"proximal_phalanx_of_third_finger_of_hand_head": [
+			"Head of a phalanx"
+		],
+		"proximal_phalanx_of_third_finger_of_hand_base": [
+			"Base of a phalanx"
+		],
+		"proximal_phalanx_of_third_finger_of_hand_shaft": [
+			"Body (shaft) of a phalanx (body)",
+			"Body (shaft) of a phalanx"
+		],
+		"atlas_c1_facet_for_dens": [
+			"Facet for the dens"
+		],
+		"atlas_c1_anterior_tubercle": [
+			"Anterior tubercle of the atlas"
+		],
+		"atlas_c1_posterior_tubercle": [
+			"Posterior tubercle of the atlas"
+		],
+		"atlas_c1_groove_for_vertebral_artery": [
+			"Groove for the vertebral artery"
+		],
+		"atlas_c1_superior_articular_facet": [
+			"Superior articular surface of the atlas"
+		],
+		"atlas_c1_inferior_articular_facet": [
+			"Inferior articular surface of the atlas"
+		],
+		"atlas_c1_transverse_foramen": [
+			"Transverse foramen of the atlas"
+		],
+		"atlas_c1_transverse_process": [
+			"Transverse process of the atlas"
+		],
+		"atlas_c1_anterior_arch": [
+			"Anterior arch of the atlas"
+		],
+		"atlas_c1_posterior_arch": [
+			"Posterior arch of the atlas"
+		],
+		"atlas_c1_lateral_mass": [
+			"Lateral mass of the atlas"
+		],
+		"axis_c2_dens": [
+			"Dens (odontoid process) (odontoid process, যে খুঁটির ওপর atlas ঘোরে)",
+			"Dens (odontoid process)"
+		],
+		"axis_c2_superior_articular_facet": [
+			"Superior articular surface of the axis"
+		],
+		"axis_c2_transverse_foramen": [
+			"Transverse foramen of the axis"
+		],
+		"axis_c2_transverse_process": [
+			"Transverse process of the axis"
+		],
+		"axis_c2_spinous_process": [
+			"Spinous process of the axis (খুলির নিচে মাঝরেখায় প্রথম যে উঁচু অংশ অনুভব করা যায়)",
+			"Spinous process of the axis"
+		],
+		"axis_c2_lamina": [
+			"Lamina of the axis"
+		],
+		"axis_c2_body": [
+			"Body of the axis"
+		],
+		"vertebra_c4_transverse_foramen": [
+			"Transverse foramen"
+		],
+		"vertebra_c4_anterior_tubercle": [
+			"Anterior tubercle of a cervical transverse process"
+		],
+		"vertebra_c4_posterior_tubercle": [
+			"Posterior tubercle of a cervical transverse process"
+		],
+		"vertebra_c4_uncinate_process": [
+			"Uncinate process"
+		],
+		"vertebra_c4_pedicle": [
+			"Pedicle of a cervical vertebra"
+		],
+		"vertebra_c4_vertebral_foramen": [
+			"Vertebral foramen of a cervical vertebra"
+		],
+		"vertebra_c4_spinous_process": [
+			"Spinous process of a cervical vertebra"
+		],
+		"vertebra_c4_superior_articular_process": [
+			"Superior articular process of a cervical vertebra"
+		],
+		"vertebra_c4_inferior_articular_process": [
+			"Inferior articular process of a cervical vertebra"
+		],
+		"vertebra_c4_transverse_process": [
+			"Transverse process of a cervical vertebra"
+		],
+		"vertebra_c4_lamina": [
+			"Lamina of a cervical vertebra"
+		],
+		"vertebra_c4_body": [
+			"Body of a cervical vertebra"
+		],
+		"vertebra_t8_superior_costal_facet": [
+			"Superior costal facet"
+		],
+		"vertebra_t8_inferior_costal_facet": [
+			"Inferior costal facet"
+		],
+		"vertebra_t8_transverse_costal_facet": [
+			"Transverse costal facet"
+		],
+		"vertebra_t8_vertebral_foramen": [
+			"Vertebral foramen of a thoracic vertebra"
+		],
+		"vertebra_t8_transverse_process": [
+			"Transverse process of a thoracic vertebra"
+		],
+		"vertebra_t8_superior_articular_process": [
+			"Superior articular process of a thoracic vertebra"
+		],
+		"vertebra_t8_inferior_articular_process": [
+			"Inferior articular process of a thoracic vertebra"
+		],
+		"vertebra_t8_spinous_process": [
+			"Spinous process of a thoracic vertebra (পিঠের মাঝ বরাবর নিচে অনুভব করা উঁচু অংশগুলোর একটি)",
+			"Spinous process of a thoracic vertebra"
+		],
+		"vertebra_t8_pedicle": [
+			"Pedicle of a thoracic vertebra"
+		],
+		"vertebra_t8_lamina": [
+			"Lamina of a thoracic vertebra"
+		],
+		"vertebra_t8_body": [
+			"Body of a thoracic vertebra"
+		],
+		"vertebra_l3_vertebral_foramen": [
+			"Vertebral foramen of a lumbar vertebra"
+		],
+		"vertebra_l3_mammillary_process": [
+			"Mammillary process"
+		],
+		"vertebra_l3_spinous_process": [
+			"Spinous process of a lumbar vertebra (কোমরের মাঝখানে যে উঁচু অংশ অনুভব করা যায়)",
+			"Spinous process of a lumbar vertebra"
+		],
+		"vertebra_l3_transverse_process": [
+			"Transverse process of a lumbar vertebra"
+		],
+		"vertebra_l3_superior_articular_process": [
+			"Superior articular process of a lumbar vertebra"
+		],
+		"vertebra_l3_inferior_articular_process": [
+			"Inferior articular process of a lumbar vertebra"
+		],
+		"vertebra_l3_pedicle": [
+			"Pedicle of a lumbar vertebra"
+		],
+		"vertebra_l3_lamina": [
+			"Lamina of a lumbar vertebra"
+		],
+		"vertebra_l3_body": [
+			"Body of a lumbar vertebra"
+		],
+		"sacrum_anterior_sacral_foramina": [
+			"Anterior sacral foramina"
+		],
+		"sacrum_posterior_sacral_foramina": [
+			"Posterior sacral foramina"
+		],
+		"sacrum_sacral_hiatus": [
+			"Sacral hiatus"
+		],
+		"sacrum_sacral_canal": [
+			"Sacral canal"
+		],
+		"sacrum_sacral_cornu": [
+			"Sacral cornu (horn) (শিং)",
+			"Sacral cornu (horn)"
+		],
+		"sacrum_apex": [
+			"Apex of the sacrum"
+		],
+		"sacrum_auricular_surface": [
+			"Auricular surface of the sacrum (কানের আকারের পৃষ্ঠ)",
+			"Auricular surface of the sacrum"
+		],
+		"sacrum_promontory": [
+			"Sacral promontory"
+		],
+		"sacrum_base": [
+			"Base of the sacrum"
+		],
+		"sacrum_superior_articular_process": [
+			"Superior articular process of the sacrum"
+		],
+		"sacrum_sacral_tuberosity": [
+			"Sacral tuberosity"
+		],
+		"sacrum_lateral_sacral_crest": [
+			"Lateral sacral crest"
+		],
+		"sacrum_median_sacral_crest": [
+			"Median sacral crest"
+		],
+		"sacrum_transverse_ridges": [
+			"Transverse ridges of the sacrum"
+		],
+		"sacrum_ala": [
+			"Ala of the sacrum (ডানা)",
+			"Ala of the sacrum"
+		],
+		"manubrium_of_sternum_clavicular_notch": [
+			"Clavicular notch"
+		],
+		"manubrium_of_sternum_jugular_notch": [
+			"Jugular (suprasternal) notch (suprasternal notch: গলার গোড়ার খাঁজ)",
+			"Jugular (suprasternal) notch"
+		],
+		"manubrium_of_sternum_costal_notches": [
+			"Costal notches"
+		],
+		"manubrium_of_sternum_manubrium": [
+			"Manubrium of the sternum (হাতল)",
+			"Manubrium of the sternum"
+		],
+		"body_of_sternum_costal_notches": [
+			"Costal notches"
+		],
+		"body_of_sternum_sternal_angle": [
+			"Sternal angle (angle of Louis)",
+			"Sternal angle"
+		],
+		"body_of_sternum_body": [
+			"Body of the sternum"
+		],
+		"xiphoid_process_xiphoid_process": [
+			"Xiphoid process (বুকের হাড়ের নিচের ছোট ডগা)",
+			"Xiphoid process"
+		],
+		"sixth_rib_head": [
+			"Head of a rib"
+		],
+		"sixth_rib_tubercle": [
+			"Tubercle of a rib"
+		],
+		"sixth_rib_neck": [
+			"Neck of a rib"
+		],
+		"sixth_rib_costal_groove": [
+			"Costal groove"
+		],
+		"sixth_rib_angle": [
+			"Angle of a rib"
+		],
+		"sixth_rib_sternal_end": [
+			"Sternal (anterior) end of a rib"
+		],
+		"sixth_rib_shaft": [
+			"Body (shaft) of a rib (body)",
+			"Body (shaft) of a rib"
+		],
+		"first_rib_scalene_tubercle": [
+			"Scalene tubercle (প্রথম পাঁজরের ভেতরের কিনারায়, তার দুই খাঁজের মাঝের ছোট উঁচু অংশ)",
+			"Scalene tubercle"
+		],
+		"first_rib_groove_for_subclavian_artery": [
+			"Groove for the subclavian artery (scalene tubercle-এর ঠিক পেছনের খাঁজ)",
+			"Groove for the subclavian artery"
+		],
+		"first_rib_groove_for_subclavian_vein": [
+			"Groove for the subclavian vein (scalene tubercle-এর সামনের খাঁজ)",
+			"Groove for the subclavian vein"
+		],
+		"frontal_bone_supraorbital_foramen": [
+			"Supraorbital foramen (notch)"
+		],
+		"frontal_bone_supraorbital_margin": [
+			"Supraorbital margin (চোখের কোটরের হাড়ের ওপরের কিনারা)",
+			"Supraorbital margin"
+		],
+		"frontal_bone_zygomatic_process": [
+			"Zygomatic process of the frontal bone"
+		],
+		"frontal_bone_glabella": [
+			"Glabella (দুই ভ্রুর মাঝের মসৃণ জায়গা)",
+			"Glabella"
+		],
+		"frontal_bone_superciliary_arch": [
+			"Superciliary arch (ভ্রুর নিচের উঁচু রেখা)",
+			"Superciliary arch"
+		],
+		"frontal_bone_frontal_eminence": [
+			"Frontal eminence (কপালের গোলাকার উঁচু অংশ)",
+			"Frontal eminence"
+		],
+		"frontal_bone_frontal_crest": [
+			"Frontal crest"
+		],
+		"frontal_bone_orbital_part": [
+			"Orbital part of the frontal bone"
+		],
+		"frontal_bone_squamous_part": [
+			"Squamous part of the frontal bone (কপাল)",
+			"Squamous part of the frontal bone"
+		],
+		"parietal_bone_parietal_foramen": [
+			"Parietal foramen"
+		],
+		"parietal_bone_squamous_suture": [
+			"Squamous suture"
+		],
+		"parietal_bone_coronal_suture": [
+			"Coronal suture"
+		],
+		"parietal_bone_sagittal_suture": [
+			"Sagittal suture"
+		],
+		"parietal_bone_lambdoid_suture": [
+			"Lambdoid suture"
+		],
+		"parietal_bone_superior_temporal_line": [
+			"Superior temporal line"
+		],
+		"parietal_bone_inferior_temporal_line": [
+			"Inferior temporal line"
+		],
+		"parietal_bone_parietal_eminence": [
+			"Parietal eminence (মাথার সবচেয়ে চওড়া জায়গা)",
+			"Parietal eminence"
+		],
+		"occipital_bone_hypoglossal_canal": [
+			"Hypoglossal canal"
+		],
+		"occipital_bone_occipital_condyle": [
+			"Occipital condyle"
+		],
+		"occipital_bone_jugular_notch": [
+			"Jugular notch of the occipital bone"
+		],
+		"occipital_bone_foramen_magnum": [
+			"Foramen magnum (খুলির তলার বড় ছিদ্র)",
+			"Foramen magnum"
+		],
+		"occipital_bone_external_occipital_protuberance": [
+			"External occipital protuberance (মাথার পেছনের উঁচু অংশ)",
+			"External occipital protuberance"
+		],
+		"occipital_bone_internal_occipital_protuberance": [
+			"Internal occipital protuberance"
+		],
+		"occipital_bone_external_occipital_crest": [
+			"External occipital crest"
+		],
+		"occipital_bone_superior_nuchal_line": [
+			"Superior nuchal line"
+		],
+		"occipital_bone_inferior_nuchal_line": [
+			"Inferior nuchal line"
+		],
+		"occipital_bone_groove_for_transverse_sinus": [
+			"Groove for the transverse sinus"
+		],
+		"occipital_bone_basilar_part": [
+			"Basilar part of the occipital bone"
+		],
+		"occipital_bone_squamous_part": [
+			"Squamous part of the occipital bone (খুলির পেছন)",
+			"Squamous part of the occipital bone"
+		],
+		"temporal_bone_stylomastoid_foramen": [
+			"Stylomastoid foramen"
+		],
+		"temporal_bone_carotid_canal": [
+			"Carotid canal"
+		],
+		"temporal_bone_jugular_fossa": [
+			"Jugular fossa"
+		],
+		"temporal_bone_internal_acoustic_meatus": [
+			"Internal acoustic meatus"
+		],
+		"temporal_bone_external_acoustic_meatus": [
+			"External acoustic meatus (কানের নালি)",
+			"External acoustic meatus"
+		],
+		"temporal_bone_styloid_process": [
+			"Styloid process of the temporal bone"
+		],
+		"temporal_bone_mastoid_notch": [
+			"Mastoid notch"
+		],
+		"temporal_bone_mastoid_process": [
+			"Mastoid process (কানের লতির পেছনে যে উঁচু অংশ অনুভব করা যায়)",
+			"Mastoid process"
+		],
+		"temporal_bone_articular_tubercle": [
+			"Articular tubercle"
+		],
+		"temporal_bone_mandibular_fossa": [
+			"Mandibular fossa (চোয়ালসন্ধির সকেট)",
+			"Mandibular fossa"
+		],
+		"temporal_bone_zygomatic_process": [
+			"Zygomatic process of the temporal bone (গালের হাড়ের খিলানের পেছনের অর্ধেক)",
+			"Zygomatic process of the temporal bone"
+		],
+		"temporal_bone_tympanic_part": [
+			"Tympanic part of the temporal bone"
+		],
+		"temporal_bone_petrous_part": [
+			"Petrous part of the temporal bone"
+		],
+		"temporal_bone_squamous_part": [
+			"Squamous part of the temporal bone"
+		],
+		"sphenoid_bone_posterior_clinoid_process": [
+			"Posterior clinoid process"
+		],
+		"sphenoid_bone_anterior_clinoid_process": [
+			"Anterior clinoid process"
+		],
+		"sphenoid_bone_tuberculum_sellae": [
+			"Tuberculum sellae"
+		],
+		"sphenoid_bone_optic_canal": [
+			"Optic canal"
+		],
+		"sphenoid_bone_foramen_rotundum": [
+			"Foramen rotundum"
+		],
+		"sphenoid_bone_foramen_spinosum": [
+			"Foramen spinosum"
+		],
+		"sphenoid_bone_foramen_ovale": [
+			"Foramen ovale"
+		],
+		"sphenoid_bone_superior_orbital_fissure": [
+			"Superior orbital fissure"
+		],
+		"sphenoid_bone_dorsum_sellae": [
+			"Dorsum sellae"
+		],
+		"sphenoid_bone_sella_turcica": [
+			"Sella turcica (\"তুর্কি জিন\")",
+			"Sella turcica"
+		],
+		"sphenoid_bone_pterygoid_hamulus": [
+			"Pterygoid hamulus"
+		],
+		"sphenoid_bone_medial_pterygoid_plate": [
+			"Medial pterygoid plate"
+		],
+		"sphenoid_bone_lateral_pterygoid_plate": [
+			"Lateral pterygoid plate"
+		],
+		"sphenoid_bone_lesser_wing": [
+			"Lesser wing of the sphenoid"
+		],
+		"sphenoid_bone_greater_wing": [
+			"Greater wing of the sphenoid"
+		],
+		"sphenoid_bone_body": [
+			"Body of the sphenoid"
+		],
+		"ethmoid_bone_crista_galli": [
+			"Crista galli (Latin-এ 'মোরগের ঝুঁটি')",
+			"Crista galli"
+		],
+		"ethmoid_bone_cribriform_plate": [
+			"Cribriform plate (Latin-এ 'চালুনির মতো')",
+			"Cribriform plate"
+		],
+		"ethmoid_bone_perpendicular_plate": [
+			"Perpendicular plate of the ethmoid"
+		],
+		"ethmoid_bone_orbital_plate": [
+			"Orbital plate of the ethmoid (lamina papyracea-ও বলে, কাগজের মতো পাতলা পাত)",
+			"Orbital plate of the ethmoid"
+		],
+		"ethmoid_bone_superior_nasal_concha": [
+			"Superior nasal concha"
+		],
+		"ethmoid_bone_middle_nasal_concha": [
+			"Middle nasal concha"
+		],
+		"maxilla_infraorbital_foramen": [
+			"Infraorbital foramen"
+		],
+		"maxilla_anterior_nasal_spine": [
+			"Anterior nasal spine"
+		],
+		"maxilla_incisive_fossa": [
+			"Incisive fossa"
+		],
+		"maxilla_palatine_process": [
+			"Palatine process of the maxilla (মুখের তালুর সামনের অংশ)",
+			"Palatine process of the maxilla"
+		],
+		"maxilla_alveolar_process": [
+			"Alveolar process of the maxilla"
+		],
+		"maxilla_frontal_process": [
+			"Frontal process of the maxilla"
+		],
+		"maxilla_zygomatic_process": [
+			"Zygomatic process of the maxilla"
+		],
+		"maxilla_orbital_surface": [
+			"Orbital surface of the maxilla"
+		],
+		"maxilla_body": [
+			"Body of the maxilla"
+		],
+		"zygomatic_bone_frontal_process": [
+			"Frontal process of the zygomatic bone"
+		],
+		"zygomatic_bone_temporal_process": [
+			"Temporal process of the zygomatic bone"
+		],
+		"zygomatic_bone_body": [
+			"Body of the zygomatic bone (গালের হাড়)",
+			"Body of the zygomatic bone"
+		],
+		"palatine_bone_perpendicular_plate": [
+			"Perpendicular plate of the palatine bone"
+		],
+		"palatine_bone_horizontal_plate": [
+			"Horizontal plate of the palatine bone (মুখের তালুর পেছনের অংশ)",
+			"Horizontal plate of the palatine bone"
+		],
+		"mandible_lingula": [
+			"Lingula of the mandible"
+		],
+		"mandible_mandibular_foramen": [
+			"Mandibular foramen"
+		],
+		"mandible_mental_foramen": [
+			"Mental foramen"
+		],
+		"mandible_mandibular_notch": [
+			"Mandibular notch"
+		],
+		"mandible_mylohyoid_line": [
+			"Mylohyoid line"
+		],
+		"mandible_oblique_line": [
+			"Oblique line of the mandible"
+		],
+		"mandible_alveolar_process": [
+			"Alveolar process of the mandible"
+		],
+		"mandible_mental_protuberance": [
+			"Mental protuberance (থুতনির সূঁচালো অংশ)",
+			"Mental protuberance"
+		],
+		"mandible_condylar_process": [
+			"Condylar process of the mandible (যে গাঁট চোয়ালসন্ধি তৈরি করে)",
+			"Condylar process of the mandible"
+		],
+		"mandible_coronoid_process": [
+			"Coronoid process of the mandible"
+		],
+		"mandible_angle": [
+			"Angle of the mandible (কানের নিচে চোয়ালের কোণ)",
+			"Angle of the mandible"
+		],
+		"mandible_ramus": [
+			"Ramus of the mandible"
+		],
+		"mandible_body": [
+			"Body of the mandible"
+		],
+		"hyoid_bone_lesser_horn": [
+			"Lesser horn of the hyoid"
+		],
+		"hyoid_bone_greater_horn": [
+			"Greater horn of the hyoid"
+		],
+		"hyoid_bone_body": [
+			"Body of the hyoid"
+		],
+		"hip_bone_ilium": [
+			"Ilium (নিতম্বের হাড়ের ওপরের, পাখার মতো অংশ)",
+			"Ilium"
+		],
+		"hip_bone_pubis": [
+			"Pubis (নিতম্বের হাড়ের সামনের অংশ)",
+			"Pubis"
+		],
+		"hip_bone_ischium": [
+			"Ischium (নিচের পেছনের অংশ: যে হাড়ের ওপর বসেন)",
+			"Ischium"
+		],
+		"hip_bone_acetabulum": [
+			"Acetabulum (নিতম্বের সকেট)",
+			"Acetabulum"
+		],
+		"vertebra_pedicle": [
+			"Pedicle"
+		],
+		"vertebra_vertebral_foramen": [
+			"Vertebral foramen"
+		],
+		"vertebra_spinous_process": [
+			"Spinous process"
+		],
+		"vertebra_superior_articular_process": [
+			"Superior articular process"
+		],
+		"vertebra_inferior_articular_process": [
+			"Inferior articular process"
+		],
+		"vertebra_transverse_process": [
+			"Transverse process"
+		],
+		"vertebra_lamina": [
+			"Lamina"
+		],
+		"vertebra_body": [
+			"Vertebral body"
+		]
+	},
+	"regions": {
+		"skull": "খুলি",
+		"spine": "মেরুদণ্ড ও পাঁজরের খাঁচা",
+		"arm": "কাঁধ ও বাহু",
+		"leg": "নিতম্ব ও পা"
+	},
+	"subs": {
+		"frontal": "Frontal bone",
+		"parietal": "Parietal bone ও sutures",
+		"occipital": "Occipital bone",
+		"temporal": "Temporal bone",
+		"sphenoid": "Sphenoid bone",
+		"ethmoid": "Ethmoid bone",
+		"face": "Maxilla, zygomatic ও palatine",
+		"mandible": "Mandible ও hyoid",
+		"atlas": "Atlas (C1)",
+		"axis": "Axis (C2)",
+		"vertebrae": "সাধারণ কশেরুকা",
+		"sacrum": "Sacrum",
+		"sternum": "Sternum",
+		"ribs": "পাঁজর",
+		"clavicle": "Clavicle",
+		"scapula": "Scapula",
+		"humerus": "Humerus",
+		"radius": "Radius",
+		"ulna": "Ulna",
+		"hand": "হাত",
+		"hip": "Hip bone",
+		"femur": "Femur",
+		"patella": "Patella",
+		"tibia": "Tibia",
+		"fibula": "Fibula",
+		"talus": "Talus",
+		"calcaneus": "Calcaneus",
+		"foot": "পায়ের পাতা"
+	},
+	"tips": {
+		"all": "একটি হাড় আলাদা করে পড়তে বাম দিক থেকে সেটি বেছে নিন। প্রতিটি নামযুক্ত অংশ সেখানেই, যেখানে শারীরস্থানের প্রামাণ্য বই রাখে।",
+		"skull": "Process, foramen, fossa, meatus: উঁচু অংশ, ছিদ্র, গর্ত, নালি। খুলির বেশিরভাগ চিহ্নের নাম তার আকার আর তার মধ্য দিয়ে কী যায় তা থেকে।",
+		"spine": "প্রতিটি কশেরুকার অংশ একই: সামনে body, পেছনে arch, আর পেশি ও সন্ধির জন্য processes। অঞ্চলভেদে পার্থক্য খুঁটিনাটিতে।",
+		"arm": "Head, neck, tubercle, epicondyle, condyle: লম্বা হাড়গুলো একই শব্দভান্ডার বারবার ব্যবহার করে। humerus-এ একবার শিখে নিন।",
+		"leg": "Trochanter শুধু femur-এ; malleoli হলো গোড়ালির উঁচু অংশ। নিতম্বের হাড় তিনটি হাড় জোড়া লেগে তৈরি: ilium, ischium, pubis।",
+		"frontal": "কপালের হাড় চোখের কোটরের ছাদও, আর করোটিগহ্বরের সামনের অংশের মেঝে।",
+		"parietal": "চারটি sutures parietal হাড়কে ঘিরে রাখে: সামনে coronal, দুটির মাঝে sagittal, পেছনে lambdoid, নিচে squamous।",
+		"occipital": "foramen magnum-এ brainstem সুষুম্নাকাণ্ডে পরিণত হয়; এর পাশের condyles atlas-এর ওপর বসে।",
+		"temporal": "চারটি অংশ: squamous (চ্যাপ্টা), tympanic (কানের নালি), mastoid (কানের পেছনে), petrous (যে পাথর অন্তঃকর্ণ ধরে রাখে)।",
+		"sphenoid": "একটি প্রজাপতি: sella turcica সহ একটি body, দুটি greater wings, দুটি lesser wings, আর নিচে ঝুলে থাকা pterygoid processes।",
+		"ethmoid": "চোখের কোটরের মাঝে একটি হালকা, স্পঞ্জের মতো হাড়: নাসাগহ্বরের ছাদ আর ওপরের দেয়াল।",
+		"face": "maxilla ওপরের দাঁত আর শক্ত তালুর বেশিরভাগ বহন করে; palatine হাড় পেছনে তা শেষ করে।",
+		"mandible": "Body, angle, ramus; প্রতিটি ramus দুটি process-এ শেষ হয়, সামনে coronoid আর পেছনে condylar।",
+		"atlas": "C1-এর কোনো body বা spinous process নেই: দুটি arch আর দুটি lateral mass-এর একটি আংটি, যা খুলি বহন করে।",
+		"axis": "C2-তে আছে dens, সেই খুঁটি যার ওপর মাথা নাড়ালে atlas ঘোরে।",
+		"vertebrae": "Cervical: transverse processes-এ ছিদ্র, দুভাগ spine। Thoracic: পাঁজরের জন্য facets, লম্বা ঢালু spine। Lumbar: বিশাল body, কুড়ুলের মতো spine।",
+		"sacrum": "পাঁচটি কশেরুকা জোড়া লেগে: median crest হলো তাদের spines, foramina হলো তাদের মাঝের ফাঁক, যেখান দিয়ে sacral nerves বেরোয়।",
+		"sternum": "Manubrium, body, xiphoid process। প্রথম দুটির মাঝের sternal angle দ্বিতীয় পাঁজর চিহ্নিত করে।",
+		"ribs": "একটি সাধারণ পাঁজর: head (দুটি facet), neck, tubercle, angle, আর নিচে costal groove সহ shaft।",
+		"clavicle": "sternal প্রান্ত গোলাকার, acromial প্রান্ত চ্যাপ্টা; conoid tubercle নিচে, পেছনের দিকে।",
+		"scapula": "rotator cuff-এর জন্য তিনটি fossa: supraspinous, infraspinous, subscapular। spine শেষ হয় acromion-এ।",
+		"humerus": "Greater tubercle বাইরের দিকে, lesser tubercle সামনে; radius-এর জন্য capitulum, ulna-র জন্য trochlea।",
+		"radius": "radius বুড়ো আঙুলের দিকে: কনুইয়ে ছোট মাথা, কবজিতে চওড়া প্রান্ত।",
+		"ulna": "ulna কড়ে আঙুলের দিকে: কনুইয়ে বড় (olecranon), কবজিতে ছোট (তার মাথা কবজির প্রান্তে)।",
+		"hand": "Carpals, metacarpals, phalanges। হাতের প্রতিটি লম্বা হাড়ের একটি base, একটি body আর একটি head আছে।",
+		"hip": "ওপরে ilium, নিচে আর পেছনে ischium, সামনে pubis। এরা acetabulum-এ মেলে।",
+		"femur": "Greater trochanter বাইরের দিকে, lesser trochanter পেছনে-ভেতরে; linea aspera পেছন দিয়ে নেমে গেছে।",
+		"patella": "নিচের দিকে ডগা এমন একটি ত্রিভুজ: ওপরে base, নিচে apex; পেছনটি femur-এর ওপর পিছলে চলে।",
+		"tibia": "নলার হাড়: ওপরে দুটি চ্যাপ্টা condyle, সামনে tuberosity, গোড়ালিতে medial malleolus।",
+		"fibula": "পায়ের সরু বাইরের হাড়: হাঁটুতে head, গোড়ালিতে lateral malleolus। শরীরের ভার এটি সামান্যই বহন করে।",
+		"talus": "talus পা বহন করে: tibia-র নিচে তার trochlea, সামনে navicular-এর দিকে তার head, আর এটি calcaneus-এর ওপর বসে থাকে।",
+		"calcaneus": "গোড়ালির হাড়: পেছনে tuberosity, ভেতরের দিকে sustentaculum tali (যে তাক talus-কে ধরে রাখে)।",
+		"foot": "Tarsals, metatarsals, phalanges। পায়ের প্রতিটি লম্বা হাড়ের একটি base, একটি body আর একটি head আছে।"
+	},
+	"context": {
+		"parietal_bone_rest_l": "left parietal bone",
+		"parietal_bone_rest_r": "right parietal bone",
+		"frontal_bone_rest": "frontal bone",
+		"occipital_bone_rest": "occipital bone",
+		"ethmoid_bone_rest": "ethmoid bone",
+		"b_inferior_nasal_concha_bone_r": "right inferior nasal concha bone",
+		"b_lacrimal_bone_r": "right lacrimal bone",
+		"b_nasal_bone_r": "right nasal bone",
+		"mandible_rest": "mandible",
+		"b_malleus_r": "right malleus",
+		"b_incus_r": "right incus",
+		"b_stapes_r": "right stapes",
+		"t_upper_medial_incisor_r": "right upper medial incisor",
+		"t_upper_lateral_incisor_r": "right upper lateral incisor",
+		"t_upper_canine_r": "right upper canine",
+		"t_lower_medial_incisor_r": "right lower medial incisor",
+		"t_lower_lateral_incisor_r": "right lower lateral incisor",
+		"t_lower_canine_r": "right lower canine",
+		"t_upper_first_premolar_r": "right upper first premolar",
+		"t_upper_second_premolar_r": "right upper second premolar",
+		"t_upper_first_molar_tooth_r": "right upper first molar tooth",
+		"t_upper_second_molar_tooth_r": "right upper second molar tooth",
+		"t_lower_first_premolar_r": "right lower first premolar",
+		"t_lower_second_premolar_r": "right lower second premolar",
+		"t_lower_first_molar_tooth_r": "right lower first molar tooth",
+		"t_lower_second_molar_tooth_r": "right lower second molar tooth",
+		"b_vertebra_c6": "C6 vertebra",
+		"b_vertebra_c3": "C3 vertebra",
+		"b_vertebra_c5": "C5 vertebra",
+		"b_vertebra_c7": "C7 vertebra",
+		"vertebra_c4_rest": "C4 vertebra",
+		"b_vertebra_t2": "T2 vertebra",
+		"b_vertebra_t3": "T3 vertebra",
+		"b_vertebra_t4": "T4 vertebra",
+		"b_vertebra_t5": "T5 vertebra",
+		"b_vertebra_t6": "T6 vertebra",
+		"b_vertebra_t7": "T7 vertebra",
+		"b_vertebra_t9": "T9 vertebra",
+		"b_vertebra_t10": "T10 vertebra",
+		"b_vertebra_t11": "T11 vertebra",
+		"b_vertebra_t12": "T12 vertebra",
+		"vertebra_t8_rest": "T8 vertebra",
+		"b_vertebra_t1": "T1 vertebra",
+		"b_vertebra_l1": "L1 vertebra",
+		"b_vertebra_l2": "L2 vertebra",
+		"b_vertebra_l4": "L4 vertebra",
+		"b_vertebra_l5": "L5 vertebra",
+		"vertebra_l3_rest": "L3 vertebra",
+		"b_coccyx": "coccyx",
+		"b_fifth_rib_r": "right fifth rib",
+		"b_fourth_rib_r": "right fourth rib",
+		"b_second_rib_r": "right second rib",
+		"b_seventh_rib_r": "right seventh rib",
+		"b_third_rib_r": "right third rib",
+		"b_eleventh_rib_r": "right eleventh rib",
+		"b_twelfth_rib_r": "right twelfth rib",
+		"b_eighth_rib_r": "right eighth rib",
+		"b_ninth_rib_r": "right ninth rib",
+		"b_tenth_rib_r": "right tenth rib",
+		"c_costal_cartilage_of_first_rib_r": "costal cartilage of the right first rib",
+		"c_costal_cartilage_of_second_rib_r": "costal cartilage of the right second rib",
+		"c_costal_cartilage_of_third_rib_r": "costal cartilage of the right third rib",
+		"c_costal_cartilage_of_fourth_rib_r": "costal cartilage of the right fourth rib",
+		"c_costal_cartilage_of_fifth_rib_r": "costal cartilage of the right fifth rib",
+		"c_costal_cartilage_of_sixth_rib_r": "costal cartilage of the right sixth rib",
+		"c_costal_cartilage_of_seventh_rib_r": "costal cartilage of the right seventh rib",
+		"c_costal_cartilage_of_eighth_rib_r": "costal cartilage of the right eighth rib",
+		"c_costal_cartilage_of_tenth_rib_r": "costal cartilage of the right tenth rib",
+		"c_costal_cartilage_of_ninth_rib_r": "costal cartilage of the right ninth rib",
+		"b_intermediate_cuneiform_bone_r": "right intermediate cuneiform",
+		"b_lateral_cuneiform_bone_r": "right lateral cuneiform",
+		"b_medial_cuneiform_bone_r": "right medial cuneiform",
+		"b_second_metatarsal_bone_r": "right second metatarsal",
+		"b_third_metatarsal_bone_r": "right third metatarsal",
+		"b_fourth_metatarsal_bone_r": "right fourth metatarsal",
+		"b_distal_phalanx_of_fifth_finger_of_foot_r": "right distal phalanx of little toe",
+		"b_distal_phalanx_of_first_finger_of_foot_r": "right distal phalanx of big toe",
+		"b_distal_phalanx_of_fourth_finger_of_foot_r": "right distal phalanx of 4th toe",
+		"b_distal_phalanx_of_second_finger_of_foot_r": "right distal phalanx of 2nd toe",
+		"b_distal_phalanx_of_third_finger_of_foot_r": "right distal phalanx of 3rd toe",
+		"b_middle_phalanx_of_second_finger_of_foot_r": "right middle phalanx of 2nd toe",
+		"b_middle_phalanx_of_third_finger_of_foot_r": "right middle phalanx of 3rd toe",
+		"b_middle_phalanx_of_fourth_finger_of_foot_r": "right middle phalanx of 4th toe",
+		"b_middle_phalanx_of_fifth_finger_of_foot_r": "right middle phalanx of little toe",
+		"b_proximal_phalanx_of_first_finger_of_foot_r": "right proximal phalanx of big toe",
+		"b_proximal_phalanx_of_second_finger_of_foot_r": "right proximal phalanx of 2nd toe",
+		"b_proximal_phalanx_of_third_finger_of_foot_r": "right proximal phalanx of 3rd toe",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_r": "right proximal phalanx of 4th toe",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_r": "right proximal phalanx of little toe",
+		"b_sesamoid_bones_of_foot_r": "right sesamoid bones of foot",
+		"b_distal_phalanx_of_first_finger_of_hand_r": "right distal phalanx of thumb",
+		"b_distal_phalanx_of_second_finger_of_hand_r": "right distal phalanx of index finger",
+		"b_distal_phalanx_of_third_finger_of_hand_r": "right distal phalanx of middle finger",
+		"b_distal_phalanx_of_fourth_finger_of_hand_r": "right distal phalanx of ring finger",
+		"b_distal_phalanx_of_fifth_finger_of_hand_r": "right distal phalanx of little finger",
+		"b_middle_phalanx_of_second_finger_of_hand_r": "right middle phalanx of index finger",
+		"b_middle_phalanx_of_third_finger_of_hand_r": "right middle phalanx of middle finger",
+		"b_middle_phalanx_of_fourth_finger_of_hand_r": "right middle phalanx of ring finger",
+		"b_middle_phalanx_of_fifth_finger_of_hand_r": "right middle phalanx of little finger",
+		"b_proximal_phalanx_of_first_finger_of_hand_r": "right proximal phalanx of thumb",
+		"b_proximal_phalanx_of_second_finger_of_hand_r": "right proximal phalanx of index finger",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_r": "right proximal phalanx of ring finger",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_r": "right proximal phalanx of little finger",
+		"b_first_metacarpal_bone_r": "right first metacarpal",
+		"b_second_metacarpal_bone_r": "right second metacarpal",
+		"b_fourth_metacarpal_bone_r": "right fourth metacarpal",
+		"b_fifth_metacarpal_bone_r": "right fifth metacarpal",
+		"b_capitate_bone_r": "right capitate",
+		"b_lunate_bone_r": "right lunate",
+		"b_pisiform_bone_r": "right pisiform",
+		"b_trapezoid_bone_r": "right trapezoid",
+		"b_triquetrum_bone_r": "right triquetrum",
+		"axis_c2_rest": "Axis (C2)",
+		"sacrum_rest": "sacrum",
+		"temporal_bone_rest_l": "left temporal bone",
+		"temporal_bone_rest_r": "right temporal bone",
+		"b_inferior_nasal_concha_bone_l": "left inferior nasal concha bone",
+		"b_lacrimal_bone_l": "left lacrimal bone",
+		"b_nasal_bone_l": "left nasal bone",
+		"b_vomer": "vomer",
+		"maxilla_rest_l": "left maxilla",
+		"maxilla_rest_r": "right maxilla",
+		"palatine_bone_rest_l": "left palatine bone",
+		"palatine_bone_rest_r": "right palatine bone",
+		"b_malleus_l": "left malleus",
+		"b_incus_l": "left incus",
+		"b_stapes_l": "left stapes",
+		"t_upper_medial_incisor_l": "left upper medial incisor",
+		"t_upper_lateral_incisor_l": "left upper lateral incisor",
+		"t_upper_canine_l": "left upper canine",
+		"t_lower_medial_incisor_l": "left lower medial incisor",
+		"t_lower_lateral_incisor_l": "left lower lateral incisor",
+		"t_lower_canine_l": "left lower canine",
+		"t_upper_first_premolar_l": "left upper first premolar",
+		"t_upper_second_premolar_l": "left upper second premolar",
+		"t_upper_first_molar_tooth_l": "left upper first molar tooth",
+		"t_upper_second_molar_tooth_l": "left upper second molar tooth",
+		"t_lower_first_premolar_l": "left lower first premolar",
+		"t_lower_second_premolar_l": "left lower second premolar",
+		"t_lower_first_molar_tooth_l": "left lower first molar tooth",
+		"t_lower_second_molar_tooth_l": "left lower second molar tooth",
+		"b_fifth_rib_l": "left fifth rib",
+		"first_rib_rest_l": "left first rib",
+		"first_rib_rest_r": "right first rib",
+		"b_fourth_rib_l": "left fourth rib",
+		"b_second_rib_l": "left second rib",
+		"b_seventh_rib_l": "left seventh rib",
+		"b_third_rib_l": "left third rib",
+		"b_eleventh_rib_l": "left eleventh rib",
+		"b_twelfth_rib_l": "left twelfth rib",
+		"b_ninth_rib_l": "left ninth rib",
+		"b_tenth_rib_l": "left tenth rib",
+		"c_costal_cartilage_of_first_rib_l": "costal cartilage of the left first rib",
+		"c_costal_cartilage_of_second_rib_l": "costal cartilage of the left second rib",
+		"c_costal_cartilage_of_third_rib_l": "costal cartilage of the left third rib",
+		"c_costal_cartilage_of_fourth_rib_l": "costal cartilage of the left fourth rib",
+		"c_costal_cartilage_of_fifth_rib_l": "costal cartilage of the left fifth rib",
+		"c_costal_cartilage_of_sixth_rib_l": "costal cartilage of the left sixth rib",
+		"c_costal_cartilage_of_seventh_rib_l": "costal cartilage of the left seventh rib",
+		"c_costal_cartilage_of_eighth_rib_l": "costal cartilage of the left eighth rib",
+		"c_costal_cartilage_of_tenth_rib_l": "costal cartilage of the left tenth rib",
+		"c_costal_cartilage_of_ninth_rib_l": "costal cartilage of the left ninth rib",
+		"humerus_rest_l": "left humerus",
+		"humerus_rest_r": "right humerus",
+		"talus_rest_l": "left talus",
+		"talus_rest_r": "right talus",
+		"calcaneus_rest_l": "left calcaneus",
+		"calcaneus_rest_r": "right calcaneus",
+		"navicular_bone_rest_l": "left navicular",
+		"navicular_bone_rest_r": "right navicular",
+		"cuboid_bone_rest_l": "left cuboid",
+		"cuboid_bone_rest_r": "right cuboid",
+		"b_intermediate_cuneiform_bone_l": "left intermediate cuneiform",
+		"b_lateral_cuneiform_bone_l": "left lateral cuneiform",
+		"b_medial_cuneiform_bone_l": "left medial cuneiform",
+		"fifth_metatarsal_bone_rest_l": "left fifth metatarsal",
+		"fifth_metatarsal_bone_rest_r": "right fifth metatarsal",
+		"b_second_metatarsal_bone_l": "left second metatarsal",
+		"b_third_metatarsal_bone_l": "left third metatarsal",
+		"b_fourth_metatarsal_bone_l": "left fourth metatarsal",
+		"b_distal_phalanx_of_fifth_finger_of_foot_l": "left distal phalanx of little toe",
+		"b_distal_phalanx_of_first_finger_of_foot_l": "left distal phalanx of big toe",
+		"b_distal_phalanx_of_fourth_finger_of_foot_l": "left distal phalanx of 4th toe",
+		"b_distal_phalanx_of_second_finger_of_foot_l": "left distal phalanx of 2nd toe",
+		"b_distal_phalanx_of_third_finger_of_foot_l": "left distal phalanx of 3rd toe",
+		"b_middle_phalanx_of_second_finger_of_foot_l": "left middle phalanx of 2nd toe",
+		"b_middle_phalanx_of_third_finger_of_foot_l": "left middle phalanx of 3rd toe",
+		"b_middle_phalanx_of_fourth_finger_of_foot_l": "left middle phalanx of 4th toe",
+		"b_middle_phalanx_of_fifth_finger_of_foot_l": "left middle phalanx of little toe",
+		"b_proximal_phalanx_of_first_finger_of_foot_l": "left proximal phalanx of big toe",
+		"b_proximal_phalanx_of_second_finger_of_foot_l": "left proximal phalanx of 2nd toe",
+		"b_proximal_phalanx_of_third_finger_of_foot_l": "left proximal phalanx of 3rd toe",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_l": "left proximal phalanx of 4th toe",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_l": "left proximal phalanx of little toe",
+		"b_sesamoid_bones_of_foot_l": "left sesamoid bones of foot",
+		"b_distal_phalanx_of_first_finger_of_hand_l": "left distal phalanx of thumb",
+		"b_distal_phalanx_of_second_finger_of_hand_l": "left distal phalanx of index finger",
+		"b_distal_phalanx_of_third_finger_of_hand_l": "left distal phalanx of middle finger",
+		"b_distal_phalanx_of_fourth_finger_of_hand_l": "left distal phalanx of ring finger",
+		"b_distal_phalanx_of_fifth_finger_of_hand_l": "left distal phalanx of little finger",
+		"b_middle_phalanx_of_second_finger_of_hand_l": "left middle phalanx of index finger",
+		"b_middle_phalanx_of_third_finger_of_hand_l": "left middle phalanx of middle finger",
+		"b_middle_phalanx_of_fourth_finger_of_hand_l": "left middle phalanx of ring finger",
+		"b_middle_phalanx_of_fifth_finger_of_hand_l": "left middle phalanx of little finger",
+		"b_proximal_phalanx_of_first_finger_of_hand_l": "left proximal phalanx of thumb",
+		"b_proximal_phalanx_of_second_finger_of_hand_l": "left proximal phalanx of index finger",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_l": "left proximal phalanx of ring finger",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_l": "left proximal phalanx of little finger",
+		"b_first_metacarpal_bone_l": "left first metacarpal",
+		"b_second_metacarpal_bone_l": "left second metacarpal",
+		"b_fourth_metacarpal_bone_l": "left fourth metacarpal",
+		"b_fifth_metacarpal_bone_l": "left fifth metacarpal",
+		"b_capitate_bone_l": "left capitate",
+		"hamate_bone_rest_l": "left hamate",
+		"hamate_bone_rest_r": "right hamate",
+		"b_lunate_bone_l": "left lunate",
+		"b_pisiform_bone_l": "left pisiform",
+		"scaphoid_bone_rest_l": "left scaphoid",
+		"scaphoid_bone_rest_r": "right scaphoid",
+		"trapezium_bone_rest_l": "left trapezium",
+		"trapezium_bone_rest_r": "right trapezium",
+		"b_trapezoid_bone_l": "left trapezoid",
+		"b_triquetrum_bone_l": "left triquetrum",
+		"hip_bone_rest_l": "left hip bone",
+		"hip_bone_rest_r": "right hip bone",
+		"tibia_rest_l": "left tibia",
+		"tibia_rest_r": "right tibia",
+		"b_eighth_rib_l": "left eighth rib"
+	}
+}
