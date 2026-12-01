@@ -997,5 +997,603 @@
 		"t_upper_second_molar_tooth_r": "right upper second molar tooth",
 		"t_upper_second_premolar_l": "left upper second premolar",
 		"t_upper_second_premolar_r": "right upper second premolar"
+	},
+	"notes": {
+		"spleen": {
+			"role": "האיבר הלימפתי הגדול ביותר, בגודל אגרוף, מתחת לצלעות 9–11 השמאליות, מאחורי הקיבה. העיסה האדומה שלו מסננת את הדם ומסלקת ממנו תאי דם אדומים זקנים וחיידקים; העיסה הלבנה שלו מפעילה תגובות חיסוניות נגד מחוללי מחלות שבדם. הלימפה לא עוברת דרכו: אין לו כלי לימפה נכנסים (afferent).",
+			"injury": "מתנפח במונונוקלאוזיס זיהומית (מחלת הנשיקה), במלריה, בלוקמיה וביתר לחץ דם פורטלי, ואז אפשר למשש אותו מתחת לצלעות השמאליות. מכיוון שהוא שביר ועשיר בדם, זה האיבר שנקרע לרוב בחבלה קהה בבטן. כריתתו משאירה סיכון לכל החיים לזיהום סוער בחיידקים בעלי קופסית (פנאומוקוק, מנינגוקוק), ולכן נותנים חיסונים."
+		},
+		"thymus": {
+			"role": "בלוטה בעלת שתי אונות מאחורי החלק העליון של עצם החזה, לפני כלי הדם הגדולים. לימפוציטים לא בשלים ממח העצם מבשילים כאן לתאי T, ואלה שהיו תוקפים את רקמות הגוף עצמו מסולקים. היא הגדולה ביותר בגיל ההתבגרות; אחר כך היא מצטמקת והופכת לשומן.",
+			"injury": "חסרה או קטנה בתסמונת דיג׳ורג׳ (מעט מדי תאי T). תימומות (גידולים של ה־thymus) והיפרפלזיה של ה־thymus קשורות למיאסתניה גרביס, שכריתת ה־thymus יכולה לשפר. אצל תינוקות היא יכולה ליצור בצילום חזה צל תקין בצורת „מפרש”."
+		},
+		"tonsil": {
+			"role": "שני גושים של רקמה לימפתית, אחד בכל צד של החלק האחורי של הפה, בין קשתות החך. הם החלק הגדול ביותר של טבעת ולדייר, יחד עם ה־pharyngeal tonsil (השקד השלישי), ה־tubal tonsils וה־lingual tonsil. הם דוגמים את מה שנשאף ונבלע ומפעילים נגדו תגובות חיסוניות.",
+			"injury": "דלקת שקדים: כאב גרון, חום ו־jugulodigastric node נפוחה ורגישה. מורסה פריטונסילרית (quinsy) היא מוגלה לצד השקד. כריתת שקדים נעשית בגלל זיהומים חוזרים או דום נשימה בשינה; דימום אחריה מגיע בדרך כלל מהענף ה־tonsillar של ה־facial artery או מה־external palatine vein."
+		},
+		"cisterna": {
+			"receives": "שני ה־lumbar trunks (שתי הרגליים, האגן, הכליות והדפנות האחורית והצדדיות של הבטן) וה־intestinal trunk (צינור העיכול, הכבד, הטחול והלבלב; אחרי ארוחה הוא נושא כילוס חלבי ועתיר שומן).",
+			"to": "מצטר וממשיך בתור ה־thoracic duct, שמעלה את הלימפה שלו דרך הפתח של ה־aorta בסרעפת.",
+			"injury": "לפני L1–L2, מימין ל־aorta ומאחורי ה־right crus של הסרעפת; לעיתים קרובות זו מקלעת של כלים ולא שק אחד. קרע בניתוח גורם לדליפת כילוס לחלל הבטן (chylous ascites). שורטט כאן לפי תיאורים בספרי הלימוד; המודל של Z-Anatomy אינו כולל אותו."
+		},
+		"thoracic_duct": {
+			"receives": "ה־cisterna chyli (כל מה שמתחת לסרעפת), אחריו, בדרך למעלה, ה־posterior intercostal nodes וה־left bronchomediastinal trunk, ובקצהו ה־jugular trunk וה־subclavian trunk השמאליים: שלושה רבעים מהלימפה של הגוף.",
+			"to": "מתרוקן אל הזווית הוורידית השמאלית, שם ה־internal jugular vein וה־subclavian vein השמאליים נפגשים ויוצרים את ה־left brachiocephalic vein.",
+			"injury": "עולה בין ה־aorta ל־azygos vein מאחורי הוושט, חוצה שמאלה בערך בגובה T5 ומתקשת מעל ה־left subclavian artery בבסיס הצוואר. קרע בניתוח חזה או מפצע דקירה גורם לדליפת כילוס לחלל ה־pleura (chylothorax). המסלול המשורטט עוקב אחרי ציוני דרך מספרי הלימוד על ה־aorta, ה־azygos vein והוושט של המודל."
+		},
+		"right_duct": {
+			"receives": "ה־jugular trunk, ה־subclavian trunk וה־bronchomediastinal trunk הימניים: הצד הימני של הראש והצוואר, הזרוע הימנית, דופן החזה הימנית והריאה הימנית, והפן העליון של הכבד. בערך רבע מהלימפה של הגוף.",
+			"to": "מתרוקן אל הזווית הוורידית הימנית, שם ה־internal jugular vein וה־subclavian vein הימניים נפגשים. לעיתים קרובות שלושת ה־trunks נפתחים אל הוורידים בנפרד, וה־duct באורך של כסנטימטר בלבד, או שאינו קיים כלל.",
+			"injury": "שורטט כאן כצינור קצר בזווית הוורידית הימנית; המודל של Z-Anatomy אינו כולל אותו."
+		},
+		"lumbar_trunks": {
+			"receives": "ה־lateral aortic nodes וה־lateral caval nodes (ה־lumbar nodes): הרגליים, האגן, הכליות, בלוטות יותרת הכליה, האשכים או השחלות והדופן העמוקה של הבטן, אחרי שהלימפה כבר סוננה בשרשראות ה־inguinal, ה־iliac וה־lumbar.",
+			"to": "ה־cisterna chyli; ה־trunk השמאלי חוצה מאחורי ה־aorta בדרכו אליו.",
+			"injury": "שורטטו כאן מה־lumbar nodes הנמוכות ביותר ועד ה־cisterna chyli; במודל של Z-Anatomy אין כלי לימפה."
+		},
+		"intestinal_trunk": {
+			"receives": "ה־pre-aortic nodes (coeliac, superior mesenteric ו־inferior mesenteric): הקיבה, המעיים, הכבד, הטחול והלבלב. אחרי ארוחה שומנית הוא זורם לבן מכילוס (שומן שנספג ב־lacteals של המעי הדק).",
+			"to": "ה־cisterna chyli.",
+			"injury": "בדרך כלל trunk אחד, לפעמים כמה. שורטט כאן מה־coeliac nodes ועד ה־cisterna chyli; במודל של Z-Anatomy אין כלי לימפה."
+		},
+		"occipital": {
+			"receives": "החלק האחורי של הקרקפת.",
+			"to": "ה־deep cervical chain (החלק העליון שלה, דרך ה־accessory nodes).",
+			"injury": "מתנפחות בזיהומים בקרקפת (כינים, אימפטיגו) ובאדמת (rubella), שבה הן סימן קלסי."
+		},
+		"mastoid": {
+			"receives": "הקרקפת שמאחורי האוזן ומעליה, החלק האחורי של האוזן החיצונית ותעלת האוזן.",
+			"to": "ה־deep cervical chain.",
+			"injury": "נקראות גם ה־retro-auricular nodes; מתנפחות מאחורי האוזן באדמת ובזיהומים בקרקפת."
+		},
+		"parotid": {
+			"receives": "המצח והרקה, העפעפיים והלחמית, האוזן החיצונית, שורש האף והלחיים; אל העמוקות מתנקזות גם תעלת האוזן, האוזן התיכונה וה־parotid gland עצמה.",
+			"to": "ה־deep cervical chain, בעיקר אזור ה־jugulodigastric.",
+			"injury": "‏pre-auricular node נפוחה יחד עם עין אדומה מרמזת על דלקת לחמית נגיפית או כלמידיאלית. סרטן ב־parotid nodes התפשט לעיתים קרובות מסרטן עור של הקרקפת או של הפנים."
+		},
+		"sup_parotid": {
+			"receives": "המצח, הרקה, העפעפיים, האוזן החיצונית וצד האף.",
+			"to": "ה־deep parotid nodes וה־deep cervical chain."
+		},
+		"preauricular": {
+			"receives": "העפעפיים, הלחמית, הרקה והחלק הקדמי של האוזן החיצונית.",
+			"to": "ה־deep cervical chain."
+		},
+		"infraauricular": {
+			"receives": "תנוך האוזן, ה־parotid gland והלחי.",
+			"to": "ה־deep cervical chain."
+		},
+		"intraparotid": {
+			"receives": "ה־parotid gland, תעלת האוזן, האוזן התיכונה והעפעפיים.",
+			"to": "ה־deep cervical chain."
+		},
+		"facial": {
+			"receives": "העפעפיים, האף, הלחיים, השפתיים והרירית של הלחי ושל החניכיים.",
+			"to": "ה־submandibular nodes.",
+			"injury": "בלוטות קטנות ולא קבועות לאורך ה־facial vein; את ה־buccinator node ואת ה־mandibular node אפשר למשש כשהן מודלקות בעקבות זיהום בשן או בעור."
+		},
+		"nasolabial": {
+			"receives": "צד האף והשפה העליונה.",
+			"to": "ה־submandibular nodes."
+		},
+		"buccinator": {
+			"receives": "הלחי והרירית שבתוכה.",
+			"to": "ה־submandibular nodes."
+		},
+		"mandibular": {
+			"receives": "הלחי, השפתיים והחניכיים.",
+			"to": "ה־submandibular nodes."
+		},
+		"submental": {
+			"receives": "הסנטר, אמצע השפה התחתונה, קצה הלשון, רצפת הפה והשיניים החותכות התחתונות.",
+			"to": "ה־submandibular nodes וה־jugulo-omohyoid node של ה־deep cervical chain.",
+			"injury": "רמה IA בצוואר. בודקים אותן בסרטן של השפה ושל קצה הלשון; מתנפחות כשיש זיהום בשיניים הקדמיות התחתונות."
+		},
+		"submandibular": {
+			"receives": "הפנים דרך ה־facial nodes, האף והסינוסים, הלחיים, השפה העליונה וצדי השפה התחתונה, החניכיים ורוב השיניים, צדי שני השלישים הקדמיים של הלשון, רצפת הפה וה־submandibular gland עצמה.",
+			"to": "ה־deep cervical chain (ה־jugulodigastric node וה־jugulo-omohyoid node).",
+			"injury": "רמה IB. הבלוטות שמתנפחות לרוב בזיהום בשיניים; בלוטה קשה יכולה להיות סימן לסרטן הפה."
+		},
+		"superficial_cervical": {
+			"receives": "עור הצוואר, תנוך האוזן ואזור ה־parotid.",
+			"to": "ה־deep cervical chain.",
+			"injury": "ממש מתחת לעור: הקדמיות לאורך ה־anterior jugular vein, והצדדיות לאורך ה־external jugular vein על ה־sternocleidomastoid, שם קל למשש אותן."
+		},
+		"sup_ant_cervical": {
+			"receives": "העור של קדמת הצוואר.",
+			"to": "ה־deep cervical chain וה־deep anterior cervical nodes."
+		},
+		"sup_lat_cervical": {
+			"receives": "תנוך האוזן, אזור ה־parotid והעור שמעל ה־sternocleidomastoid.",
+			"to": "ה־deep cervical chain."
+		},
+		"deep_ant_cervical": {
+			"receives": "ה־larynx, בלוטת התריס, קנה הנשימה והחלק העליון של הוושט.",
+			"to": "ה־deep cervical chain; הנמוכות ביותר גם אל ה־mediastinal nodes.",
+			"injury": "רמה VI, המדור המרכזי. ה־pretracheal nodes וה־paratracheal nodes (recurrent laryngeal) הן התחנה הראשונה של סרטן בלוטת התריס, ולעיתים קרובות מוציאים אותן יחד עם בלוטת התריס; בלוטה דלפית (prelaryngeal) מוגדלת, על ה־cricothyroid membrane, יכולה להיות סימן לסרטן של בלוטת התריס או של ה־larynx."
+		},
+		"pretracheal": {
+			"receives": "בלוטת התריס, ה־larynx וקנה הנשימה.",
+			"to": "ה־deep cervical chain וה־mediastinal nodes."
+		},
+		"thyroid_nodes": {
+			"receives": "בלוטת התריס.",
+			"to": "ה־deep cervical chain."
+		},
+		"paratracheal_c": {
+			"receives": "בלוטת התריס, קנה הנשימה, ה־larynx והוושט.",
+			"to": "ה־deep cervical chain וה־mediastinal nodes."
+		},
+		"deep_cervical": {
+			"receives": "כל שאר הבלוטות של הראש והצוואר. כמה איברים מתנקזים לכאן גם ישירות: השקד, הלשון, הלוע והאף אל הקבוצה העליונה; בלוטת התריס, ה־larynx, קנה הנשימה והחלק האחורי של הקרקפת אל הקבוצה התחתונה.",
+			"to": "ה־jugular trunk, שמצטרף ל־thoracic duct בצד שמאל ול־right lymphatic duct (או ישירות לזווית הוורידית) בצד ימין.",
+			"injury": "רמות II–IV, לאורך ה־internal jugular vein מתחת ל־sternocleidomastoid: השרשרת שמוציאים בדיסקציה צווארית. ה־jugulodigastric node (רמה II) מתנפחת בדלקת שקדים ובסרטן הלשון; ה־jugulo-omohyoid node (רמה III/IV) בסרטן של קצה הלשון."
+		},
+		"jugulodigastric": {
+			"receives": "ה־palatine tonsil, החלק האחורי של הלשון והלוע, ולימפה מהפנים ומהפה שה־submandibular nodes מעבירות הלאה.",
+			"to": "במורד ה־deep cervical chain אל ה־jugular trunk.",
+			"injury": "„בלוטת השקד”, ממש מתחת לזווית הלסת, היכן שה־posterior belly של ה־digastric חוצה את ה־internal jugular vein: אחת הבלוטות הגדולות ביותר בצוואר, וזו שמתנפחת בכאב גרון."
+		},
+		"lat_sup_jugular": {
+			"receives": "ה־parotid nodes, ה־occipital nodes, ה־mastoid nodes וה־retropharyngeal nodes; האף, הלוע והאוזן.",
+			"to": "ה־inferior deep cervical nodes."
+		},
+		"inf_deep_lat_cervical": {
+			"receives": "ה־deep cervical nodes העליונות, ה־larynx, בלוטת התריס וקנה הנשימה, ודרך ה־jugulo-omohyoid node גם הלשון.",
+			"to": "ה־jugular trunk.",
+			"injury": "ה־supraclavicular nodes (scalene nodes) הן חלק מהקבוצה הזו. ה־jugulo-omohyoid node נמצאת היכן שה־omohyoid חוצה את ה־internal jugular vein."
+		},
+		"ant_inf_jugular": {
+			"receives": "בלוטת התריס, ה־larynx וה־deep cervical nodes העליונות.",
+			"to": "ה־jugular trunk."
+		},
+		"supraclavicular": {
+			"receives": "החלק התחתון של ה־deep cervical chain וה־apical axillary nodes. השמאליות נמצאות בקצה ה־thoracic duct, ולכן לימפה מהבטן ומבית החזה יכולה להגיע אליהן.",
+			"to": "ה־jugular trunk וה־subclavian trunk, אל הזוויות הוורידיות.",
+			"injury": "רמות IV ו־V. supraclavicular node שמאלית מוגדלת (בלוטת וירכוב; סימן טרואזייה) עשויה להיות הסימן הראשון לסרטן קיבה או לסרטן אחר בבטן, שהגיע למעלה דרך ה־thoracic duct; בלוטה ימנית מוגדלת מצביעה יותר על סרטן ריאה או ושט."
+		},
+		"retropharyngeal": {
+			"receives": "הלוע האפי, החלק האחורי של האף והסינוסים, ה־auditory tube והאוזן התיכונה, החך הרך והחלק העליון של הלוע.",
+			"to": "החלק העליון של ה־deep cervical chain.",
+			"injury": "בין הלוע ל־prevertebral fascia, לפני C1–C3. אצל ילדים צעירים הן יכולות ליצור מורסה אחרי זיהום בגרון (מורסה רטרו־פרינגאלית: נוקשות צוואר, ריור, בליטה בחלק האחורי של הגרון); הן מצטמקות עם הגיל, ולכן אצל מבוגרים זה קורה לעיתים רחוקות."
+		},
+		"parasternal": {
+			"receives": "החלק הפנימי של השד, דופן החזה הקדמית ודופן הבטן העליונה, הפן העליון של הכבד והסרעפת.",
+			"to": "ה־bronchomediastinal trunk, אל ה־thoracic duct או אל ה־right lymphatic duct.",
+			"injury": "נקראות גם ה־internal mammary nodes: אחת או שתיים בכל מרווח בין הצלעות לצד עצם החזה, לאורך ה־internal thoracic vessels. סרטן שד ברביעים הפנימיים יכול להתפשט לכאן, ושם אי אפשר למשש את הבלוטות בבדיקה."
+		},
+		"intercostal": {
+			"receives": "החלק האחורי והצדדי של דופן החזה וה־parietal pleura.",
+			"to": "העליונות אל ה־thoracic duct (משמאל) או אל ה־right lymphatic duct (מימין); התחתונות למטה אל ה־cisterna chyli.",
+			"injury": "בראשי הצלעות, לצד החוליות."
+		},
+		"parietal_thoracic": {
+			"receives": "דופן החזה, הסרעפת וה־parietal pleura.",
+			"to": "ה־bronchomediastinal trunks וה־thoracic duct."
+		},
+		"prevertebral": {
+			"receives": "עמוד השדרה והחלק האחורי של דופן החזה.",
+			"to": "ה־thoracic duct."
+		},
+		"diaphragmatic": {
+			"receives": "הסרעפת, שק הלב, הפן העליון של הכבד והחלק התחתון של ה־pleura.",
+			"to": "ה־parasternal nodes, ה־mediastinal nodes וה־lumbar nodes.",
+			"injury": "הבלוטות העליונות (phrenic) בשלוש קבוצות על הפן החזי; התחתונות לאורך ה־inferior phrenic arteries, מתחת לסרעפת."
+		},
+		"sup_diaphragmatic": {
+			"receives": "הסרעפת, שק הלב והפן העליון של הכבד.",
+			"to": "ה־parasternal nodes וה־mediastinal nodes."
+		},
+		"inf_diaphragmatic": {
+			"receives": "הצד התחתון של הסרעפת והחלק האחורי של הכבד.",
+			"to": "ה־lumbar nodes (lateral aortic)."
+		},
+		"mediastinal": {
+			"receives": "הלב ושק הלב, ה־thymus, הוושט, קנה הנשימה, והריאות דרך ה־tracheobronchial nodes.",
+			"to": "ה־bronchomediastinal trunks: אל ה־thoracic duct משמאל ואל ה־right lymphatic duct מימין.",
+			"injury": "הבלוטות שמדרגים ב־CT של החזה (תחנות 1–9 במפת הבלוטות הבינלאומית של סרטן הריאה). מוגדלות בסרטן ריאה, בלימפומה, בסרקואידוזיס ובשחפת; הן יכולות ללחוץ על ה־recurrent laryngeal nerve (צרידות) או על ה־superior vena cava."
+		},
+		"brachiocephalic_n": {
+			"receives": "ה־thymus, בלוטת התריס, שק הלב וחזית הלב.",
+			"to": "ה־bronchomediastinal trunks."
+		},
+		"prepericardial": {
+			"receives": "החלק הקדמי של שק הלב והסרעפת.",
+			"to": "ה־brachiocephalic nodes וה־parasternal nodes."
+		},
+		"lat_pericardial": {
+			"receives": "צדי שק הלב והסרעפת.",
+			"to": "ה־brachiocephalic nodes וה־tracheobronchial nodes."
+		},
+		"paratracheal_t": {
+			"receives": "ה־tracheobronchial nodes, קנה הנשימה והוושט.",
+			"to": "ה־bronchomediastinal trunks.",
+			"injury": "תחנות 2 ו־4 במפת סרטן הריאה; לוקחים מהן דגימה במחט דרך דופן דרכי האוויר בברונכוסקופיה עם אולטרסאונד אנדוברונכיאלי (EBUS)."
+		},
+		"juxtaoesophageal": {
+			"receives": "הוושט והחלק האחורי של שק הלב.",
+			"to": "ה־thoracic duct וה־tracheobronchial nodes.",
+			"injury": "סרטן הוושט מתפשט לאורך השרשרת הזו בשני הכיוונים: אל הצוואר ואל ה־coeliac nodes."
+		},
+		"lig_arteriosum_n": {
+			"receives": "אזור קשת ה־aorta והריאה השמאלית.",
+			"to": "ה־paratracheal nodes השמאליות.",
+			"injury": "תחנה 5 (aortopulmonary window) במפת סרטן הריאה; סרטן כאן יכול לפגוע ב־left recurrent laryngeal nerve, שמתעקל מתחת לקשת ה־aorta (צרידות)."
+		},
+		"azygos_arch_n": {
+			"receives": "הריאה הימנית וקנה הנשימה.",
+			"to": "ה־paratracheal nodes הימניות.",
+			"injury": "‏paratracheal node ימנית (תחנה 4R) בקשת ה־azygos; „בלוטת ה־azygos”, שכשהיא מוגדלת נראית בצילום רנטגן בזווית שבין קנה הנשימה לסימפון הימני."
+		},
+		"tracheobronchial": {
+			"receives": "הריאות דרך ה־intrapulmonary nodes וה־bronchopulmonary nodes (hilar), הסימפונות, קנה הנשימה, הלב והוושט.",
+			"to": "ה־paratracheal nodes וה־bronchomediastinal trunks.",
+			"injury": "בלוטות שער הריאה ובלוטות הקרינה שרואים בצילום חזה וב־CT: מוגדלות בשני הצדדים בסרקואידוזיס ובלימפומה, ובצד אחד בסרטן ריאה ובשחפת. שחורות מפחמן אצל תושבי ערים ומעשנים."
+		},
+		"sup_tracheobronchial": {
+			"receives": "ה־bronchopulmonary nodes (hilar) והסימפונות.",
+			"to": "ה־paratracheal nodes.",
+			"injury": "תחנות 10 ו־4 במפת סרטן הריאה: בזווית שבין קנה הנשימה לכל אחד מהסימפונות הראשיים."
+		},
+		"inf_tracheobronchial": {
+			"receives": "שתי הריאות, החלק התחתון של קנה הנשימה, הוושט והלב.",
+			"to": "בעיקר ה־paratracheal nodes הימניות, כך שלימפה מהחלק התחתון של הריאה השמאלית חוצה לצד ימין.",
+			"injury": "הבלוטות התת־קריניות (תחנה 7) מתחת להתפצלות קנה הנשימה, שלוקחים מהן דגימה במחט בברונכוסקופיה; כשהן מוגדלות, הן מרחיבות את זווית ההתפצלות בצילום רנטגן."
+		},
+		"intrapulmonary": {
+			"receives": "רקמת הריאה והסימפונות המקטעיים.",
+			"to": "ה־bronchopulmonary nodes (hilar) בשורש הריאה, ואחר כך ה־tracheobronchial nodes.",
+			"injury": "לאורך הסימפונות בתוך הריאה (תחנות 11–14). פחמן שנשאף מאוויר העיר ומעשן מגיע לכאן, ולכן בנתיחה שלאחר המוות רואים בריאות של מבוגרים בלוטות שחורות."
+		},
+		"lumbar": {
+			"receives": "ה־common iliac nodes (כלומר שתי הרגליים והאגן), הכליות, בלוטות יותרת הכליה, האשכים או השחלות, החצוצרות וקרקעית הרחם, והדפנות האחורית והצדדיות של הבטן.",
+			"to": "ה־lumbar trunks הימני והשמאלי, אל ה־cisterna chyli.",
+			"injury": "ה־para-aortic nodes וה־paracaval nodes שמדרגים ב־CT בסרטן האשך, שמתפשט לכאן ולא למפשעה, כי האשך ירד מהאזור המותני יחד עם כלי הדם שלו. שלוש שרשראות: ימנית (caval), אמצעית ושמאלית (aortic)."
+		},
+		"precaval": {
+			"receives": "הצד הימני של האגן, הכליה הימנית והאשך או השחלה הימניים.",
+			"to": "ה־lumbar trunk הימני."
+		},
+		"lat_caval": {
+			"receives": "ה־common iliac nodes הימניות, הכליה הימנית, בלוטת יותרת הכליה הימנית והאשך או השחלה הימניים.",
+			"to": "ה־lumbar trunk הימני."
+		},
+		"retrocaval": {
+			"receives": "הצד הימני של הדופן האחורית של הבטן וה־common iliac nodes הימניות.",
+			"to": "ה־lumbar trunk הימני."
+		},
+		"intermediate_lumbar": {
+			"receives": "לימפה משני הצדדים, שחוצה בין השרשרת הימנית (caval) לשמאלית (aortic).",
+			"to": "שני ה־lumbar trunks.",
+			"injury": "בלוטות ה־‎“interaortocaval”‎, התחנה הראשונה של סרטן האשך הימני."
+		},
+		"preaortic": {
+			"receives": "ה־coeliac nodes, ה־superior mesenteric nodes וה־inferior mesenteric nodes: צינור העיכול מהקיבה ועד החלק העליון של החלחולת, והכבד, הטחול והלבלב.",
+			"to": "ה־intestinal trunk."
+		},
+		"lat_aortic": {
+			"receives": "ה־common iliac nodes השמאליות, הכליה השמאלית, בלוטת יותרת הכליה השמאלית והאשך או השחלה השמאליים, והדופן האחורית השמאלית של הבטן.",
+			"to": "ה־lumbar trunk השמאלי.",
+			"injury": "התחנה הראשונה של סרטן האשך השמאלי, בגובה ה־left renal vein, שבו מסתיים ה־testicular vein."
+		},
+		"retroaortic": {
+			"receives": "הדופן האחורית של הבטן.",
+			"to": "ה־lumbar trunk השמאלי."
+		},
+		"inf_epigastric_n": {
+			"receives": "החלק התחתון של דופן הבטן הקדמית, סביב ה־inferior epigastric vessels.",
+			"to": "ה־external iliac nodes."
+		},
+		"coeliac": {
+			"receives": "הקיבה (דרך ה־gastric nodes), הכבד וכיס המרה (hepatic nodes), הטחול והלבלב (splenic nodes ו־pancreatic nodes) והחלק הראשון של התריסריון.",
+			"to": "ה־intestinal trunk, אל ה־cisterna chyli.",
+			"injury": "סביב ה־coeliac trunk בגובה T12: המסנן האחרון של המעי הקדמי; בודקים אותן בדירוג של סרטן הקיבה והלבלב. הלימפה שלהן מגיעה ל־thoracic duct, וכך סרטן קיבה יכול להופיע ב־left supraclavicular node (בלוטת וירכוב)."
+		},
+		"gastric": {
+			"receives": "הקיבה: העקמומיות הקטנה אל ה־right gastric nodes וה־left gastric nodes, העקמומיות הגדולה אל ה־gastro-omental nodes, והשוער אל ה־pyloric nodes.",
+			"to": "ה־coeliac nodes.",
+			"injury": "סרטן הקיבה מתפשט קודם כול אליהן. המנתחים ממספרים אותן כ„תחנות” (שיטה יפנית) ומוציאים אותן יחד עם הקיבה."
+		},
+		"right_gastric_n": {
+			"receives": "החלק של העקמומיות הקטנה שליד השוער.",
+			"to": "ה־hepatic nodes וה־coeliac nodes."
+		},
+		"right_gastroomental_n": {
+			"receives": "החצי הימני של העקמומיות הגדולה וה־greater omentum.",
+			"to": "ה־pyloric nodes וה־coeliac nodes."
+		},
+		"pyloric": {
+			"receives": "השוער, החלק הראשון של התריסריון וראש הלבלב.",
+			"to": "ה־hepatic nodes וה־coeliac nodes."
+		},
+		"pancreatic": {
+			"receives": "הלבלב, והתריסריון דרך ה־pancreaticoduodenal nodes.",
+			"to": "ה־coeliac nodes וה־superior mesenteric nodes.",
+			"injury": "עד שסרטן הלבלב מתגלה, הוא כבר הגיע אליהן לעיתים קרובות, וזו אחת הסיבות לכך שקשה כל כך לרפא אותו."
+		},
+		"sup_pancreatic": {
+			"receives": "גוף הלבלב וזנבו והחלק העליון של הקיבה.",
+			"to": "ה־coeliac nodes."
+		},
+		"inf_pancreatic": {
+			"receives": "החלק התחתון של הלבלב והתריסריון.",
+			"to": "ה־superior mesenteric nodes."
+		},
+		"sup_pancreaticoduodenal": {
+			"receives": "ראש הלבלב והתריסריון.",
+			"to": "ה־hepatic nodes וה־coeliac nodes."
+		},
+		"splenic_n": {
+			"receives": "הטחול, זנב הלבלב וקמרון הקיבה.",
+			"to": "ה־coeliac nodes, לאורך ה־splenic artery."
+		},
+		"cystic": {
+			"receives": "כיס המרה.",
+			"to": "ה־hepatic nodes וה־coeliac nodes.",
+			"injury": "ציון דרך במשולש קאלו: ה־cystic artery עובר קרוב אליה, ולכן המנתחים מחפשים אותה בכריתת כיס המרה. נקראת גם בלוטת לונד או בלוטת מסקני."
+		},
+		"sma_nodes": {
+			"receives": "ה־jejunum, ה־ileum, המעי העיוור, התוספתן, המעי הגס העולה ורוב המעי הגס הרוחבי, בשלושה דרגים: ה־juxta-intestinal nodes ליד המעי, ה־intermediate nodes לאורך העורקים, וה־central nodes בשורש העורק.",
+			"to": "ה־coeliac nodes, ה־pre-aortic nodes וה־intestinal trunk.",
+			"injury": "בערך 100–200 בלוטות במזנטריום. דלקת בלוטות המזנטריום (בלוטות ileocolic נפוחות אצל ילדים אחרי זיהום נגיפי) יכולה להיראות כמו דלקת התוספתן. סרטן המעי הגס מדורג לפי מספר הבלוטות האלה שיש בהן סרטן, ולכן בניתוח סרטן מוציאים את המזנטריום יחד עם המעי."
+		},
+		"central_sma": {
+			"receives": "כל שאר ה־superior mesenteric nodes.",
+			"to": "ה־pre-aortic nodes וה־intestinal trunk."
+		},
+		"juxtaintestinal": {
+			"receives": "ה־jejunum וה־ileum.",
+			"to": "ה־intermediate nodes לאורך העורקים, ואחר כך ה־central nodes."
+		},
+		"ileocolic": {
+			"receives": "קצה ה־ileum, המעי העיוור והתוספתן.",
+			"to": "ה־central superior mesenteric nodes.",
+			"injury": "הקבוצה שמתנפחת בדלקת בלוטות המזנטריום ובמחלת קרוהן של הקטע הסופי של ה־ileum."
+		},
+		"precaecal": {
+			"receives": "המעי העיוור.",
+			"to": "ה־ileocolic nodes."
+		},
+		"retrocaecal": {
+			"receives": "המעי העיוור ותוספתן שנמצא מאחורי המעי העיוור.",
+			"to": "ה־ileocolic nodes."
+		},
+		"appendicular": {
+			"receives": "התוספתן.",
+			"to": "ה־ileocolic nodes."
+		},
+		"right_colic_n": {
+			"receives": "המעי הגס העולה.",
+			"to": "ה־central superior mesenteric nodes."
+		},
+		"middle_colic_n": {
+			"receives": "המעי הגס הרוחבי.",
+			"to": "ה־central superior mesenteric nodes."
+		},
+		"paracolic_sma": {
+			"receives": "המעי הגס העולה והרוחבי, לאורך השפה הפנימית שלהם.",
+			"to": "ה־right colic nodes וה־middle colic nodes."
+		},
+		"ima_nodes": {
+			"receives": "השליש השמאלי של המעי הגס הרוחבי, המעי הגס היורד, הסיגמה והחלק העליון של החלחולת.",
+			"to": "ה־pre-aortic nodes בשורש ה־inferior mesenteric artery, ואחר כך ה־intestinal trunk.",
+			"injury": "סרטן של המעי הגס השמאלי ושל החלחולת מתפשט לאורכן. ה־apical node, במוצא העורק, היא הגבוהה ביותר; סרטן בה פירושו פרוגנוזה גרועה יותר."
+		},
+		"left_colic_n": {
+			"receives": "המעי הגס היורד והחלק השמאלי של המעי הגס הרוחבי.",
+			"to": "ה־inferior mesenteric nodes בשורש העורק."
+		},
+		"sigmoid_n": {
+			"receives": "הסיגמה.",
+			"to": "ה־inferior mesenteric nodes בשורש העורק."
+		},
+		"common_iliac": {
+			"receives": "ה־external iliac nodes וה־internal iliac nodes: שתי הרגליים, איברי האגן, החיץ ודופן הבטן התחתונה.",
+			"to": "ה־lumbar nodes (lateral aortic ו־caval).",
+			"injury": "התחנה האחרונה באגן לפני שרשרת ה־lumbar nodes (para-aortic); לעיתים קרובות מוציאים אותן בניתוח לסרטן של צוואר הרחם, שלפוחית השתן או הערמונית."
+		},
+		"medial_common_iliac": {
+			"receives": "ה־internal iliac nodes ואיברי האגן.",
+			"to": "ה־lumbar nodes."
+		},
+		"lateral_common_iliac": {
+			"receives": "ה־external iliac nodes, כלומר הרגל ודופן הבטן התחתונה.",
+			"to": "ה־lumbar nodes."
+		},
+		"intermediate_common_iliac": {
+			"receives": "ה־external iliac nodes וה־internal iliac nodes.",
+			"to": "ה־lumbar nodes."
+		},
+		"subaortic": {
+			"receives": "שרשראות ה־medial common iliac של שני הצדדים והחלחולת.",
+			"to": "ה־lumbar nodes.",
+			"injury": "הבלוטות שעל ה־sacral promontory, מתחת להתפצלות ה־aorta."
+		},
+		"median_sacral_n": {
+			"receives": "הדופן האחורית של האגן והחלחולת.",
+			"to": "ה־subaortic nodes וה־common iliac nodes."
+		},
+		"external_iliac": {
+			"receives": "ה־deep inguinal nodes (כלומר כל הרגל), דופן הבטן התחתונה, שלפוחית השתן, הערמונית או צוואר הרחם והחלק העליון של הנרתיק, ועטרת הפין או הדגדגן.",
+			"to": "ה־common iliac nodes.",
+			"injury": "שלוש שרשראות לאורך ה־external iliac vessels: פנימית, אמצעית וחיצונית. סרטן שלפוחית השתן, הערמונית וצוואר הרחם מתפשט אליהן; ה־obturator nodes הן מהראשונות שסרטן הערמונית וסרטן שלפוחית השתן מגיעים אליהן."
+		},
+		"medial_external_iliac": {
+			"receives": "ה־deep inguinal nodes, שלפוחית השתן, הערמונית, צוואר הרחם ועטרת הפין או הדגדגן.",
+			"to": "ה־common iliac nodes."
+		},
+		"intermediate_external_iliac": {
+			"receives": "ה־deep inguinal nodes ודופן הבטן התחתונה.",
+			"to": "ה־common iliac nodes."
+		},
+		"lacunar": {
+			"receives": "לימפה מה־deep inguinal nodes, בזמן שהיא עוברת מתחת ל־inguinal ligament.",
+			"to": "שרשראות ה־external iliac.",
+			"injury": "ה־lacunar node הפנימית, ב־femoral canal, נחשבת לעיתים קרובות לבלוטת קלוקה (רוזנמילר); כשהיא נפוחה אפשר לטעות ולחשוב שזה בקע פמורלי."
+		},
+		"obturator": {
+			"receives": "שלפוחית השתן, הערמונית, צוואר הרחם והחלק העליון של הנרתיק.",
+			"to": "ה־external iliac nodes וה־internal iliac nodes.",
+			"injury": "לאורך ה־obturator nerve בדופן הצדדית של האגן: אזור הזקיף של סרטן הערמונית ושלפוחית השתן; מוציאים אותן בדיסקציה של בלוטות הלימפה באגן."
+		},
+		"internal_iliac": {
+			"receives": "איברי האגן (שלפוחית השתן, הערמונית או הרחם והנרתיק, החלחולת), החיץ העמוק, הישבן דרך ה־gluteal nodes, וגב הירך.",
+			"to": "ה־common iliac nodes.",
+			"injury": "סביב ה־internal iliac artery וענפיו. סרטן החלחולת, צוואר הרחם והערמונית מתפשט לכאן."
+		},
+		"sup_gluteal_n": {
+			"receives": "הישבן והחלק האחורי של אזור הירך, לאורך ה־superior gluteal vessels.",
+			"to": "ה־internal iliac nodes וה־common iliac nodes."
+		},
+		"inf_gluteal_n": {
+			"receives": "החלק התחתון של הישבן, גב הירך והחיץ העמוק.",
+			"to": "ה־internal iliac nodes."
+		},
+		"lat_sacral_n": {
+			"receives": "הדופן האחורית של האגן, החלחולת והערמונית או צוואר הרחם.",
+			"to": "ה־internal iliac nodes וה־common iliac nodes."
+		},
+		"visceral_pelvic": {
+			"receives": "שלפוחית השתן (paravesical nodes) והחלחולת (pararectal nodes).",
+			"to": "ה־internal iliac nodes וה־external iliac nodes.",
+			"injury": "בלוטות קטנות בשומן שליד האיברים, הראשונות שסרטן שלפוחית השתן וסרטן החלחולת מגיעים אליהן."
+		},
+		"prevesical": {
+			"receives": "החלק הקדמי של שלפוחית השתן.",
+			"to": "ה־external iliac nodes."
+		},
+		"postvesical": {
+			"receives": "החלק האחורי של שלפוחית השתן, שלפוחיות הזרע והערמונית.",
+			"to": "ה־internal iliac nodes."
+		},
+		"lat_vesical": {
+			"receives": "צדי שלפוחית השתן.",
+			"to": "ה־external iliac nodes וה־internal iliac nodes."
+		},
+		"pararectal": {
+			"receives": "החלחולת והחלק העליון של תעלת פי הטבעת.",
+			"to": "ה־inferior mesenteric nodes (החלק העליון של החלחולת) וה־internal iliac nodes (החלק התחתון של החלחולת).",
+			"injury": "ב־mesorectum, ולכן בניתוח לסרטן החלחולת כורתים את כל ה־mesorectum כדי להסיר אותן (total mesorectal excision)."
+		},
+		"axillary": {
+			"receives": "הזרוע וכף היד (הקבוצה הצדדית), השד ודופן החזה הקדמית (הקבוצה הקדמית), הגב והכתף (הקבוצה האחורית); הקבוצה המרכזית והקבוצה הקודקודית אוספות לימפה משלוש האחרות.",
+			"to": "ה־subclavian trunk: אל ה־thoracic duct משמאל, ואל ה־right lymphatic duct או אל הזווית הוורידית מימין.",
+			"injury": "עשרים עד שלושים בלוטות בבית השחי, שבודקים אותן ולוקחים מהן ביופסיה בסרטן השד. המנתחים מחלקים אותן לשלוש רמות: I בצדו החיצוני של ה־pectoralis minor, II מאחוריו, III (apical) בצדו הפנימי. הוצאתן יכולה להשאיר זרוע נפוחה (בצקת לימפתית)."
+		},
+		"apical_axillary": {
+			"receives": "כל שאר הקבוצות של בית השחי, ה־infraclavicular nodes והחלק העליון של השד.",
+			"to": "ה־subclavian trunk.",
+			"injury": "רמה III, בצדו הפנימי של ה־pectoralis minor, בקודקוד בית השחי."
+		},
+		"central_axillary": {
+			"receives": "הקבוצות הצדדית, הקדמית והאחורית.",
+			"to": "ה־apical nodes.",
+			"injury": "בשומן של בית השחי, צמוד לדופן החזה: הבלוטות שהכי קל למשש בבדיקה; רמה II כשהן מאחורי ה־pectoralis minor."
+		},
+		"lateral_axillary": {
+			"receives": "כמעט כל הזרוע (הלימפה העמוקה שלה וצד ה־basilic vein), חוץ מהרצועה שלאורך ה־cephalic vein.",
+			"to": "ה־central nodes וה־apical nodes.",
+			"injury": "נקראות גם הקבוצה ה־humeral, מאחורי ה־axillary vein; רמה I."
+		},
+		"anterior_axillary": {
+			"receives": "השד (רוב הלימפה שלו) והעור והשרירים של החלק הקדמי והצדדי של הגו, עד הטבור.",
+			"to": "ה־central nodes וה־apical nodes.",
+			"injury": "הקבוצה ה־pectoral, לאורך ה־lateral thoracic vessels בשפה התחתונה של ה־pectoralis minor: הבלוטות הראשונות (בלוטות הזקיף) של רוב סוגי סרטן השד; רמה I."
+		},
+		"posterior_axillary": {
+			"receives": "העור והשרירים של הגב עד ה־iliac crest, והחלק האחורי של הכתף.",
+			"to": "ה־central nodes וה־apical nodes.",
+			"injury": "הקבוצה ה־subscapular, לאורך ה־subscapular vessels בחלק האחורי של בית השחי; ה־thoracodorsal nerve עובר ביניהן ונמצא בסיכון כשמוציאים אותן."
+		},
+		"interpectoral": {
+			"receives": "השד ושרירי החזה.",
+			"to": "ה־apical axillary nodes.",
+			"injury": "בלוטות רוטר, בין ה־pectoralis major ל־pectoralis minor: אחת עד ארבע בלוטות קטנות, שאפשר להוציא בניתוח לסרטן השד."
+		},
+		"infraclavicular": {
+			"receives": "צד האגודל של כף היד והאמה, לאורך ה־cephalic vein, והחלק העליון של השד.",
+			"to": "ה־apical axillary nodes וה־subclavian trunk.",
+			"injury": "ה־deltopectoral nodes, בחריץ שבין ה־deltoid ל־pectoralis major, היכן שה־cephalic vein חודר לעומק; מסלול מצד האגודל שמדלג על הבלוטות התחתונות של בית השחי."
+		},
+		"brachial": {
+			"receives": "החלקים העמוקים של האמה והזרוע, לאורך ה־brachial vessels.",
+			"to": "ה־lateral axillary nodes."
+		},
+		"cubital": {
+			"receives": "צד הזרת של כף היד והאמה, לאורך ה־basilic vein (supratrochlear), והחלקים העמוקים של האמה, לאורך ה־brachial artery (cubital).",
+			"to": "ה־lateral axillary nodes וה־central axillary nodes.",
+			"injury": "אפשר למשש אותן מעל ה־medial epicondyle בזיהומים בכף היד ובסרקואידוזיס, בעגבת ובלימפומה (‎“epitrochlear nodes”‎)."
+		},
+		"cubital_n": {
+			"receives": "החלקים העמוקים של האמה, לאורך ה־brachial vessels.",
+			"to": "ה־lateral axillary nodes."
+		},
+		"supratrochlear": {
+			"receives": "צד הזרת של כף היד והאמה, לאורך ה־basilic vein.",
+			"to": "ה־lateral axillary nodes.",
+			"injury": "ה־epitrochlear nodes, כמה סנטימטרים מעל ה־medial epicondyle: מתנפחות בזיהומים בכף היד ובכמה מחלות מערכתיות."
+		},
+		"superficial_inguinal": {
+			"receives": "העור של כל הרגל (חוץ מהעקב והצד החיצוני של כף הרגל), הישבן, דופן הבטן התחתונה מתחת לטבור, החיץ ופי הטבעת, שק האשכים או הפות, הפין (לא העטרה) והחלק התחתון של הנרתיק; וחלק מקרקעית הרחם, לאורך ה־round ligament.",
+			"to": "ה־deep inguinal nodes וה־external iliac nodes.",
+			"injury": "עשר עד עשרים בלוטות ממש מתחת לעור המפשעה: קבוצה אופקית מתחת ל־inguinal ligament וקבוצה אנכית לאורך ה־great saphenous vein. הן מתנפחות בזיהומים ברגל, בכף הרגל ובאיברי המין ובסרטן של הפות, פי הטבעת והפין; בלוטות קשות יכולות להיות התפשטות של מלנומה ברגל."
+		},
+		"superomedial_inguinal": {
+			"receives": "איברי המין החיצוניים, החיץ, פי הטבעת ודופן הבטן התחתונה.",
+			"to": "ה־deep inguinal nodes וה־external iliac nodes."
+		},
+		"superolateral_inguinal": {
+			"receives": "הישבן וצד דופן הבטן התחתונה.",
+			"to": "ה־deep inguinal nodes וה־external iliac nodes."
+		},
+		"inferior_inguinal": {
+			"receives": "העור של הרגל, לאורך ה־great saphenous vein.",
+			"to": "ה־deep inguinal nodes."
+		},
+		"deep_inguinal": {
+			"receives": "ה־superficial inguinal nodes, הלימפה העמוקה של הרגל לאורך ה־femoral vessels (מה־popliteal nodes), ועטרת הפין או הדגדגן.",
+			"to": "ה־external iliac nodes.",
+			"injury": "אחת עד שלוש בלוטות בצד הפנימי של ה־femoral vein. הגבוהה ביותר (בלוטת קלוקה) נמצאת ב־femoral canal; כשהיא נפוחה אפשר לטעות ולחשוב שזה בקע פמורלי, וגם להפך."
+		},
+		"proximal_deep_inguinal": {
+			"receives": "שאר ה־deep inguinal nodes וה־superficial inguinal nodes.",
+			"to": "ה־external iliac nodes.",
+			"injury": "בלוטת קלוקה (רוזנמילר), ב־femoral canal, ממש מתחת ל־inguinal ligament."
+		},
+		"intermediate_deep_inguinal": {
+			"receives": "ה־popliteal nodes (החלקים העמוקים של הרגל, לאורך ה־femoral vein) וה־superficial inguinal nodes.",
+			"to": "ה־proximal deep inguinal node וה־external iliac nodes."
+		},
+		"popliteal": {
+			"receives": "העקב והצד החיצוני של כף הרגל, לאורך ה־small saphenous vein (הבלוטות השטחיות), מפרק הברך, והלימפה העמוקה של השוק לאורך ה־tibial vessels (הבלוטות העמוקות).",
+			"to": "לאורך ה־femoral vessels אל ה־deep inguinal nodes.",
+			"injury": "בערך שש בלוטות קטנות בשומן שמאחורי הברך, שממששים אותן לעיתים רחוקות. זיהום בעקב או בצד החיצוני של כף הרגל מגיע אליהן לפני המפשעה."
+		},
+		"sup_popliteal": {
+			"receives": "העקב והצד החיצוני של כף הרגל, לאורך ה־small saphenous vein.",
+			"to": "ה־deep popliteal nodes."
+		},
+		"deep_popliteal": {
+			"receives": "החלקים העמוקים של השוק לאורך ה־anterior tibial vessels וה־posterior tibial vessels, מפרק הברך וה־superficial popliteal nodes.",
+			"to": "ה־deep inguinal nodes, לאורך ה־femoral vein."
+		},
+		"leg_nodes": {
+			"receives": "השרירים העמוקים והעצמות של השוק, לאורך ה־anterior tibial vessels, ה־posterior tibial vessels וה־fibular vessels.",
+			"to": "ה־deep popliteal nodes.",
+			"injury": "בלוטות בודדות, קטנות ולא קבועות."
+		},
+		"ant_tibial_n": {
+			"receives": "המדור הקדמי של השוק.",
+			"to": "ה־deep popliteal nodes.",
+			"injury": "על ה־interosseous membrane, ליד ה־anterior tibial vessels; לעיתים קרובות חסרה."
+		},
+		"post_tibial_n": {
+			"receives": "גב השוק.",
+			"to": "ה־deep popliteal nodes."
+		},
+		"fibular_n": {
+			"receives": "הצד החיצוני של השוק, לאורך ה־fibular vessels.",
+			"to": "ה־deep popliteal nodes."
+		}
 	}
 }
