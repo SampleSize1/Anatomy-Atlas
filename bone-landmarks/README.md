@@ -30,6 +30,7 @@ This atlas is one folder of [Anatomy Atlas](../README.md) and runs on the engine
 | --- | --- |
 | `index.html` | The page, and the settings that make it this atlas (zoom areas, views, voice words) |
 | `data.js` | Everything the atlas teaches, in English: regions, landmarks, names, notes, each landmark's best view, and its own words |
+| `words.js` | What each word of every name means (English), shown under the name in Explore and in Learn once answered; written by Anatomy Words' build from its word list |
 | `lang/<code>.json` | The atlas in 25 other languages, its words and names (in Hindi, Bengali, Urdu, Arabic, Persian and Hebrew the names stay English, with hints in the language; Arabic, Persian, Hebrew and Urdu laid out right to left), and its names in Latin (`la.json`) |
 | `landmarks.glb` | The 3D model: the skeleton, with each landmark cut out of its bone as its own piece |
 

@@ -35,7 +35,7 @@ Then open an atlas's folder, such as http://localhost:8000/bone-atlas/. Serve th
 
 ## How it's put together
 
-Every atlas runs on one engine. An atlas's folder holds only what makes it that atlas: its page and settings (`index.html`), everything it teaches (`data.js`), its 3D model (`.glb`) and, where it has them, its other languages (`lang/`). A change to the engine changes all ten.
+Every atlas runs on one engine. An atlas's folder holds only what makes it that atlas: its page and settings (`index.html`), everything it teaches (`data.js`), what the words of its names mean (`words.js`), its 3D model (`.glb`) and, where it has them, its other languages (`lang/`). A change to the engine changes all ten.
 
 | Shared file | What it is |
 | --- | --- |
