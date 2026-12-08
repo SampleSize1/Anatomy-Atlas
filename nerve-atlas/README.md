@@ -13,7 +13,7 @@ Learn the nerves of the human body on an interactive 3D model: the cranial nerve
 - **Explore** each nerve's name, where it comes from, what it supplies and how it commonly gets hurt
 - **Learn**: find each nerve; a miss comes back a few questions later, and once more after that
 - **Test**: every nerve once, timed, no help, with your best score saved
-- **Name it**: Learn and Test can also ask the other way round. One piece is shown on its own and you type its name: in Learn a name that is new to you is shown to copy and comes back with less help each time (its first letter and length, then its length, then nothing), and close spellings count. Wide screens start on it, phones on Find it; the Questions switch in Settings changes it
+- **Name it**: Learn and Test can also ask the other way round. One piece is shown on its own and you type its name: in Learn a name that is new to you is shown to copy and comes back with less help each time (its first letter and length, then its length, then nothing), and close spellings count (the name is then typed once more, spelled right, with the slips marked). Wide screens start on it, phones on Find it; the Questions switch in Settings changes it
 - Nerves are thin, so clicks are forgiving: a click a little beside a nerve still lands on it
 - The skeleton, brain, dural sac, eyeballs and inner ear as a see-through frame; clicking one names it
 - Hints on or off: names that say what the nerve is for ("Ulnar nerve (funny-bone nerve)") or anatomical names only

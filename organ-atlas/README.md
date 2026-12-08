@@ -15,7 +15,7 @@ Learn the organs of the respiratory, digestive, urinary, reproductive and endocr
 - **Explore** each organ's name and what it does
 - **Learn**: find each organ; a miss comes back a few questions later, and once more after that
 - **Test**: every organ once, timed, no help, with your best score saved
-- **Name it**: Learn and Test can also ask the other way round. One piece is shown on its own and you type its name: in Learn a name that is new to you is shown to copy and comes back with less help each time (its first letter and length, then its length, then nothing), and close spellings count. Wide screens start on it, phones on Find it; the Questions switch in Settings changes it
+- **Name it**: Learn and Test can also ask the other way round. One piece is shown on its own and you type its name: in Learn a name that is new to you is shown to copy and comes back with less help each time (its first letter and length, then its length, then nothing), and close spellings count (the name is then typed once more, spelled right, with the slips marked). Wide screens start on it, phones on Find it; the Questions switch in Settings changes it
 - Deep setting hides the outer organs (lungs, liver, stomach, intestines) to reach the kidneys, pancreas and pelvic organs behind them; X-ray and peel modes too
 - A ghosted skeleton, the heart and the diaphragm for context (clicks pass through the skeleton)
 - Colour-coded like a textbook diagram, one hue family per system

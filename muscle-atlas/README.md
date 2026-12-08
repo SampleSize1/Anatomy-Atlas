@@ -13,7 +13,7 @@ Made by [@samplesize_1](https://www.instagram.com/samplesize_1/), following [Bon
 - **Explore** each muscle's name and what it does
 - **Learn**: find each muscle; a miss comes back a few questions later, and once more after that
 - **Test**: every muscle once, timed, no help, with your best score saved
-- **Name it**: Learn and Test can also ask the other way round. One piece is shown on its own and you type its name: in Learn a name that is new to you is shown to copy and comes back with less help each time (its first letter and length, then its length, then nothing), and close spellings count. Wide screens start on it, phones on Find it; the Questions switch in Settings changes it
+- **Name it**: Learn and Test can also ask the other way round. One piece is shown on its own and you type its name: in Learn a name that is new to you is shown to copy and comes back with less help each time (its first letter and length, then its length, then nothing), and close spellings count (the name is then typed once more, spelled right, with the slips marked). Wide screens start on it, phones on Find it; the Questions switch in Settings changes it
 - Layers: peel off the outer muscles, or show only the deepest ones
 - Hints on or off: everyday and gym names like "Latissimus dorsi (lats)", or anatomical names only
 - In Spanish, French, Portuguese, German, Italian, Dutch, Polish, Russian and Ukrainian (the language menu): the interface, the names, hints and regions (the study notes stay English). Typed answers count in the language in use or in English
