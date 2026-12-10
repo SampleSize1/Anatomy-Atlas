@@ -2164,7 +2164,7 @@
 			"does": "Merenggangkan jari-jari tangan."
 		},
 		"palmar_interossei": {
-			"does": "Merapatkan jari-jari tangan. Model hanya menampilkan otot untuk jari kelingking; dua lainnya melayani jari telunjuk dan jari manis."
+			"does": "Merapatkan jari-jari tangan. Ada tiga, untuk jari telunjuk, jari manis, dan jari kelingking; model hanya memiliki otot jari kelingking, dan dua lainnya digambar berdasarkan otot itu."
 		},
 		"glute_max": {
 			"does": "Meluruskan sendi panggul, seperti saat bangkit berdiri atau mendaki; otot terbesar di tubuh.",
@@ -2333,7 +2333,7 @@
 			"does": "Membantu otot flexor digitorum longus menekuk empat jari kaki yang lebih kecil."
 		},
 		"lumbricals_foot": {
-			"does": "Menekuk jari-jari kaki pada pangkalnya sambil menjaga ujungnya tetap lurus."
+			"does": "Menekuk jari-jari kaki pada pangkalnya sambil menjaga ujungnya tetap lurus. Ada empat, untuk jari kaki kedua sampai kelima; model hanya memiliki yang pertama, dan tiga lainnya digambar berdasarkan otot itu."
 		},
 		"fhb": {
 			"does": "Menekuk ibu jari kaki pada pangkalnya."

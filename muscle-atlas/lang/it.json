@@ -2165,7 +2165,7 @@
 			"does": "Allargano le dita."
 		},
 		"palmar_interossei": {
-			"does": "Avvicinano le dita tra loro. Il modello mostra solo quello del mignolo; altri due agiscono su indice e anulare."
+			"does": "Avvicinano le dita tra loro. Sono tre, per indice, anulare e mignolo; il modello ha solo quello del mignolo, e gli altri due sono disegnati a partire da esso."
 		},
 		"glute_max": {
 			"does": "Estende l’anca, come quando ci si alza in piedi o si sale; il muscolo più grande del corpo.",
@@ -2334,7 +2334,7 @@
 			"does": "Aiuta il flessore lungo delle dita a piegare le quattro dita più piccole."
 		},
 		"lumbricals_foot": {
-			"does": "Flettono le dita alla base mantenendo le punte tese."
+			"does": "Flettono le dita alla base mantenendo le punte tese. Sono quattro, per le dita dalla seconda alla quinta; il modello ha solo il primo, e gli altri tre sono disegnati a partire da esso."
 		},
 		"fhb": {
 			"does": "Flette l’alluce alla base."

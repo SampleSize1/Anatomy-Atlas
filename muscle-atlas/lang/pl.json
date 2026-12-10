@@ -2167,7 +2167,7 @@
 			"does": "Rozsuwają palce."
 		},
 		"palmar_interossei": {
-			"does": "Zbliżają palce do siebie. Model pokazuje tylko mięsień małego palca; dwa pozostałe działają na palec wskazujący i serdeczny."
+			"does": "Zbliżają palce do siebie. Są trzy, dla palca wskazującego, serdecznego i małego; model ma tylko mięsień małego palca, a dwa pozostałe są narysowane na jego wzór."
 		},
 		"glute_max": {
 			"does": "Prostuje biodro, jak przy wstawaniu lub wspinaniu się; największy mięsień ciała.",
@@ -2336,7 +2336,7 @@
 			"does": "Pomaga mięśniowi zginaczowi długiemu palców podkurczać cztery mniejsze palce."
 		},
 		"lumbricals_foot": {
-			"does": "Zginają palce u ich podstawy, utrzymując ich końce wyprostowane."
+			"does": "Zginają palce u ich podstawy, utrzymując ich końce wyprostowane. Są cztery, dla palców od drugiego do piątego; model ma tylko pierwszy, a trzy pozostałe są narysowane na jego wzór."
 		},
 		"fhb": {
 			"does": "Zgina paluch u jego podstawy."

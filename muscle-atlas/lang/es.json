@@ -2165,7 +2165,7 @@
 			"does": "Separan los dedos."
 		},
 		"palmar_interossei": {
-			"does": "Juntan los dedos. El modelo solo muestra el del meñique; otros dos actúan sobre el índice y el anular."
+			"does": "Juntan los dedos. Son tres, para el índice, el anular y el meñique; el modelo solo tiene el del meñique, y los otros dos están dibujados a partir de él."
 		},
 		"glute_max": {
 			"does": "Extiende la cadera, como al ponerse de pie o al subir; el músculo más grande del cuerpo.",
@@ -2334,7 +2334,7 @@
 			"does": "Ayuda al flexor largo de los dedos a encoger los cuatro dedos más pequeños."
 		},
 		"lumbricals_foot": {
-			"does": "Flexionan los dedos por su base manteniendo las puntas estiradas."
+			"does": "Flexionan los dedos por su base manteniendo las puntas estiradas. Son cuatro, para los dedos segundo a quinto; el modelo solo tiene el primero, y los otros tres están dibujados a partir de él."
 		},
 		"fhb": {
 			"does": "Flexiona el dedo gordo por su base."

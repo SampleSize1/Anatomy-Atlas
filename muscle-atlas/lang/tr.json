@@ -2164,7 +2164,7 @@
 			"does": "Parmakları birbirinden ayırırlar."
 		},
 		"palmar_interossei": {
-			"does": "Parmakları birbirine yaklaştırırlar. Model yalnızca serçe parmağınkini gösterir; iki tane daha işaret ve yüzük parmaklarına hizmet eder."
+			"does": "Parmakları birbirine yaklaştırırlar. Üç tanedirler: işaret, yüzük ve serçe parmakları için; modelde yalnızca serçe parmağınki var, diğer ikisi ona bakılarak çizildi."
 		},
 		"glute_max": {
 			"does": "Kalçayı düzleştirir; ayağa kalkarken ya da tırmanırken olduğu gibi. Vücudun en büyük kasıdır.",
@@ -2333,7 +2333,7 @@
 			"does": "Flexor digitorum longus kasının dört küçük ayak parmağını kıvırmasına yardım eder."
 		},
 		"lumbricals_foot": {
-			"does": "Uçlarını düz tutarken ayak parmaklarını kökünden bükerler."
+			"does": "Uçlarını düz tutarken ayak parmaklarını kökünden bükerler. Dört tanedirler: ikinci ile beşinci ayak parmakları için; modelde yalnızca birincisi var, diğer üçü ona bakılarak çizildi."
 		},
 		"fhb": {
 			"does": "Ayak başparmağını kökünden büker."

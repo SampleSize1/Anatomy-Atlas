@@ -2165,7 +2165,7 @@
 			"does": "Spreizen die Finger."
 		},
 		"palmar_interossei": {
-			"does": "Führen die Finger zusammen. Das Modell zeigt nur den für den kleinen Finger; zwei weitere wirken auf Zeige- und Ringfinger."
+			"does": "Führen die Finger zusammen. Es sind drei, für Zeige-, Ring- und Kleinfinger; das Modell hat nur den des kleinen Fingers, die anderen zwei sind ihm nachgezeichnet."
 		},
 		"glute_max": {
 			"does": "Streckt die Hüfte, etwa beim Aufstehen oder Steigen; der größte Muskel des Körpers.",
@@ -2334,7 +2334,7 @@
 			"does": "Hilft dem Flexor digitorum longus, die vier kleineren Zehen zu krümmen."
 		},
 		"lumbricals_foot": {
-			"does": "Beugen die Zehen im Grundgelenk, während die Spitzen gestreckt bleiben."
+			"does": "Beugen die Zehen im Grundgelenk, während die Spitzen gestreckt bleiben. Es sind vier, für die zweite bis fünfte Zehe; das Modell hat nur den ersten, die anderen drei sind ihm nachgezeichnet."
 		},
 		"fhb": {
 			"does": "Beugt die große Zehe im Grundgelenk."

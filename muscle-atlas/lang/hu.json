@@ -2165,7 +2165,7 @@
 			"does": "Széttárják az ujjakat."
 		},
 		"palmar_interossei": {
-			"does": "Összezárják az ujjakat. A modell csak a kisujjhoz tartozót mutatja; további kettő a mutató- és a gyűrűsujjat látja el."
+			"does": "Összezárják az ujjakat. Három van belőlük, a mutató-, a gyűrűs- és a kisujjhoz; a modellben csak a kisujjé van meg, a másik kettőt ennek mintájára rajzoltuk."
 		},
 		"glute_max": {
 			"does": "Nyújtja a csípőt, mint felálláskor vagy mászáskor; a test legnagyobb izma.",
@@ -2334,7 +2334,7 @@
 			"does": "Segít a flexor digitorum longusnak behajlítani a négy kisebb lábujjat."
 		},
 		"lumbricals_foot": {
-			"does": "Hajlítják a lábujjakat a tövüknél, miközben a végük nyújtva marad."
+			"does": "Hajlítják a lábujjakat a tövüknél, miközben a végük nyújtva marad. Négy van belőlük, a második–ötödik lábujjhoz; a modellben csak az első van meg, a másik hármat ennek mintájára rajzoltuk."
 		},
 		"fhb": {
 			"does": "Hajlítja a nagylábujjat a tövénél."

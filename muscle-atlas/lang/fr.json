@@ -2165,7 +2165,7 @@
 			"does": "Écartent les doigts."
 		},
 		"palmar_interossei": {
-			"does": "Rapprochent les doigts. Le modèle ne montre que celui du petit doigt ; deux autres agissent sur l’index et l’annulaire."
+			"does": "Rapprochent les doigts. Ils sont trois, pour l’index, l’annulaire et le petit doigt ; le modèle n’a que celui du petit doigt, et les deux autres sont dessinés d’après lui."
 		},
 		"glute_max": {
 			"does": "Étend la hanche, comme pour se lever ou grimper ; le plus gros muscle du corps.",
@@ -2334,7 +2334,7 @@
 			"does": "Aide le long fléchisseur des orteils à replier les quatre petits orteils."
 		},
 		"lumbricals_foot": {
-			"does": "Fléchissent les orteils à leur base tout en gardant leurs extrémités tendues."
+			"does": "Fléchissent les orteils à leur base tout en gardant leurs extrémités tendues. Ils sont quatre, pour les deuxième à cinquième orteils ; le modèle n’a que le premier, et les trois autres sont dessinés d’après lui."
 		},
 		"fhb": {
 			"does": "Fléchit le gros orteil à sa base."

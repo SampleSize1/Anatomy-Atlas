@@ -2164,7 +2164,7 @@
 			"does": "Dang các ngón tay ra."
 		},
 		"palmar_interossei": {
-			"does": "Khép các ngón tay lại. Mô hình chỉ thể hiện cơ của ngón út; còn hai cơ nữa phục vụ ngón trỏ và ngón nhẫn."
+			"does": "Khép các ngón tay lại. Có ba cơ, cho ngón trỏ, ngón nhẫn và ngón út; mô hình chỉ có cơ của ngón út, hai cơ còn lại được vẽ theo cơ đó."
 		},
 		"glute_max": {
 			"does": "Duỗi thẳng khớp hông, như khi đứng dậy hoặc leo trèo; cơ lớn nhất cơ thể.",
@@ -2333,7 +2333,7 @@
 			"does": "Giúp cơ gấp các ngón chân dài gập quắp bốn ngón chân nhỏ."
 		},
 		"lumbricals_foot": {
-			"does": "Gập các ngón chân ở gốc ngón trong khi giữ đầu ngón thẳng."
+			"does": "Gập các ngón chân ở gốc ngón trong khi giữ đầu ngón thẳng. Có bốn cơ, cho ngón chân thứ hai đến thứ năm; mô hình chỉ có cơ thứ nhất, ba cơ còn lại được vẽ theo cơ đó."
 		},
 		"fhb": {
 			"does": "Gập ngón chân cái ở gốc ngón."

@@ -2165,7 +2165,7 @@
 			"does": "Afastam os dedos uns dos outros."
 		},
 		"palmar_interossei": {
-			"does": "Aproximam os dedos. O modelo mostra apenas o do dedo mínimo; outros dois atuam no indicador e no anelar."
+			"does": "Aproximam os dedos. São três, para o indicador, o anelar e o mínimo; o modelo tem apenas o do dedo mínimo, e os outros dois foram desenhados a partir dele."
 		},
 		"glute_max": {
 			"does": "Estende o quadril, como ao se levantar ou subir; o maior músculo do corpo.",
@@ -2334,7 +2334,7 @@
 			"does": "Ajuda o flexor longo dos dedos a dobrar os quatro dedos menores."
 		},
 		"lumbricals_foot": {
-			"does": "Flexionam os dedos na base mantendo as pontas esticadas."
+			"does": "Flexionam os dedos na base mantendo as pontas esticadas. São quatro, para os dedos do segundo ao quinto; o modelo tem apenas o primeiro, e os outros três foram desenhados a partir dele."
 		},
 		"fhb": {
 			"does": "Flexiona o dedão do pé na base."
