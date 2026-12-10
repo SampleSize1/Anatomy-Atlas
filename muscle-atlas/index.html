@@ -362,7 +362,7 @@ await startAtlas({
   words: true,               // what the words of each name mean, under it (words.js, from Anatomy Words' build)
   savedAs: 'muscleatlas.',    // (where it was saved before the site-wide helper, and still is when this page is opened on its own)
   data: DATA,
-  model: 'muscles.glb', modelBytes: 4493412,
+  model: 'muscles.glb', modelBytes: 4483068,
 
   colors: { muscle: 0xc0574c },
   tint: 'muscle',
@@ -442,8 +442,9 @@ await startAtlas({
   // Practice and Test can ask for the name to be typed: the muscle on the skeleton, the other muscles all but gone
   // and the tendons faint; a bone standing in front of the muscle turns see-through (infront: the jaw before the
   // tongue muscles and the medial pterygoid, the hip bones before the pelvic floor, the shoulder blade before
-  // subscapularis)
-  nameIt: { also: ALSO, rest: 0.025, faint: { tendon: 0.22 }, infront: 0.3, filler: ['muscle', 'muscles', 'the', 'musculus', 'musculi', 'muskel', 'muskeln', 'musculo', 'musculos', 'muscolo', 'muscoli', 'spier', 'spieren', 'miesien', 'miesnie', 'мышца', 'мышцы', 'otot', 'kas', 'kasi', 'kaslari', 'co', 'cac', 'izom', 'izmok', 'μυς', 'μυες'],
+  // subscapularis), but the ribs, their cartilages and the breastbone stay solid round the intercostals, which are
+  // learned by where they sit between the ribs (keep)
+  nameIt: { also: ALSO, keep: (id, frame, piece) => /intercostals$/.test(piece.unit) && /^b_(rib\d+|cc\d+)_[lr]$|^b_sternum$/.test(id), rest: 0.025, faint: { tendon: 0.22 }, infront: 0.3, filler: ['muscle', 'muscles', 'the', 'musculus', 'musculi', 'muskel', 'muskeln', 'musculo', 'musculos', 'muscolo', 'muscoli', 'spier', 'spieren', 'miesien', 'miesnie', 'мышца', 'мышцы', 'otot', 'kas', 'kasi', 'kaslari', 'co', 'cac', 'izom', 'izmok', 'μυς', 'μυες'],
     // short forms of the words of its names, each for one word: "upper traps" is the upper trapezius, "glute med" the gluteus medius
     short: { pec: 'pectoralis', pecs: 'pectoralis', lat: 'latissimus', lats: 'latissimus', trap: 'trapezius', traps: 'trapezius', delt: 'deltoid', delts: 'deltoid',
       glute: 'gluteus', glutes: 'gluteus', gastroc: 'gastrocnemius', gastrocs: 'gastrocnemius', max: 'maximus', med: 'medius', min: 'minimus' },
