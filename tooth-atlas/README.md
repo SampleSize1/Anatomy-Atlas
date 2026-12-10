@@ -13,7 +13,7 @@ Learn the teeth on an interactive 3D model: the 28 permanent teeth by name and b
 - **Explore** each tooth's name, its FDI, Universal and Palmer numbers, when it erupts, its cusps and roots, and what matters in the clinic
 - **Learn**: find each tooth; a miss comes back a few questions later, and once more after that
 - **Test**: every tooth once, timed, no help, with your best score saved
-- **Name it**: Learn and Test can also ask the other way round. One piece is shown on its own and you type its name: in Learn a name that is new to you is shown to copy and comes back with less help each time (its first letter and length, then its length, then nothing), and close spellings count (the name is then typed once more, spelled right, with the slips marked). Wide screens start on it, phones on Find it; the Questions switch in Settings changes it
+- **Name it**: Learn and Test can also ask the other way round. One piece is shown on its own and you type its name: in Learn a name that is new to you is shown to copy and comes back with less help each time (its first letter and length, then its length, then nothing), and close spellings count (the name is then typed once more, spelled right, with the slips marked), and so do the other names doctors use for a piece (tooth numbers, "first bicuspid"), but not the rest of its hint ("eye tooth", "six-year molar": what it is in everyday words, where it is, what it does). Wide screens start on it, phones on Find it; the Questions switch in Settings changes it
 - The skull as a see-through frame, so the back teeth can be found behind the cheekbone; clicking a bone names it
 - Hints on or off: names with the numbers and what the tooth does ("Upper right canine (13 · #6, eye tooth)") or names only
 - The names in Latin too, as in Terminologia Anatomica (the language menu), with the English name as the hint and the rest of the page in English. Typed answers count in Latin or English
@@ -31,6 +31,7 @@ This atlas is one folder of [Anatomy Atlas](../README.md) and runs on the engine
 | --- | --- |
 | `index.html` | The page, and the settings that make it this atlas (zoom areas, colours, voice words) |
 | `data.js` | Everything the atlas teaches, in English: regions, names, notes |
+| `also.js` | The other names each piece answers to in Name it, beside its anatomical name; the rest of a hint is no answer |
 | `words.js` | What each word of every name means (English), shown under the name in Explore and in Learn once answered; written by Anatomy Words' build from its word list |
 | `lang/<code>.json` | The atlas in 25 other languages (Arabic, Persian, Hebrew and Urdu laid out right to left): its words and the tooth names (the study notes stay English); `la.json`, the tooth names in Latin |
 | `teeth.glb` | The 3D model: the 28 teeth and the bones of the skull |

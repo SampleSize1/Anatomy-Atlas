@@ -346,6 +346,7 @@ SiteLanguage.start({
 // Joint Atlas is the shared atlas engine (../atlas-engine/atlas.js) with this page's markup, the data in data.js
 // and the settings below. What each setting does is explained in atlas.js, where it is read.
 import DATA from './data.js';
+import ALSO from './also.js';   // (Name it: the other names a piece answers to)
 import { startAtlas, subIn } from '../atlas-engine/atlas.js';
 
 await startAtlas({
@@ -438,7 +439,7 @@ await startAtlas({
   // Only the bones of the ligament's own joint stay solid (around: the rest of the skeleton is a ghost, as when the
   // joint is picked on the map), and the ones standing in front of it turn see-through (infront: the kneecap and the
   // condyles before a cruciate ligament, the vertebrae round the ligaments inside the spine)
-  nameIt: { rest: 0.03, color: 0x2f7df6, through: 0.6, faint: { cartilage: 0.2 }, around: 0.05, infront: 0.3, filler: ['the', 'ligament', 'ligaments', 'ligamentum', 'ligamenta', 'band', 'bander', 'ligamento', 'ligamentos', 'legamento', 'legamenti', 'banden', 'wiezadlo', 'wiezadla', 'связка', 'связки', 'ligamen', 'ligamentet', 'bag', 'bagi', 'baglar', 'baglari', 'day', 'chang', 'szalag', 'szalagok', 'συνδεσμος', 'συνδεσμοι'] },
+  nameIt: { also: ALSO, rest: 0.03, color: 0x2f7df6, through: 0.6, faint: { cartilage: 0.2 }, around: 0.05, infront: 0.3, filler: ['the', 'ligament', 'ligaments', 'ligamentum', 'ligamenta', 'band', 'bander', 'ligamento', 'ligamentos', 'legamento', 'legamenti', 'banden', 'wiezadlo', 'wiezadla', 'связка', 'связки', 'ligamen', 'ligamentet', 'bag', 'bagi', 'baglar', 'baglari', 'day', 'chang', 'szalag', 'szalagok', 'συνδεσμος', 'συνδεσμοι'] },
 
   noteRows: ['joins', 'does', 'injury'],
   layers: true,

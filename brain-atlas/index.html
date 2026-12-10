@@ -354,6 +354,7 @@ SiteLanguage.start({
 // the settings below, and its own code for the see-through brain and each part's home view (views.js).
 // What each setting does is explained in atlas.js, where it is read.
 import DATA from './data.js';
+import ALSO from './also.js';   // (Name it: the other names a piece answers to)
 import { startAtlas } from '../atlas-engine/atlas.js';
 import { views } from './views.js';
 
@@ -426,7 +427,7 @@ await startAtlas({
 
   // Practice and Test can ask for the name to be typed: the part in its colour in its home view (a deep one inside the
   // see-through brain), the rest of the brain dark grey, nothing glowing
-  nameIt: { filler: ['the', 'lobe', 'lobus', 'lappen', 'lobulo', 'lobo', 'kwab', 'plat', 'доля', 'частка', 'lob', 'thuy', 'lebeny', 'λοβος'] },
+  nameIt: { also: ALSO, filler: ['the', 'lobe', 'lobus', 'lappen', 'lobulo', 'lobo', 'kwab', 'plat', 'доля', 'частка', 'lob', 'thuy', 'lebeny', 'λοβος'] },
 
   noteRows: ['does', 'trained'],
   noteBreaks: false,

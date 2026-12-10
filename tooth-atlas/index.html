@@ -346,6 +346,7 @@ SiteLanguage.start({
 // Tooth Atlas is the shared atlas engine (../atlas-engine/atlas.js) with this page's markup, the data in data.js
 // and the settings below. What each setting does is explained in atlas.js, where it is read.
 import DATA from './data.js';
+import ALSO from './also.js';   // (Name it: the other names a piece answers to)
 import { startAtlas } from '../atlas-engine/atlas.js';
 
 await startAtlas({
@@ -390,7 +391,7 @@ await startAtlas({
 
   // Practice and Test can ask for the name to be typed: the tooth solid, the other teeth ghosts in the faint skull.
   // In the Teeth set a tooth's FDI or Universal number counts too ("16", "#3"): they are in its hint
-  nameIt: { rest: 0.12, faint: { cns: 0.1, organ: 0.1, vessel: 0.1 }, filler: ['the', 'tooth', 'dens', 'diente', 'dientes', 'dent', 'dents', 'dente', 'dentes', 'zahn', 'zahne', 'denti', 'tand', 'tanden', 'zab', 'zeby', 'зуб', 'зубы', 'зуби'] },
+  nameIt: { also: ALSO, rest: 0.12, faint: { cns: 0.1, organ: 0.1, vessel: 0.1 }, filler: ['the', 'tooth', 'dens', 'diente', 'dientes', 'dent', 'dents', 'dente', 'dentes', 'zahn', 'zahne', 'denti', 'tand', 'tanden', 'zab', 'zeby', 'зуб', 'зубы', 'зуби'] },
 
   noteRows: ['number', 'erupts', 'features', 'injury'],
   floor: false,

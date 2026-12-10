@@ -346,6 +346,7 @@ SiteLanguage.start({
 // Nerve Atlas is the shared atlas engine (../atlas-engine/atlas.js) with this page's markup, the data in data.js
 // and the settings below. What each setting does is explained in atlas.js, where it is read.
 import DATA from './data.js';
+import ALSO from './also.js';   // (Name it: the other names a piece answers to)
 import { startAtlas, subIn } from '../atlas-engine/atlas.js';
 
 await startAtlas({
@@ -410,7 +411,7 @@ await startAtlas({
   voiceSidedOnly: { foot: ['food', 'feat'], hand: ['and'], arm: ['alarm'], lowerleg: ['lag'] },
 
   // Practice and Test can ask for the name to be typed: the nerve on the ghost skeleton, the other nerves all but gone
-  nameIt: { rest: 0.04, filler: ['the', 'nerve', 'nerves', 'nervus', 'nervi', 'nerv', 'nerven', 'nervio', 'nervios', 'nerf', 'nerfs', 'nervo', 'zenuw', 'zenuwen', 'nerw', 'nerwy', 'nervos', 'нерв', 'нервы', 'нерви', 'saraf', 'nerver', 'sinir', 'siniri', 'sinirler', 'sinirleri', 'than', 'kinh', 'ideg', 'idegek', 'νευρο', 'νευρα'] },
+  nameIt: { also: ALSO, rest: 0.04, filler: ['the', 'nerve', 'nerves', 'nervus', 'nervi', 'nerv', 'nerven', 'nervio', 'nervios', 'nerf', 'nerfs', 'nervo', 'zenuw', 'zenuwen', 'nerw', 'nerwy', 'nervos', 'нерв', 'нервы', 'нерви', 'saraf', 'nerver', 'sinir', 'siniri', 'sinirler', 'sinirleri', 'than', 'kinh', 'ideg', 'idegek', 'νευρο', 'νευρα'] },
 
   noteRows: ['from', 'supplies', 'injury'],
 });

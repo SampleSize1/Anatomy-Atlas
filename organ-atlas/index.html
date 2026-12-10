@@ -361,6 +361,7 @@ SiteLanguage.start({
 // Organ Atlas is the shared atlas engine (../atlas-engine/atlas.js) with this page's markup, the data in data.js
 // and the settings below. What each setting does is explained in atlas.js, where it is read.
 import DATA from './data.js';
+import ALSO from './also.js';   // (Name it: the other names a piece answers to)
 import { startAtlas, areaIs } from '../atlas-engine/atlas.js';
 
 await startAtlas({
@@ -426,7 +427,7 @@ await startAtlas({
 
   // Practice and Test can ask for the name to be typed: the organ solid in the ghost skeleton, the other organs (of
   // every system) all but gone, the heart faint
-  nameIt: { rest: 0.03, faint: { heart: 0.12 }, filler: ['the', 'gland', 'glands', 'glandula', 'glandulae', 'druse', 'drusen', 'glandulas', 'glande', 'glandes', 'ghiandola', 'ghiandole', 'klier', 'klieren', 'gruczol', 'gruczoly', 'железа', 'железы', 'залоза', 'залози', 'kelenjar', 'bez', 'bezi', 'bezleri', 'tuyen', 'mirigy', 'mirigyek', 'αδενας', 'αδενες'] },
+  nameIt: { also: ALSO, rest: 0.03, faint: { heart: 0.12 }, filler: ['the', 'gland', 'glands', 'glandula', 'glandulae', 'druse', 'drusen', 'glandulas', 'glande', 'glandes', 'ghiandola', 'ghiandole', 'klier', 'klieren', 'gruczol', 'gruczoly', 'железа', 'железы', 'залоза', 'залози', 'kelenjar', 'bez', 'bezi', 'bezleri', 'tuyen', 'mirigy', 'mirigyek', 'αδενας', 'αδενες'] },
 
   noteRows: ['does', 'trained'],
   noteBreaks: false,

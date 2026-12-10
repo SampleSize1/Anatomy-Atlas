@@ -341,6 +341,7 @@ SiteLanguage.start({
 // Bone Atlas is the shared atlas engine (../atlas-engine/atlas.js) with this page's markup, the data in data.js
 // and the settings below. What each setting does is explained in atlas.js, where it is read.
 import DATA from './data.js';
+import ALSO from './also.js';   // (Name it: the other names a piece answers to)
 import { startAtlas } from '../atlas-engine/atlas.js';
 
 // which stretch of the spine a vertebra or disc belongs to, from its id (c3, disc_t4_t5, l2): c, t or l
@@ -426,7 +427,7 @@ await startAtlas({
   // Practice and Test can ask for the name to be typed: the bone solid, the rest of the skeleton a ghost around it.
   // A name counts without its side ("femur" for the right femur), in English and in the language in use; these are the
   // side words of every language the atlas has
-  nameIt: {
+  nameIt: { also: ALSO,
     rest: 0.1, faint: { cartilage: 0.1, disc: 0.1, tooth: 0.1 }, filler: ['the', 'bone', 'knochen', 'hueso', 'os', 'osso', 'bot', 'kosc', 'кость', 'кістка', 'tulang', 'ben', 'benet', 'kemik', 'kemigi', 'xuong', 'csont', 'οστο', 'οστα'],
     sides: ['right', 'left', 'droit', 'droite', 'gauche', 'derecho', 'derecha', 'izquierdo', 'izquierda', 'direito', 'direita', 'esquerdo', 'esquerda',
       'rechts', 'links', 'rechte', 'rechter', 'rechtes', 'linke', 'linker', 'linkes', 'dexter', 'dextra', 'dextrae', 'dextri', 'dextrum', 'sinister', 'sinistra', 'sinistrae', 'sinistri', 'sinistrum',

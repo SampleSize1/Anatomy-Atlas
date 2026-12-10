@@ -346,6 +346,7 @@ SiteLanguage.start({
 // Lymph Atlas is the shared atlas engine (../atlas-engine/atlas.js) with this page's markup, the data in data.js
 // and the settings below. What each setting does is explained in atlas.js, where it is read.
 import DATA from './data.js';
+import ALSO from './also.js';   // (Name it: the other names a piece answers to)
 import { startAtlas } from '../atlas-engine/atlas.js';
 
 await startAtlas({
@@ -412,7 +413,7 @@ await startAtlas({
 
   // Practice and Test can ask for the name to be typed: the node group or organ on the ghost skeleton and vessels, the
   // other nodes faint, and the organs and brain fainter than usual (the lungs over the chest nodes were a fog)
-  nameIt: { rest: 0.08, faint: { organ: 0.12, cns: 0.12 }, filler: ['the', 'lymph', 'node', 'nodes', 'nodus', 'nodi', 'lymphknoten', 'ganglio', 'ganglios', 'linfatico', 'linfaticos', 'noeud', 'noeuds', 'ganglion', 'ganglions', 'lymphatique', 'lymphatiques', 'linfonodo', 'linfonodi', 'lymfeklier', 'lymfeklieren', 'wezel', 'wezly', 'chlonne', 'chlonny', 'linfonodos', 'узел', 'узлы', 'лимфатические', 'лимфатическии', 'вузол', 'вузли', 'лімфатичні', 'лімфатичнии', 'kelenjar', 'getah', 'bening', 'lymfkortlar', 'lymfkortel', 'lymfkorteln', 'lenf', 'nodu', 'nodlari', 'hach', 'nyirokcsomo', 'nyirokcsomok', 'λεμφαδενες', 'λεμφαδενας'] },
+  nameIt: { also: ALSO, rest: 0.08, faint: { organ: 0.12, cns: 0.12 }, filler: ['the', 'lymph', 'node', 'nodes', 'nodus', 'nodi', 'lymphknoten', 'ganglio', 'ganglios', 'linfatico', 'linfaticos', 'noeud', 'noeuds', 'ganglion', 'ganglions', 'lymphatique', 'lymphatiques', 'linfonodo', 'linfonodi', 'lymfeklier', 'lymfeklieren', 'wezel', 'wezly', 'chlonne', 'chlonny', 'linfonodos', 'узел', 'узлы', 'лимфатические', 'лимфатическии', 'вузол', 'вузли', 'лімфатичні', 'лімфатичнии', 'kelenjar', 'getah', 'bening', 'lymfkortlar', 'lymfkortel', 'lymfkorteln', 'lenf', 'nodu', 'nodlari', 'hach', 'nyirokcsomo', 'nyirokcsomok', 'λεμφαδενες', 'λεμφαδενας'] },
 
   noteRows: ['role', 'receives', 'to', 'injury'],
 });

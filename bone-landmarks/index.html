@@ -353,6 +353,7 @@ SiteLanguage.start({
 // Bone Landmarks is the shared atlas engine (../atlas-engine/atlas.js) with this page's markup, the data in data.js
 // and the settings below. What each setting does is explained in atlas.js, where it is read.
 import DATA from './data.js';
+import ALSO from './also.js';   // (Name it: the other names a piece answers to)
 import { startAtlas } from '../atlas-engine/atlas.js';
 
 // One colour for everything: a bone looks like one piece of bone, and its landmarks show only when the pointer is over
@@ -405,7 +406,7 @@ await startAtlas({
   // Practice and Test can ask for the name to be typed: the landmark in blue (bone-coloured, it would not show) on its
   // own bone, whole, with the rest of the skeleton a faint ghost, as when that bone is chosen on the map: each
   // landmark's view was worked out for its bone alone (the atlas's lateral masses are seen from above, through the skull)
-  nameIt: { whole: 'bone', rest: 0.035, near: 1, far: 16, color: 0x2f7df6, filler: ['the'] },
+  nameIt: { also: ALSO, whole: 'bone', rest: 0.035, near: 1, far: 16, color: 0x2f7df6, filler: ['the'] },
 
   noteRows: ['what', 'does', 'clinic'],
   floor: false,

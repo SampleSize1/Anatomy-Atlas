@@ -13,7 +13,7 @@ Learn the lymphatic system on an interactive 3D model: the lymph node groups of 
 - **Explore** each group's name, what drains into it, where its lymph goes next and why it matters in the clinic
 - **Learn**: find each group; a miss comes back a few questions later, and once more after that
 - **Test**: every group once, timed, no help, with your best score saved
-- **Name it**: Learn and Test can also ask the other way round. One piece is shown on its own and you type its name: in Learn a name that is new to you is shown to copy and comes back with less help each time (its first letter and length, then its length, then nothing), and close spellings count (the name is then typed once more, spelled right, with the slips marked). Wide screens start on it, phones on Find it; the Questions switch in Settings changes it
+- **Name it**: Learn and Test can also ask the other way round. One piece is shown on its own and you type its name: in Learn a name that is new to you is shown to copy and comes back with less help each time (its first letter and length, then its length, then nothing), and close spellings count (the name is then typed once more, spelled right, with the slips marked), and so do the other names doctors use for a piece ("Cloquet’s node", "hilar nodes"), but not the rest of its hint ("behind the knee", "armpit": what it is in everyday words, where it is, what it does). Wide screens start on it, phones on Find it; the Questions switch in Settings changes it
 - Lymph in textbook green, the ducts lighter, the spleen purple-red, the thymus pink-grey, the tonsils rosy
 - Nodes are small, so clicks are forgiving: a click a little beside a node still lands on it
 - The skeleton, organs and big vessels as a see-through frame, so you can see which vessel a node chain follows; clicking one names it
@@ -32,6 +32,7 @@ This atlas is one folder of [Anatomy Atlas](../README.md) and runs on the engine
 | --- | --- |
 | `index.html` | The page, and the settings that make it this atlas (zoom areas, colours, voice words) |
 | `data.js` | Everything the atlas teaches: regions, names, notes, translations |
+| `also.js` | The other names each piece answers to in Name it, beside its anatomical name; the rest of a hint is no answer |
 | `words.js` | What each word of every name means (English), shown under the name in Explore and in Learn once answered; written by Anatomy Words' build from its word list |
 | `lang/<code>.json` | The atlas in 25 other languages, its words and names (in Hindi, Bengali, Urdu, Arabic, Persian and Hebrew the names stay English, with hints in the language; Arabic, Persian, Hebrew and Urdu laid out right to left), and its names in Latin (`la.json`) |
 | `lymph.glb` | The 3D model: nodes, organs and ducts, plus the skeleton, organs and vessels of the frame |

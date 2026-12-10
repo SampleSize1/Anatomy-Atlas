@@ -13,7 +13,7 @@ Learn the heart and the blood vessels on an interactive 3D model: the chambers, 
 - **Explore** each vessel's name, where it comes from, what it supplies or drains and why it matters in the clinic
 - **Learn**: find each vessel; a miss comes back a few questions later, and once more after that
 - **Test**: every vessel once, timed, no help, with your best score saved
-- **Name it**: Learn and Test can also ask the other way round. One piece is shown on its own and you type its name: in Learn a name that is new to you is shown to copy and comes back with less help each time (its first letter and length, then its length, then nothing), and close spellings count (the name is then typed once more, spelled right, with the slips marked). Wide screens start on it, phones on Find it; the Questions switch in Settings changes it
+- **Name it**: Learn and Test can also ask the other way round. One piece is shown on its own and you type its name: in Learn a name that is new to you is shown to copy and comes back with less help each time (its first letter and length, then its length, then nothing), and close spellings count (the name is then typed once more, spelled right, with the slips marked), and so do the other names doctors use for a piece ("PICA", "profunda femoris"), but not the rest of its hint ("wrist pulse", "lower buttock": what it is in everyday words, where it is, what it does). Wide screens start on it, phones on Find it; the Questions switch in Settings changes it
 - Textbook colours: arteries red, veins blue, the portal system purple; pulmonary arteries blue and pulmonary veins red for the blood they carry
 - **Layers**: All, Arteries (veins hidden) or Valves (only the inside of the heart)
 - Small vessels are thin, so clicks are forgiving: a click a little beside one still lands on it
@@ -33,6 +33,7 @@ This atlas is one folder of [Anatomy Atlas](../README.md) and runs on the engine
 | --- | --- |
 | `index.html` | The page, and the settings that make it this atlas (zoom areas, colours, voice words) |
 | `data.js` | Everything the atlas teaches: regions, names, notes, translations |
+| `also.js` | The other names each piece answers to in Name it, beside its anatomical name; the rest of a hint is no answer |
 | `words.js` | What each word of every name means (English), shown under the name in Explore and in Learn once answered; written by Anatomy Words' build from its word list |
 | `lang/<code>.json` | The atlas in 25 other languages, its words and names (in Hindi, Bengali, Urdu, Arabic, Persian and Hebrew the names stay English, with hints in the language; Arabic, Persian, Hebrew and Urdu laid out right to left), and its names in Latin (`la.json`) |
 | `heart.glb` | The 3D model: the heart and vessels, plus the skeleton and brain |

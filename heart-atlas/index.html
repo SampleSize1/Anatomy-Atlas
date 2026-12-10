@@ -346,6 +346,7 @@ SiteLanguage.start({
 // Heart Atlas is the shared atlas engine (../atlas-engine/atlas.js) with this page's markup, the data in data.js
 // and the settings below. What each setting does is explained in atlas.js, where it is read.
 import DATA from './data.js';
+import ALSO from './also.js';   // (Name it: the other names a piece answers to)
 import { startAtlas, unitIn } from '../atlas-engine/atlas.js';
 
 // (Name it: the great vessels where they leave and enter the heart, drawn with it)
@@ -425,7 +426,7 @@ await startAtlas({
   // A part of the heart (a chamber, a valve, a coronary vessel, a great vessel) is asked with the rest of the heart
   // round it, see-through: the four chambers and the stems of the great vessels at 20% (beside), and the whole heart
   // in the picture (near), so a valve is seen where it sits and not as a shape on its own
-  nameIt: { rest: 0.04, infront: 0.04, faint: { cns: 0.08, organ: 0.15 },
+  nameIt: { also: ALSO, rest: 0.04, infront: 0.04, faint: { cns: 0.08, organ: 0.15 },
     near: (asked) => asked.region === 'heart' ? 0.7 : 0.3,
     beside: (d, asked) => asked.region === 'heart' && d.region === 'heart' && (d.sub === 'chambers' || HEART_STEMS.includes(d.unit)) ? 0.2 : 0,
     without: (id, bone, asked) => (asked.region === 'heart' || asked.sub === 'chest') && /_rib_|sternum|xiphoid/.test(id), filler: ['the', 'artery', 'arteries', 'vein', 'veins', 'arteria', 'arteriae', 'vena', 'venae', 'arterie', 'arterien', 'vene', 'venen', 'arterias', 'venas', 'artere', 'arteres', 'veine', 'veines', 'slagader', 'slagaders', 'ader', 'aders', 'tetnica', 'tetnice', 'zyla', 'zyly', 'veia', 'veias', 'артерия', 'артерии', 'вена', 'вены', 'артерія', 'артеріі', 'вени', 'arteri', 'artar', 'artaren', 'ven', 'arter', 'arterler', 'arterleri', 'veni', 'venler', 'venleri', 'dong', 'mach', 'tinh', 'cac', 'αρτηρια', 'αρτηριες', 'φλεβα', 'φλεβες'] },
