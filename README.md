@@ -43,6 +43,8 @@ Every atlas runs on one engine. An atlas's folder holds only what makes it that 
 | `atlas-engine/answers.js` | Typed answers for "Name it" questions: which spellings count, and the hints |
 | `atlas-engine/atlas.css` | The styles |
 | `atlas-engine/text.js` | The words every atlas shares, in English; `atlas-engine/lang/<code>.json` has them in other languages |
+| `atlas-engine/memory.js` | How well each piece is remembered: every answer kept with its date, so Learn asks first what is being forgotten, and Due for review gathers it |
+| `atlas-engine/fsrs.js` | [ts-fsrs](https://github.com/open-spaced-repetition/ts-fsrs) 5.4.2, the FSRS spaced-repetition scheduler (the one Anki uses), as published |
 | `atlas-engine/three-bundle.js` | [three.js](https://threejs.org/) r169, bundled into one file |
 | `js/progress.js` | Saves progress and best scores in the browser (localStorage) |
 | `js/language.js` | Languages: picks one (a `?lang=` link, the one picked before, the browser's), the menu, and the text in it |
@@ -53,6 +55,7 @@ Every atlas runs on one engine. An atlas's folder holds only what makes it that 
 - **Code**: MIT, see [LICENSE](LICENSE).
 - **3D models**: from [Z-Anatomy](https://github.com/Z-Anatomy/The-blend), based on [BodyParts3D](https://dbarchive.biosciencedbc.jp/en/bodyparts3d/desc.html) © The Database Center for Life Science, licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The Organ Atlas also uses pieces straight from BodyParts3D ([CC BY-SA 2.1 JP](https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en)) and from the [HuBMAP Human Reference Atlas](https://humanatlas.io/3d-reference-library) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Each atlas's README gives the full credit for its model and what was changed. If you reuse or change a model, keep its credit and share it under the same licence.
 - **three.js**: MIT, see [licenses/three.js.txt](licenses/three.js.txt).
+- **ts-fsrs**: MIT, see [licenses/ts-fsrs.txt](licenses/ts-fsrs.txt).
 
 ## Updates and feedback
 
