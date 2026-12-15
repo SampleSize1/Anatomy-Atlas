@@ -40,7 +40,6 @@
 		"peek_meta": "Không có trong bộ chính: chuyển Thần kinh sang Tất cả 127 để được hỏi · ← → về danh sách",
 		"no_bones": "Không có dây thần kinh nào trong lựa chọn này",
 		"reveal_eyebrow": "Nó đây. Bấm vào dây thần kinh đang sáng",
-		"rail_title": "Học từng vùng một",
 		"hint_study": "Đi qua từng dây thần kinh bằng phím mũi tên hoặc bấm vào một dây để xem tên, nơi xuất phát và vùng chi phối. Esc bỏ chọn. Không tính điểm.",
 		"hint_practice": "Tìm từng dây thần kinh. Câu sai sẽ quay lại vài câu sau cho đến khi bạn làm đúng. Dây thần kinh mảnh: bấm lệch một chút vẫn trúng.",
 		"hint_test": "Mỗi dây thần kinh một lần, có tính giờ, không trợ giúp. Điểm cao nhất của bạn được lưu trong trình duyệt này.",

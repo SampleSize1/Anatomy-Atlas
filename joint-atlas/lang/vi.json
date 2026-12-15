@@ -72,7 +72,6 @@
 		"peek_meta": "Không có trong bộ chính: chuyển Dây chằng sang Tất cả 188 để được hỏi · ← → về danh sách",
 		"no_bones": "Không có dây chằng nào trong lựa chọn này",
 		"reveal_eyebrow": "Nó đây. Bấm vào dây chằng đang sáng",
-		"rail_title": "Học từng khớp một",
 		"hint_study": "Đi qua từng dây chằng bằng phím mũi tên hoặc bấm vào một dây để xem tên, nó nối những gì và làm gì. Không tính điểm.",
 		"hint_practice": "Tìm từng dây chằng. Câu sai sẽ quay lại vài câu sau cho đến khi bạn làm đúng. Các phần bên trong khớp (dây chằng chéo, sụn chêm, sụn viền) cần X-quang, hoặc ẩn xương.",
 		"hint_test": "Mỗi dây chằng một lần, có tính giờ, không trợ giúp. Điểm cao nhất của bạn được lưu trong trình duyệt này.",
